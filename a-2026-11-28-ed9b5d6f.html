@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Datadog Charges AI for the Work It Does While Adobe and Salesforce Still Bill by the Seat</title>
+<meta name="description" content="Three software vendors sell into the same artificial-intelligence budget on three different meters, and only one is billed in a way the buildout automatically pays. Datadog, metered on the volume of…"/>
+<meta property="og:site_name" content="DK Street Journal"/>
+<meta property="og:title" content="Datadog Charges AI for the Work It Does While Adobe and Salesforce Still Bill by the Seat"/>
+<meta property="og:description" content="Three software vendors sell into the same artificial-intelligence budget on three different meters, and only one is billed in a way the buildout automatically pays. Datadog, metered on the volume of…"/>
+<meta property="og:type" content="article"/>
+<meta property="og:locale" content="en_US"/>
+<meta property="og:url" content="https://dkstreetjournal.com/a-2026-11-28-ed9b5d6f.html"/>
+<link rel="canonical" href="https://dkstreetjournal.com/a-2026-11-28-ed9b5d6f.html"/>
+<meta property="article:published_time" content="2026-11-28T14:27:28Z"/>
+<meta property="og:image" content="https://dkstreetjournal.com/assets/chart-ADBE-2026-11-28.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Datadog Charges AI for the Work It Does While Adobe and Salesforce Still Bill by the Seat"/>
+<meta name="twitter:description" content="Three software vendors sell into the same artificial-intelligence budget on three different meters, and only one is billed in a way the buildout automatically pays. Datadog, metered on the volume of…"/>
+<link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48 64x64" href="assets/favicon.ico"/><link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png"/><link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png"/><link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png"/>
+<style>
+:root{
+  --ink:#111418; --ink-soft:#454b54; --muted:#6b7280; --hair:#e3e6ea;
+  --bg:#fbfbfa; --card:#ffffff; --accent:#2563eb;
+  --bull:#15803d; --bear:#e11d48;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,
+    "Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,
+    Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:var(--sans); font-size:17px; line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1120px; margin:0 auto; padding:0 22px 72px}
+
+/* masthead */
+.masthead{text-align:center; padding:56px 0 26px; border-bottom:3px double var(--ink)}
+.lockup{
+  display:flex; align-items:center; justify-content:center;
+  gap:clamp(.34rem,1.2vw,.75rem); flex-wrap:nowrap;
+}
+/* The mark scales with the name it sits beside, so the lockup keeps
+   its proportions from phone to desktop instead of the monogram
+   swelling as the type shrinks. It now stands IN the wordline in
+   place of the word "DK", so it is sized against cap height. */
+.mark{display:block; flex:0 0 auto; line-height:0}
+.mark img{display:block; height:clamp(2.05rem,5.8vw,3.5rem); width:auto}
+/* ⚠️ Specificity, not just order. `.mark img` is (0,1,1) and a bare
+   `.mark-dark` is (0,1,0), so `display:block` won and BOTH marks
+   rendered — the cream one over white read as a ghosted second
+   monogram. The selectors below match `.mark img`'s weight and add a
+   class, so the toggle actually wins. */
+.mark img.mark-dark{display:none}
+.wordmark{
+  font-family:var(--serif); font-weight:700; letter-spacing:.02em;
+  font-size:clamp(1.9rem,5.4vw,3.6rem); line-height:1.05; margin:0;
+  text-transform:uppercase;
+}
+.wordmark-text{display:inline-block}
+/* Available to a screen reader, absent from the page. */
+.sr-only{
+  position:absolute; width:1px; height:1px; padding:0; margin:-1px;
+  overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0;
+}
+.tagline{
+  margin:.55rem 0 0; color:var(--muted); font-size:.82rem;
+  letter-spacing:.18em; text-transform:uppercase;
+}
+.masthead-meta{margin:.7rem 0 0; color:var(--muted); font-size:.8rem}
+
+/* ⚠️ An article page's nameplate is a LINK, and a link needs its own
+   rules. Without these the anchor fell back to browser defaults —
+   blue and underlined — and `.mark`'s `display:block` broke the line,
+   so the monogram sat alone above a centred blue "DK Street Journal".
+   It shipped that way because the front page uses `<h1 class="wordmark
+   lockup">` and I reused `.masthead` around a different element,
+   assuming the styling would carry. */
+.masthead-slim{padding:34px 0 22px}
+.masthead-slim .back{
+  display:inline-flex; align-items:center; justify-content:center;
+  gap:clamp(.3rem,1.1vw,.62rem);
+  font-family:var(--serif); font-weight:700; letter-spacing:.02em;
+  font-size:clamp(1.15rem,2.4vw,1.6rem); line-height:1;
+  color:var(--ink); text-decoration:none;
+}
+.masthead-slim .back:hover{color:var(--accent)}
+/* Smaller than the front page's nameplate: this one sits above a
+   single article, not over the whole paper. */
+.masthead-slim .mark img{height:clamp(1.45rem,3.2vw,2.1rem)}
+
+/* disclaimer — must not be skimmable past */
+.disclaimer{
+  margin:26px auto 0; max-width:82ch; padding:20px 22px; background:#fff8f1;
+  border:1px solid #f0d9c0; border-left:4px solid #c2410c; border-radius:6px;
+}
+.disc-head{
+  margin:0 0 .6rem; font-family:var(--sans); font-size:.78rem;
+  letter-spacing:.14em; text-transform:uppercase; color:#9a3412;
+}
+.disclaimer p{margin:.5rem 0; font-size:.86rem; line-height:1.6; color:var(--ink-soft)}
+.disclaimer strong{color:var(--ink)}
+.disc-closer{margin-top:.9rem !important; font-weight:600; color:var(--ink) !important}
+
+/* how it works */
+.how{margin:34px auto 0}
+.how h2{
+  font-family:var(--sans); font-size:.78rem; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--muted); margin:0 0 .8rem;
+}
+.how{max-width:74ch; margin-left:auto; margin-right:auto}
+.how p{margin:.6rem 0; font-size:.94rem; color:var(--ink-soft)}
+.how-lede strong{color:var(--ink)}
+.agents{margin:.6rem 0; padding-left:1.25rem}
+.agents li{margin:.4rem 0; font-size:.94rem; color:var(--ink-soft)}
+.agents strong{color:var(--ink)}
+.rule{border:0; border-top:1px solid var(--hair); margin:40px 0 0}
+
+/* articles
+   Text sits in a centred reading measure; the visuals break out to
+   the full width. Left-aligning the prose inside a 1120px wrap left a
+   dead gutter down the whole right-hand side of every article. */
+.article{padding:44px 0; border-bottom:1px solid var(--hair)}
+.article:last-child{border-bottom:0}
+.art-head,.dek,.body,.art-foot{max-width:68ch; margin-left:auto; margin-right:auto}
+.dateline{
+  margin:0 0 .5rem; color:var(--muted); font-size:.75rem;
+  letter-spacing:.1em; text-transform:uppercase;
+}
+.headline{
+  font-family:var(--serif); font-weight:700; margin:0;
+  font-size:clamp(1.6rem,3.6vw,2.3rem); line-height:1.18;
+  letter-spacing:-.008em;
+}
+/* The table of contents. Full-width like the visuals rather than
+   inside the 68ch measure — it is a scanning surface, not prose, and
+   at ~8 themes a single column would push the first article a screen
+   and a half down the page. `auto-fit` + `minmax` gives 3 columns on a
+   desktop and 1 on a phone with no media query and no JavaScript (the
+   site's CSP is `script-src 'none'`). */
+.toc{margin:1.6rem 0 0}
+.toc-head{
+  font-family:var(--sans); font-size:.72rem; font-weight:700;
+  letter-spacing:.14em; text-transform:uppercase; color:var(--muted);
+  margin:0 0 .9rem; display:flex; align-items:baseline; gap:.6rem;
+  border-bottom:1px solid var(--hair); padding-bottom:.5rem;
+}
+.toc-total{
+  font-weight:400; letter-spacing:.02em; text-transform:none;
+  font-size:.75rem;
+}
+.toc-grid{
+  display:grid; gap:1rem 1.6rem;
+  grid-template-columns:repeat(auto-fit,minmax(255px,1fr));
+}
+.toc-card{min-width:0}
+.toc-name{
+  font-family:var(--serif); font-size:1.02rem; font-weight:700;
+  margin:0 0 .4rem; line-height:1.25; color:var(--ink);
+  display:flex; align-items:baseline; gap:.45rem;
+}
+.toc-count{
+  font-family:var(--sans); font-size:.68rem; font-weight:600;
+  color:var(--muted); background:var(--hair); border-radius:999px;
+  padding:1px 7px; flex:none;
+}
+.toc-list{list-style:none; margin:0; padding:0}
+.toc-list li{
+  font-size:.86rem; line-height:1.4; margin:0 0 .35rem;
+  display:flex; gap:.5rem;
+}
+.toc-when{color:var(--muted); font-size:.72rem; flex:none; padding-top:.12rem}
+.toc-list a{color:var(--ink-soft); text-decoration:none}
+.toc-list a:hover{color:var(--accent); text-decoration:underline}
+/* The disclosure for the rest of a theme. Styled as a quiet control
+   rather than a label, because the old "+17 more below" read as a
+   statement and this is a button. */
+.toc-rest{margin:.1rem 0 0}
+.toc-rest > summary{
+  cursor:pointer; color:var(--muted); font-size:.75rem;
+  list-style:none; display:inline-flex; align-items:center; gap:.3rem;
+  padding:.15rem 0;
+}
+.toc-rest > summary::-webkit-details-marker{display:none}
+.toc-rest > summary::before{content:"▸"; font-size:.65rem}
+.toc-rest[open] > summary::before{content:"▾"}
+.toc-rest > summary:hover{color:var(--accent)}
+.toc-rest[open] > summary{margin-bottom:.35rem}
+/* The unsorted group is a holding pen, not a theme — it should read as
+   pending rather than as a peer of the real ones. */
+.toc-unsorted .toc-name{color:var(--muted); font-style:italic}
+
+/* The summary is a standfirst, not a caption. Editor v1.2 writes
+   ~120-150 words here, where v1.1 wrote ~50 — a size that reads as one
+   emphatic line collapses into a grey slab at three times the length.
+   So it takes a rule and a little indent: enough to stay distinct from
+   the body without competing with the headline above it. Briefs
+   published before v1.2 keep their short summary and simply occupy
+   less of the same frame. */
+/* Provenance sits between the headline and the summary — close enough
+   to the headline to be read as a byline, quiet enough not to compete
+   with it. Sized below the dateline above it so the header reads
+   top-down in decreasing weight. */
+.provenance{
+  margin:.55rem 0 0; font-family:var(--sans); font-size:.72rem;
+  color:var(--muted); letter-spacing:.01em; line-height:1.5;
+}
+.prov-role{
+  text-transform:uppercase; letter-spacing:.08em; font-size:.64rem;
+  color:var(--hair-ink,#9aa3ad); font-weight:600;
+}
+
+.dek{
+  margin:1rem 0 0; padding:0 0 0 .95rem;
+  border-left:3px solid var(--hair);
+}
+.dek p{
+  margin:0 0 .55rem; font-size:1.02rem; line-height:1.6;
+  color:var(--ink-soft);
+}
+.dek p:last-child{margin-bottom:0}
+
+/* The permalink sits above the dateline, right-aligned and quiet. It
+   is a utility, not part of the article — it exists so a reader can
+   right-click and send the piece to someone. */
+.entry{position:relative}
+.permabar{
+  max-width:68ch; margin:0 auto; text-align:right;
+  font-size:.72rem; line-height:1; height:0;
+}
+.permalink{
+  color:var(--muted); text-decoration:none; letter-spacing:.03em;
+  position:relative; top:.15rem;
+}
+.permalink:hover{color:var(--accent); text-decoration:underline}
+.entry:target .headline{
+  /* Landing from a shared link should show you WHICH article you
+     were sent, or the jump reads as an ordinary scroll position. */
+  box-shadow:-.6rem 0 0 var(--accent);
+}
+
+.pager{
+  display:flex; flex-wrap:wrap; align-items:center; gap:.4rem;
+  justify-content:center; margin:2.5rem auto 0; max-width:68ch;
+  padding-top:1.4rem; border-top:1px solid var(--hair);
+}
+.pager a,.pager span{
+  font-size:.82rem; padding:.36rem .6rem; border-radius:4px;
+  text-decoration:none; color:var(--ink-soft);
+}
+.pager a:hover{background:var(--hair); color:var(--accent)}
+.pg-num{min-width:2rem; text-align:center}
+.pg-here{background:var(--accent); color:#fff; font-weight:600}
+.pg-off{color:var(--hair)}
+.pg-gap{padding:.36rem .2rem; color:var(--muted)}
+.short-notice{margin:0 0 .5rem}
+.short-notice a{color:var(--muted); white-space:nowrap}
+.chips{display:flex; flex-wrap:wrap; gap:6px; margin:1rem 0 0}
+.chip{
+  font-size:.7rem; letter-spacing:.04em; color:var(--muted);
+  background:#f1f3f5; border:1px solid var(--hair);
+  border-radius:999px; padding:2px 9px; white-space:nowrap;
+}
+.chip-ticker{
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+  font-weight:600; color:var(--ink); background:#fff;
+}
+.body{margin:1.6rem auto 0}
+.body p{margin:0 0 1.05rem}
+.body h2,.body h3{
+  font-family:var(--serif); margin:2rem 0 .6rem; line-height:1.25;
+}
+.body h2{font-size:1.28rem}
+.body h3{font-size:1.1rem}
+.body a{color:var(--accent); text-decoration:underline;
+  text-underline-offset:2px; text-decoration-thickness:1px}
+.body a:hover{background:#eff4ff}
+.body ul,.body ol{margin:0 0 1.05rem; padding-left:1.3rem}
+.body li{margin:.3rem 0}
+.body blockquote{
+  margin:1.2rem 0; padding:.2rem 0 .2rem 1rem;
+  border-left:3px solid var(--hair); color:var(--ink-soft);
+}
+.body table{border-collapse:collapse; width:100%; font-size:.9rem; margin:1.2rem 0}
+.body th,.body td{border-bottom:1px solid var(--hair); padding:6px 8px; text-align:left}
+
+/* visuals */
+.visuals{margin:2.2rem 0 0}
+.visuals-lede{margin:1.5rem 0 0}
+.visuals-lede .vis-head{margin-top:1.3rem}
+.vis-head{
+  font-family:var(--sans); font-size:.72rem; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--muted);
+  margin:1.8rem 0 .7rem; padding-bottom:.4rem;
+  border-bottom:1px solid var(--hair);
+}
+.vis-note{margin:.5rem 0 0; font-size:.76rem; color:var(--muted)}
+.strip,.table-wrap{overflow-x:auto; -webkit-overflow-scrolling:touch}
+.strip table,.table-wrap table{min-width:520px}
+.chart-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
+@media (max-width:900px){.chart-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.chart-grid{grid-template-columns:1fr}}
+
+/* disclosures */
+.art-foot{margin:1.8rem auto 0; display:flex; flex-direction:column; gap:.5rem}
+.disclosure{
+  border:1px solid var(--hair); border-radius:6px;
+  background:var(--card); padding:0;
+}
+.disclosure summary{
+  cursor:pointer; padding:9px 13px; font-size:.78rem; color:var(--muted);
+  letter-spacing:.06em; text-transform:uppercase; list-style:none;
+}
+.disclosure summary::-webkit-details-marker{display:none}
+.disclosure summary::before{content:"\25B8  "; color:var(--muted)}
+.disclosure[open] summary::before{content:"\25BE  "}
+.disclosure[open] summary{border-bottom:1px solid var(--hair)}
+.sources{margin:0; padding:10px 13px 12px 30px; font-size:.82rem}
+.sources li{margin:.3rem 0; color:var(--ink-soft)}
+.src-internal{
+  margin:0; padding:8px 13px 12px; color:var(--muted);
+  font-size:.78rem; line-height:1.5; border-top:1px solid var(--hair);
+}
+.src-domain{color:var(--muted); font-size:.74rem}
+.sources a{color:var(--accent)}
+.hyp{margin:0; padding:10px 15px; color:var(--ink-soft); font-size:.9rem}
+.hyp p{margin:.4rem 0}
+.hyp-meta{
+  margin:10px 15px 0; font-size:.72rem; color:var(--muted);
+  letter-spacing:.05em; text-transform:uppercase;
+}
+
+/* footer */
+.site-foot{margin:52px auto 0; padding-top:22px; border-top:3px double var(--ink)}
+.site-foot{max-width:74ch; margin-left:auto; margin-right:auto}
+.site-foot p{margin:.3rem 0; font-size:.78rem; color:var(--muted)}
+.built{color:#9aa1ab !important}
+.empty{color:var(--muted); padding:40px 0}
+
+@media (prefers-color-scheme:dark){
+  :root{
+    --ink:#e8eaed; --ink-soft:#b9bfc7; --muted:#8b939d; --hair:#2a2f36;
+    --bg:#14171a; --card:#1b1f24; --accent:#7aa7ff;
+  }
+  /* A PNG cannot recolour itself, so the navy mark is swapped for
+     the near-white one rather than filtered — a CSS invert would take
+     the gold slash with it and turn it blue. */
+  .mark img.mark-light{display:none}
+  .mark img.mark-dark{display:block}
+  .disclaimer{background:#2a1c12; border-color:#5c3a1e; border-left-color:#ea8c4b}
+  .disc-head{color:#f0a868}
+  .chip{background:#22272e}
+  .chip-ticker{background:#1b1f24}
+  .body a:hover{background:#1e2a44}
+  /* The chart cards and tables carry their own light ground; keep
+     them on white rather than letting dark text land on it. */
+  .strip,.chart-grid,.table-wrap{
+    background:#fff; border-radius:8px; padding:10px; color:#111418;
+  }
+}
+
+/* --- Search ------------------------------------------------------- */
+.mast-search{margin:14px auto 0; max-width:34rem}
+.masthead-slim + .mast-search{margin:10px 0 0}
+.mast-search input{
+  width:100%; box-sizing:border-box; padding:8px 12px;
+  font:inherit; font-size:.95rem; color:inherit;
+  background:transparent; border:1px solid #c9c2b4; border-radius:8px;
+}
+.mast-search input:focus{outline:2px solid #1d3557; outline-offset:1px}
+.search-main{max-width:68ch; margin:0 auto}
+.sr-status{color:#6b6455; font-size:.92rem; margin:18px 0 6px}
+.search-results{list-style:none; margin:0; padding:0}
+.search-results li{margin:0 0 22px; padding:0}
+.sr-meta{color:#6b6455; font-size:.82rem; letter-spacing:.02em;
+  text-transform:uppercase; margin:0 0 2px}
+.sr-title{margin:0; font-size:1.08rem; line-height:1.35}
+.sr-title a{color:inherit; text-decoration:none}
+.sr-title a:hover{text-decoration:underline}
+.sr-sum{color:#4c463a; margin:3px 0 0; font-size:.95rem; line-height:1.5}
+@media (prefers-color-scheme: dark){
+  .mast-search input{border-color:#3a3f46}
+  .mast-search input:focus{outline-color:#8fb4e8}
+  .sr-status,.sr-meta{color:#9aa3ad}
+  .sr-sum{color:#b7bec7}
+}
+
+/* --- The setup panel (v1.6 structured closer) --------------------- */
+.setup-panel{margin:26px 0 8px; padding:16px 18px; border:1px solid #d9d2c2;
+  border-radius:9px; background:rgba(0,0,0,0.015)}
+.setup-head{margin:0 0 10px; font-size:.8rem; font-weight:650;
+  letter-spacing:.09em; text-transform:uppercase; color:#6b6455}
+.setup-row{display:grid; grid-template-columns:9.5rem 1fr; gap:10px;
+  padding:5px 0; font-size:.92rem; line-height:1.5}
+.setup-k{color:#6b6455; font-weight:600}
+@media (max-width:560px){ .setup-row{grid-template-columns:1fr} }
+@media (prefers-color-scheme: dark){
+  .setup-panel{border-color:#3a3f46; background:rgba(255,255,255,0.03)}
+  .setup-head,.setup-k{color:#9aa3ad}
+}
+</style>
+</head>
+<body>
+<div class="wrap"><header class="masthead masthead-slim"><a class="back" href="index.html"><span class="mark" aria-hidden="true"><img class="mark-light" src="assets/mark-navy.png" alt=""/><img class="mark-dark" src="assets/mark-cream.png" alt=""/></span><span>DK Street Journal</span></a></header><form class="mast-search" action="search.html" method="get" role="search"><input type="search" name="q" placeholder="Search companies, tickers, sectors…" aria-label="Search articles" maxlength="200"/></form><hr class="rule"/><main class="feed"><div class="entry"><article class="article" id="a-ed9b5d6f92344183a77d2d3b5cc97282"><header class="art-head"><p class="dateline"><time datetime="2026-11-28T14:27:28Z">November 28, 2026 · 7:57 PM IST</time></p><h2 class="headline">Datadog Charges AI for the Work It Does While Adobe and Salesforce Still Bill by the Seat</h2><p class="provenance"><span class="prov-role">Hypothesis</span> Opus 5 · <span class="prov-role">Research</span> Opus 5 · <span class="prov-role">Writing</span> Opus 5 · <span class="prov-role">Prompt</span> v1.7</p><div class="dek"><p>Three software vendors sell into the same artificial-intelligence budget on three different meters, and only one is billed in a way the buildout automatically pays. Datadog, metered on the volume of telemetry customers push at it, grew revenue 35.2% last quarter with no margin compression, then fell 41% in the month to 27 November after its largest customer cut usage.</p>
+<p>Adobe and Salesforce sell AI alongside per-seat subscriptions, and at both the add-on is too small to move the base: Adobe's AI-first recurring revenue is about 2.4% of its $27.50bn book while net new recurring revenue fell roughly 36%, and Salesforce's Agentforce is about 3.3% of guided fiscal 2027 revenue.</p>
+<p>The business supports the markdown at Adobe and Salesforce. At Datadog it argues the other way, and the risk sits in one unnamed customer.</p></div><div class="chips"><span class="chip chip-ticker">ADBE</span><span class="chip chip-ticker">CRM</span><span class="chip chip-ticker">DDOG</span><span class="chip">Usage-Based Pricing</span><span class="chip">Observability &amp; Telemetry</span><span class="chip">Agentic AI Monetization</span><span class="chip">Seat-Based SaaS Growth</span><span class="chip">Customer Concentration Risk</span><span class="chip">Creative Software Competition</span></div></header><section class="visuals visuals-lede"><div class="strip"><table style="width:100%;border-collapse:collapse;font-size:0.86rem;line-height:1.35"><thead><tr style="color:#94a3b8;font-size:0.74rem;text-transform:uppercase;letter-spacing:0.04em"><th style="text-align:left;padding:0 8px 3px 0;font-weight:600">Ticker</th><th style="text-align:left;padding:0 8px 3px 0;font-weight:600">Company</th><th style="text-align:left;padding:0 8px 3px 0;font-weight:600">Segment</th><th style="text-align:left;padding:0 8px 3px;font-weight:600">Trend · 13mo</th><th style="text-align:right;padding:0 6px 3px;font-weight:600;white-space:nowrap">30D</th><th style="text-align:right;padding:0 0 3px 6px;font-weight:600;white-space:nowrap">1Y</th></tr></thead><tbody><tr style="border-top:1px solid rgba(148,163,184,0.22)"><td style="padding:4px 8px 4px 0;white-space:nowrap"><code style="font-weight:600">ADBE</code></td><td style="padding:4px 8px 4px 0">Adobe</td><td style="padding:4px 8px 4px 0;color:#64748b">Software Development &amp; Design</td><td style="padding:4px 8px;white-space:nowrap"><span style="background:#dc26261a;color:#dc2626;padding:2px 8px;border-radius:999px;font-size:0.85em;font-weight:600;white-space:nowrap;">🔴 Cont. Bear</span></td><td style="padding:4px 6px;text-align:right;white-space:nowrap"><span style="color:#dc2626;font-variant-numeric:tabular-nums">−5.4%</span></td><td style="padding:4px 0 4px 6px;text-align:right;white-space:nowrap"><span style="color:#dc2626;font-variant-numeric:tabular-nums">−26.7%</span></td></tr><tr style="border-top:1px solid rgba(148,163,184,0.22)"><td style="padding:4px 8px 4px 0;white-space:nowrap"><code style="font-weight:600">CRM</code></td><td style="padding:4px 8px 4px 0">Salesforce</td><td style="padding:4px 8px 4px 0;color:#64748b">Sales, Service &amp; Customer Management</td><td style="padding:4px 8px;white-space:nowrap"><span style="background:#16a34a1a;color:#16a34a;padding:2px 8px;border-radius:999px;font-size:0.85em;font-weight:600;white-space:nowrap;">🟢 Cont. Bull</span></td><td style="padding:4px 6px;text-align:right;white-space:nowrap"><span style="color:#dc2626;font-variant-numeric:tabular-nums">−14.2%</span></td><td style="padding:4px 0 4px 6px;text-align:right;white-space:nowrap"><span style="color:#dc2626;font-variant-numeric:tabular-nums">−13.3%</span></td></tr><tr style="border-top:1px solid rgba(148,163,184,0.22)"><td style="padding:4px 8px 4px 0;white-space:nowrap"><code style="font-weight:600">DDOG</code></td><td style="padding:4px 8px 4px 0">Datadog</td><td style="padding:4px 8px 4px 0;color:#64748b">Data, Analytics &amp; Intelligence</td><td style="padding:4px 8px;white-space:nowrap"><span style="background:#16a34a1a;color:#16a34a;padding:2px 8px;border-radius:999px;font-size:0.85em;font-weight:600;white-space:nowrap;">🟢 Cont. Bull</span></td><td style="padding:4px 6px;text-align:right;white-space:nowrap"><span style="color:#dc2626;font-variant-numeric:tabular-nums">−37.7%</span></td><td style="padding:4px 0 4px 6px;text-align:right;white-space:nowrap"><span style="color:#15803d;font-variant-numeric:tabular-nums">+3.6%</span></td></tr></tbody></table></div><h3 class="vis-head">12-month price &amp; trend</h3><div class="chart-grid"><div style="background:#ffffff;border-radius:10px;overflow:hidden;border:1px solid #e8ecf1;box-shadow:0 1px 3px rgba(15,23,42,0.06),0 1px 2px rgba(15,23,42,0.04);margin-bottom:14px"><div style="padding:11px 13px 7px"><div style="display:flex;align-items:flex-start;gap:7px"><div style="min-width:0"><div style="color:#0f172a;font-weight:700;font-size:0.92rem;letter-spacing:0.01em;line-height:1.2">ADBE</div><div style="color:#64748b;font-size:0.72rem;font-weight:400;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">Adobe</div></div><div style="text-align:right;margin-left:auto"><div style="color:#0f172a;font-size:1.18rem;font-weight:700;line-height:1.15;letter-spacing:-0.01em;font-variant-numeric:tabular-nums">235</div><div style="color:#15803d;font-size:0.66rem;font-weight:600;line-height:1.2;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap">+1.96 (+0.84%)</div><div style="color:#94a3b8;font-size:0.55rem;letter-spacing:0.03em;text-align:right;white-space:nowrap">vs. prior close</div></div></div><div style="height:2px;width:26px;background:#e11d48;margin-top:7px;border-radius:1px"></div></div><div style="display:flex;flex-wrap:wrap;gap:2px 9px;padding:4px 13px 0;color:#64748b;font-size:0.6rem;line-height:1.4"><span style="white-space:nowrap"><span style="display:inline-block;width:11px;border-top:2px solid #2563eb;vertical-align:middle;margin-right:3px"></span>Price</span><span style="white-space:nowrap"><span style="display:inline-block;width:11px;border-top:1px dotted #7c8ba1;vertical-align:middle;margin-right:3px"></span>20d</span><span style="white-space:nowrap"><span style="display:inline-block;width:11px;border-top:1px dashed #475569;vertical-align:middle;margin-right:3px"></span>50d</span><span style="white-space:nowrap"><span style="display:inline-block;width:11px;border-top:2px solid #172033;vertical-align:middle;margin-right:3px"></span>150d</span></div><img src="assets/chart-ADBE-2026-11-28.png" loading="lazy" decoding="async" style="width:100%;display:block" alt="ADBE 12-month price"/><div style="padding:6px 13px 11px;color:#64748b;font-size:0.64rem;letter-spacing:0.06em;text-transform:uppercase">Software Development &amp; Design</div></div><div style="background:#ffffff;border-radius:10px;overflow:hidden;border:1px solid #e8ecf1;box-shadow:0 1px 3px rgba(15,23,42,0.06),0 1px 2px rgba(15,23,42,0.04);margin-bottom:14px"><div style="padding:11px 13px 7px"><div style="display:flex;align-items:flex-start;gap:7px"><div style="min-width:0"><div style="color:#0f172a;font-weight:700;font-size:0.92rem;letter-spacing:0.01em;line-height:1.2">CRM</div><div style="color:#64748b;font-size:0.72rem;font-weight:400;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">Salesforce</div></div><div style="text-align:right;margin-left:auto"><div style="color:#0f172a;font-size:1.18rem;font-weight:700;line-height:1.15;letter-spacing:-0.01em;font-variant-numeric:tabular-nums">198</div><div style="color:#15803d;font-size:0.66rem;font-weight:600;line-height:1.2;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap">+1.00 (+0.51%)</div><div style="color:#94a3b8;font-size:0.55rem;letter-spacing:0.03em;text-align:right;white-space:nowrap">vs. prior close</div></div></div><div style="height:2px;width:26px;background:#15803d;margin-top:7px;border-radius:1px"></div></div><div style="display:flex;flex-wrap:wrap;gap:2px 9px;padding:4px 13px 0;color:#64748b;font-size:0.6rem;line-height:1.4"><span style="white-space:nowrap"><span style="display:inline-block;width:11px;border-top:2px solid #2563eb;vertical-align:middle;margin-right:3px"></span>Price</span><span style="white-space:nowrap"><span style="display:inline-block;width:11px;border-top:1px dotted #7c8ba1;vertical-align:middle;margin-right:3px"></span>20d</span><span style="white-space:nowrap"><span style="display:inline-block;width:11px;border-top:1px dashed #475569;vertical-align:middle;margin-right:3px"></span>50d</span><span style="white-space:nowrap"><span style="display:inline-block;width:11px;border-top:2px solid #172033;vertical-align:middle;margin-right:3px"></span>150d</span></div><img src="assets/chart-CRM-2026-11-28.png" loading="lazy" decoding="async" style="width:100%;display:block" alt="CRM 12-month price"/><div style="padding:6px 13px 11px;color:#64748b;font-size:0.64rem;letter-spacing:0.06em;text-transform:uppercase">Sales, Service &amp; Customer Management</div></div><div style="background:#ffffff;border-radius:10px;overflow:hidden;border:1px solid #e8ecf1;box-shadow:0 1px 3px rgba(15,23,42,0.06),0 1px 2px rgba(15,23,42,0.04);margin-bottom:14px"><div style="padding:11px 13px 7px"><div style="display:flex;align-items:flex-start;gap:7px"><div style="min-width:0"><div style="color:#0f172a;font-weight:700;font-size:0.92rem;letter-spacing:0.01em;line-height:1.2">DDOG</div><div style="color:#64748b;font-size:0.72rem;font-weight:400;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">Datadog</div></div><div style="text-align:right;margin-left:auto"><div style="color:#0f172a;font-size:1.18rem;font-weight:700;line-height:1.15;letter-spacing:-0.01em;font-variant-numeric:tabular-nums">166</div><div style="color:#15803d;font-size:0.66rem;font-weight:600;line-height:1.2;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap">+7.50 (+4.74%)</div><div style="color:#94a3b8;font-size:0.55rem;letter-spacing:0.03em;text-align:right;white-space:nowrap">vs. prior close</div></div></div><div style="height:2px;width:26px;background:#15803d;margin-top:7px;border-radius:1px"></div></div><div style="display:flex;flex-wrap:wrap;gap:2px 9px;padding:4px 13px 0;color:#64748b;font-size:0.6rem;line-height:1.4"><span style="white-space:nowrap"><span style="display:inline-block;width:11px;border-top:2px solid #2563eb;vertical-align:middle;margin-right:3px"></span>Price</span><span style="white-space:nowrap"><span style="display:inline-block;width:11px;border-top:1px dotted #7c8ba1;vertical-align:middle;margin-right:3px"></span>20d</span><span style="white-space:nowrap"><span style="display:inline-block;width:11px;border-top:1px dashed #475569;vertical-align:middle;margin-right:3px"></span>50d</span><span style="white-space:nowrap"><span style="display:inline-block;width:11px;border-top:2px solid #172033;vertical-align:middle;margin-right:3px"></span>150d</span></div><img src="assets/chart-DDOG-2026-11-28.png" loading="lazy" decoding="async" style="width:100%;display:block" alt="DDOG 12-month price"/><div style="padding:6px 13px 11px;color:#64748b;font-size:0.64rem;letter-spacing:0.06em;text-transform:uppercase">Data, Analytics &amp; Intelligence</div></div></div><div class="table-wrap"><table style="width:100%;border-collapse:collapse;font-size:0.82rem;line-height:1.3"><thead><tr style="color:#94a3b8;font-size:0.72rem;text-transform:uppercase;letter-spacing:0.04em"><th style="text-align:left;padding:0 6px 3px;font-weight:600;white-space:nowrap">Ticker</th><th style="text-align:right;padding:0 6px 3px;font-weight:600;white-space:nowrap">Mkt cap</th><th style="text-align:right;padding:0 6px 3px;font-weight:600;white-space:nowrap">P/E</th><th style="text-align:right;padding:0 6px 3px;font-weight:600;white-space:nowrap">P/E fwd</th><th style="text-align:right;padding:0 6px 3px;font-weight:600;white-space:nowrap">P/S</th><th style="text-align:right;padding:0 6px 3px;font-weight:600;white-space:nowrap">P/S fwd</th><th style="text-align:right;padding:0 6px 3px;font-weight:600;white-space:nowrap">P/GP</th><th style="text-align:right;padding:0 6px 3px;font-weight:600;white-space:nowrap">P/GP fwd</th><th style="text-align:right;padding:0 6px 3px;font-weight:600;white-space:nowrap">EV/EBITDA</th><th style="text-align:right;padding:0 6px 3px;font-weight:600;white-space:nowrap">FCF yld</th></tr></thead><tbody><tr style="border-top:1px solid rgba(148,163,184,0.22)"><td style="padding:3px 6px 3px 0;white-space:nowrap"><code style="font-weight:600">ADBE</code></td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">$91.4B</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">13.1x</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">8.5x</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">3.5x</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">3.1x</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">3.9x</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">3.5x</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">9.2x</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">11.6%</td></tr><tr style="border-top:1px solid rgba(148,163,184,0.22)"><td style="padding:3px 6px 3px 0;white-space:nowrap"><code style="font-weight:600">CRM</code></td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">$163.1B</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">18.0x</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">11.8x</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">3.7x</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">3.5x</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">4.8x</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">4.6x</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">11.7x</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">9.3%</td></tr><tr style="border-top:1px solid rgba(148,163,184,0.22)"><td style="padding:3px 6px 3px 0;white-space:nowrap"><code style="font-weight:600">DDOG</code></td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">$59.8B</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">224.0x</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">60.4x</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">14.0x</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">13.2x</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">17.6x</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">16.6x</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">158.9x</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">2.0%</td></tr></tbody></table></div></section><section class="visuals visuals-tables"><h3 class="vis-head">Consensus projections</h3><div class="table-wrap"><table style="width:100%;border-collapse:collapse;font-size:0.82rem;line-height:1.3"><thead><tr style="color:#94a3b8;font-size:0.72rem;text-transform:uppercase;letter-spacing:0.04em"><th style="text-align:left;padding:0 6px 3px 0;font-weight:600">Ticker</th><th style="text-align:left;padding:0 6px 3px;font-weight:600"></th><th style="text-align:right;padding:0 6px 3px;font-weight:600;white-space:nowrap">FY2026E</th><th style="text-align:right;padding:0 6px 3px;font-weight:600;white-space:nowrap">FY2027E</th><th style="text-align:right;padding:0 6px 3px;font-weight:600;white-space:nowrap">FY2028E</th></tr></thead><tbody><tr style="border-top:1px solid rgba(148,163,184,0.22)"><td style="padding:3px 6px 3px 0;white-space:nowrap"><code style="font-weight:600">ADBE</code></td><td style="padding:3px 6px;color:#64748b;white-space:nowrap">Revenue</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums"><span style="color:#15803d;font-variant-numeric:tabular-nums">+12.3%</span></td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums"><span style="color:#15803d;font-variant-numeric:tabular-nums">+9.2%</span></td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums"><span style="color:#15803d;font-variant-numeric:tabular-nums">+7.3%</span></td></tr><tr style=""><td style="padding:3px 6px 3px 0"></td><td style="padding:3px 6px;color:#64748b;white-space:nowrap">EPS</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums"><span style="color:#15803d;font-variant-numeric:tabular-nums">+17.6%</span></td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums"><span style="color:#15803d;font-variant-numeric:tabular-nums">+12.6%</span></td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums"><span style="color:#15803d;font-variant-numeric:tabular-nums">+10.8%</span></td></tr><tr style="border-top:1px solid rgba(148,163,184,0.22)"><td style="padding:3px 6px 3px 0;white-space:nowrap"><code style="font-weight:600">CRM</code></td><td style="padding:3px 6px;color:#64748b;white-space:nowrap">Revenue</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums"><span style="color:#15803d;font-variant-numeric:tabular-nums">+9.3%</span></td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums"><span style="color:#15803d;font-variant-numeric:tabular-nums">+11.5%</span></td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums"><span style="color:#15803d;font-variant-numeric:tabular-nums">+9.9%</span></td></tr><tr style=""><td style="padding:3px 6px 3px 0"></td><td style="padding:3px 6px;color:#64748b;white-space:nowrap">EPS</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums"><span style="color:#15803d;font-variant-numeric:tabular-nums">+17.4%</span></td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums"><span style="color:#15803d;font-variant-numeric:tabular-nums">+42.3%</span></td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums"><span style="color:#dc2626;font-variant-numeric:tabular-nums">−4.0%</span></td></tr><tr style="border-top:1px solid rgba(148,163,184,0.22)"><td style="padding:3px 6px 3px 0;white-space:nowrap"><code style="font-weight:600">DDOG</code></td><td style="padding:3px 6px;color:#64748b;white-space:nowrap">Revenue</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums"><span style="color:#15803d;font-variant-numeric:tabular-nums">+33.5%</span></td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums"><span style="color:#15803d;font-variant-numeric:tabular-nums">+22.5%</span></td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums"><span style="color:#15803d;font-variant-numeric:tabular-nums">+22.3%</span></td></tr><tr style=""><td style="padding:3px 6px 3px 0"></td><td style="padding:3px 6px;color:#64748b;white-space:nowrap">EPS</td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums"><span style="color:#15803d;font-variant-numeric:tabular-nums">+36.0%</span></td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums"><span style="color:#15803d;font-variant-numeric:tabular-nums">+14.5%</span></td><td style="padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums"><span style="color:#15803d;font-variant-numeric:tabular-nums">+20.0%</span></td></tr></tbody></table></div><p class="vis-note">Forward fiscal years only. Blank means no analyst coverage for that year.</p></section><div class="body"><p>Three software companies sell into the same artificial-intelligence budget, and each charges for it on a different meter. Datadog bills customers for the volume of telemetry (logs, metrics, traces) they push into its monitoring platform, and last quarter the buildout paid it directly: revenue rose 35.2% and the non-GAAP operating margin management reports widened by five percentage points. Adobe and Salesforce sell AI as something priced alongside a per-seat subscription, and at both the extra is still small enough to round away.</p>
+<p>November's selling treated all three as casualties of one force. Bank of America's Vivek Arya <a href="https://bullorbear.beehiiv.com/p/the-november-2026-ai-sell-off" rel="noopener noreferrer">characterized the month's paradox</a> as investors punishing hyperscalers for spending that may not earn its return while simultaneously punishing software because AI adoption will be pervasive enough to make existing applications obsolete. The disclosures say something narrower: the meter decides who gets paid, and the one vendor whose meter worked fell hardest, for a reason that has little to do with monetizing AI.</p>
+<h2>Adobe is withholding the price lever on purpose</h2>
+<p>Adobe's AI revenue is separately billed and genuinely incremental in form. AI-first ending annual recurring revenue <a href="https://www.sec.gov/Archives/edgar/data/796343/000079634326000147/adbeex991q326.htm" rel="noopener noreferrer">surpassed $650m</a> in the quarter ended 28 August, up more than 150%, against a total book of $27.50bn, roughly 2.4%. The some $390m added over the year is about the size of the hole elsewhere: <a href="https://research.aardvarklabs.co/research/adbe/earnings/2026-fq3/adbe-2026-fq3-recap" rel="noopener noreferrer">net new ARR was $400m</a>, down 36-37% year on year. Contracted backlog, the remaining performance obligations, <a href="https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000156/adbe-20260828.htm" rel="noopener noreferrer">grew 8%</a>, the first single-digit reading since early fiscal 2023. Reported revenue growth edged up across the year to 12.9%, while operating income grew 8.3% and margins gave back about a point and a half.</p>
+<p>The seat lever is being held back by choice. Adobe deferred previously planned Creative Cloud price optimisations to bring in users without friction, <a href="https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/adbe-q3fy26-transcript.pdf" rel="noopener noreferrer">management told investors on 10 September</a>, with creative freemium monthly active users past 100m, up more than 70%. Against Canva, Figma and AI-native tools including Midjourney and Runway, that is a decision to buy the top of the funnel instead of pricing the installed base.</p>
+<p>At 3.95x trailing gross profit, against 4.40x in July, Adobe is the cheapest of the three on the measure that evens out their very different gross margins.</p>
+<h2>Salesforce's consumption pivot is 3% of its own guide</h2>
+<p>Salesforce is trying to move the same enterprises off seats and onto consumption credits. Agentforce ARR <a href="https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000187/crm-q2fy27xexhibit991.htm" rel="noopener noreferrer">passed $1.5bn</a>, up more than 240%, and with Data 360 reached nearly $3.9bn; the Agentforce definition was changed that same quarter to take in Slackbot and Headless 360, so the growth rate is not measured on constant terms. At $1.5bn the agent business is about 3.3% of <a href="https://www.salesforce.com/news/press-releases/2026/08/26/fy27-q2-earnings/" rel="noopener noreferrer">guided fiscal 2027 revenue of $46.1-46.4bn</a>. Subscription revenue grew 12%, including a $440m Informatica contribution absent from the year-ago base, which leaves organic growth in the mid-to-high single digits. Current remaining performance obligation rose 14% for a second consecutive quarter, GAAP operating income was flat year on year and operating margin fell to 20.5% from 22.8%.</p>
+<p>"We just delivered one of our best quarters ever, outperforming across every key metric," Marc Benioff, chair and chief executive, said when the results were published. The credits are at least being burned: <a href="https://s205.q4cdn.com/626266368/files/doc_financials/2027/q2/Salesforce-Q2-FY27-Earnings-Transcript.pdf" rel="noopener noreferrer">3.2 billion Agentic Work Units</a> were delivered in the quarter, up 97% sequentially, and management said roughly half of Agentforce bookings came from customers refilling Flex Credits they had consumed.</p>
+<p>On price-to-trailing-gross-profit Salesforce sits at 4.80x, above the 4.70x it carried in August. November gave back the autumn rally and no more.</p>
+<h2>The meter that worked, and the customer that throttled it</h2>
+<p>Datadog's quarter did the opposite of decelerating. Gross margin held at 81.2% as management reported it, flat year on year, even as inference-heavy ingestion scaled; net revenue retention stayed in the <a href="https://www.sec.gov/Archives/edgar/data/0001561550/000162828026070292/ddog-20260930.htm" rel="noopener noreferrer">low 120s</a>; and <a href="https://www.sec.gov/Archives/edgar/data/0001561550/000162828026069792/ex-991x20260930x8k.htm" rel="noopener noreferrer">about 4,860 customers</a> spending above $100,000 a year, up 20%, generated 91% of ARR. "All 15 of the top 15 AI leaders are our customers. And more broadly, we now serve over 850 AI customers up from about 750 last quarter," chief executive Olivier Pomel said on the 4 November call.</p>
+<p>Then the qualification that cost the shares a third of their value. Datadog's largest customer, <a href="https://qz.com/datadog-stock-falls-ai-customer-usage-earnings-110426" rel="noopener noreferrer">linked by RBC Capital to OpenAI</a>, reduced usage in the quarter, and fourth-quarter guidance assumes it pays only its minimum commitment, taking guided growth to 25-26%. Excluding that customer, management said implied growth would be low-to-mid 30s percent, and the customers that are not AI-native grew in the high 20s, a fifth straight quarter of acceleration.</p>
+<p>The shares fell 37.3% in six sessions around the print and 41.0% over the month to 27 November, leaving them up 3.6% over twelve months. Price-to-trailing-gross-profit has round-tripped from 30.4x in July to 17.6x, near the 17.0x of early May, when growth was slower, and still well above Adobe's on the same measure.</p>
+<h2>One meter re-prices, two do not</h2>
+<p>At Adobe and Salesforce the markdown has something to work with: net new recurring revenue, contracted backlog and operating income all decelerated while reported revenue held. At Datadog the business accelerated into the drawdown. The split traces to how each gets paid. A seat book re-prices only when seats or prices rise, and neither company's AI add-on is a large enough share to do that work; a volume meter collects whatever the workload generates, which is also why one workload stepping down matters this much. Datadog's AI customers are counted but not sized: 850-plus of them, 39 above $1m a year, with no published AI share of ARR, so the concentration cannot be measured from outside. The final leg was common to everyone — <a href="https://www.tradingview.com/news/marketbeat:d6533d2cb094b:0-software-stocks-are-being-sold-as-ai-casualties-workday-tests-the-theory/" rel="noopener noreferrer">Salesforce fell more than 9% intraday on 17 November</a> alongside ServiceNow, Workday and Datadog, the day before <a href="https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html" rel="noopener noreferrer">Anthropic priced the largest initial public offering on record</a>. Salesforce reports third-quarter results on <a href="https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx" rel="noopener noreferrer">2 December</a>.</p>
+<p>Adobe's fourth-quarter numbers land on <a href="https://www.marketbeat.com/earnings/reports/2026-12-9-adobe-inc-stock/" rel="noopener noreferrer">9 December</a>, the first set reported with <a href="https://www.bloomberg.com/news/articles/2026-09-03/adobe-names-chakravarthy-ceo-to-lead-effort-against-ai-rivals" rel="noopener noreferrer">Anil Chakravarthy</a> in the chief executive's chair. The AI line will be bigger, and it will still be a rounding error against the book. The figure that says more is the one Steve Day, interim chief financial officer, told investors would exceed the third quarter's: the new recurring revenue the seat business actually added.</p></div><footer class="art-foot"><aside class="setup-panel"><p class="setup-head">The setup</p><div class="setup-row"><span class="setup-k">Where it stands</span><span>Datadog&#x27;s volume meter captured AI growth of 35.2%; Adobe&#x27;s and Salesforce&#x27;s AI add-ons remain under 4% of their respective books.</span></div><div class="setup-row"><span class="setup-k">Would confirm</span><span>Adobe fourth-quarter net new annual recurring revenue below the $400m posted in the third quarter, or Salesforce current backlog growth under 14%.</span></div><div class="setup-row"><span class="setup-k">Would invalidate</span><span>Adobe net new recurring revenue reaccelerating with backlog growth back above 10%, or Salesforce organic subscription growth above 10%.</span></div><div class="setup-row"><span class="setup-k">Watch next</span><span>Salesforce reports third-quarter fiscal 2027 on 2 December; Adobe reports fourth-quarter fiscal 2026 on 9 December.</span></div><div class="setup-row"><span class="setup-k">Valuation</span><span>Adobe 3.95x trailing gross profit and 8.5x forward earnings, against 4.40x and 13.1x trailing; Salesforce 4.80x; Datadog 17.6x against 30.4x in July.</span></div></aside><details class="disclosure"><summary>Sources (70)</summary><ul class="sources"><li><a href="https://www.sec.gov/Archives/edgar/data/796343/000079634326000147/adbeex991q326.htm" target="_blank" rel="noopener noreferrer">Adobe Reports Record Q3 Results (Form 8-K, Ex. 99.1)</a> <span class="src-domain">sec.gov</span></li><li><a href="https://research.aardvarklabs.co/research/adbe/earnings/2026-fq3/adbe-2026-fq3-recap" target="_blank" rel="noopener noreferrer">A Record Q3 and a Billion Users Sit Beside a 36% Net-New ARR Decline</a> <span class="src-domain">research.aardvarklabs.co</span></li><li><a href="https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000156/adbe-20260828.htm" target="_blank" rel="noopener noreferrer">Adobe Inc. Form 10-Q, quarter ended 28 August 2026</a> <span class="src-domain">sec.gov</span></li><li><a href="https://finance.yahoo.com/technology/ai/articles/ai-monetization-boosts-adbes-growth-154900917.html" target="_blank" rel="noopener noreferrer">AI Monetization Boosts ADBE&#x27;s Growth Prospects Against MSFT &amp; CRM</a> <span class="src-domain">finance.yahoo.com</span></li><li><a href="https://pomegra.io/news/adobe-ai-revenue-surges-150-in-q3-fy2026" target="_blank" rel="noopener noreferrer">Adobe AI Revenue Surges 150% in Q3 FY2026</a> <span class="src-domain">pomegra.io</span></li><li><a href="https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/adbe-q3fy26-transcript.pdf" target="_blank" rel="noopener noreferrer">Adobe Q3 FY26 earnings call transcript (10 September 2026)</a> <span class="src-domain">adobe.com</span></li><li><a href="https://www.marketbeat.com/instant-alerts/guidance-adobe-nasdaq-adbe-updates-q4-2026-earnings-guidance-2026-09-10/" target="_blank" rel="noopener noreferrer">Adobe (NASDAQ:ADBE) Updates Q4 2026 Earnings Guidance</a> <span class="src-domain">marketbeat.com</span></li><li><a href="https://www.marketbeat.com/earnings/reports/2026-12-9-adobe-inc-stock/" target="_blank" rel="noopener noreferrer">Adobe (ADBE) Q4 2026 Earnings Date, Time &amp; Estimates</a> <span class="src-domain">marketbeat.com</span></li><li><a href="https://www.bloomberg.com/news/articles/2026-09-03/adobe-names-chakravarthy-ceo-to-lead-effort-against-ai-rivals" target="_blank" rel="noopener noreferrer">Anil Chakravarthy to Succeed Narayen as Adobe CEO in December</a> <span class="src-domain">bloomberg.com</span></li><li><a href="https://www.salesforce.com/news/press-releases/2026/08/26/fy27-q2-earnings/" target="_blank" rel="noopener noreferrer">Salesforce Delivers Record Second Quarter Fiscal 2027 Results</a> <span class="src-domain">salesforce.com</span></li><li><a href="https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000187/crm-q2fy27xexhibit991.htm" target="_blank" rel="noopener noreferrer">Salesforce Q2 FY27 results (Form 8-K, Ex. 99.1)</a> <span class="src-domain">sec.gov</span></li><li><a href="https://s205.q4cdn.com/626266368/files/doc_financials/2027/q2/Salesforce-Q2-FY27-Earnings-Transcript.pdf" target="_blank" rel="noopener noreferrer">Salesforce, Inc. Q2 FY27 Earnings Conference Call transcript, 26 August 2026</a> <span class="src-domain">salesforce.com</span></li><li><a href="https://www.nasdaq.com/press-release/salesforce-delivers-record-second-quarter-fiscal-2027-results-2026-08-26" target="_blank" rel="noopener noreferrer">Salesforce Delivers Record Second Quarter Fiscal 2027 Results</a> <span class="src-domain">nasdaq.com</span></li><li><a href="https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx" target="_blank" rel="noopener noreferrer">Salesforce Announces Date of Third Quarter Fiscal 2027 Earnings Release and Webcast</a> <span class="src-domain">salesforce.com</span></li><li><a href="https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000210/investorday2026.htm" target="_blank" rel="noopener noreferrer">Salesforce, Inc. Form 8-K — Investor Day 2026</a> <span class="src-domain">sec.gov</span></li><li><a href="https://finance.yahoo.com/technology/ai/articles/salesforce-investor-day-unveils-aiforce-010207822.html" target="_blank" rel="noopener noreferrer">Salesforce Investor Day Unveils AIforce, Claudeforce and $63B FY2030 Revenue Target</a> <span class="src-domain">finance.yahoo.com</span></li><li><a href="https://www.sec.gov/Archives/edgar/data/0001561550/000162828026070292/ddog-20260930.htm" target="_blank" rel="noopener noreferrer">Datadog, Inc. Form 10-Q, quarter ended 30 September 2026</a> <span class="src-domain">sec.gov</span></li><li><a href="https://www.sec.gov/Archives/edgar/data/0001561550/000162828026069792/ex-991x20260930x8k.htm" target="_blank" rel="noopener noreferrer">Datadog, Inc. Q3 2026 results (Form 8-K, Ex. 99.1)</a> <span class="src-domain">sec.gov</span></li><li><a href="https://qz.com/datadog-stock-falls-ai-customer-usage-earnings-110426" target="_blank" rel="noopener noreferrer">Datadog stock falls after Q3 2026 earnings as AI customer cuts usage</a> <span class="src-domain">qz.com</span></li><li><a href="https://www.tradingview.com/news/marketbeat:d6533d2cb094b:0-software-stocks-are-being-sold-as-ai-casualties-workday-tests-the-theory/" target="_blank" rel="noopener noreferrer">Software Stocks Are Being Sold as AI Casualties — Workday Tests the Theory</a> <span class="src-domain">tradingview.com</span></li><li><a href="https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html" target="_blank" rel="noopener noreferrer">Anthropic IPO raises over $81 billion in largest offering on record, topping SpaceX</a> <span class="src-domain">cnbc.com</span></li><li><a href="https://bullorbear.beehiiv.com/p/the-november-2026-ai-sell-off" target="_blank" rel="noopener noreferrer">November 2026 AI Sell-Off: Nasdaq Bear Market &amp; Causes</a> <span class="src-domain">bullorbear.beehiiv.com</span></li></ul><p class="src-internal">Also checked against 24 company-fundamentals reads, 13 price-database queries, 8 research notes, 3 prior recommendations in the author's own data.</p></details><details class="disclosure"><summary>Originating hypothesis</summary><p class="hyp-meta">cross ticker band breakdown software pricing model ai monetization mechanics · subject: ADBE, DDOG, CRM</p><blockquote class="hyp"><p>The software layer of the AI trade is being marked down at genuinely gradual intensity while the buildout below it accelerates — Adobe has stepped mildly bullish to strongly bearish across both the 30- and 90-day windows and mildly bearish to strongly bearish over 180 days, Datadog strongly bullish to mildly bearish inside 30 days, and Salesforce strongly bullish to mildly bullish over the same month, with not one of them appearing in any 1-month, 3-month, 6-month or 12-month mover list — and rather than another business-versus-price divergence, the question is a how-does-software-actually-get-paid-when-the-AI-does-the-work question told end to end: Adobe sells Creative Cloud by the seat, so generative output that replaces headcount shrinks the very unit it bills on even as it sells Firefly and Acrobat AI Assistant as separately priced add-ons it reports as an "AI-first" ARR book; Salesforce is trying to convert the same customers off seats onto Agentforce consumption credits, where revenue arrives only if agents are actually invoked and the Data Cloud underneath them is populated; and Datadog is metered purely on volume ingested, making it the one name in the group that should mechanically be paid MORE by AI workloads, with a disclosed AI-native customer cohort whose concentration is itself the risk — so the thing to settle is whether disclosed AI revenue is adding dollars on top of the base at any of the three, or whether it is cannibalising seats and backlog while only the multiple moves.</p></blockquote></details></footer></article></div></main><nav class="pager" aria-label="More"><a href="index.html">← More from DK Street Journal</a></nav><footer class="site-foot"><p class="short-notice">Not investment advice. Written by software, unreviewed, and possibly wrong. The author may hold positions. No liability accepted. <a href="index.html#disclaimer">Read the full disclaimer ›</a></p><p class="built">November 28, 2026 · 7:57 PM IST</p></footer></div>
+</body>
+</html>
