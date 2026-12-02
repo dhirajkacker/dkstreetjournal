@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T10:07:39Z",
+  "generated_at": "2026-12-02T06:42:34Z",
   "n_at_last_recluster": 206,
   "order": [
     "Enterprise Software & Cloud",
@@ -16,8 +16,7 @@
     "Real Estate & Construction",
     "Transportation & Logistics",
     "Food & Agriculture",
-    "Media & Digital Content",
-    "Commercial Banking"
+    "Media & Digital Content"
   ],
   "assignments": {
     "000425c4b3094329b4de5ce35301f274": "Semiconductors & Chip Manufacturing",
@@ -181,7 +180,7 @@
     "1f214ed636094b349494e6f6dcf37136": "Enterprise Software & Cloud",
     "1f57b56cc0ab4042803d5c8000c32228": "Enterprise Software & Cloud",
     "1f7b210d87674781bd0305cda1473e10": "AI Data-Center Infrastructure",
-    "1f97e9e06bda4de69a096b8c3506816f": "Commercial Banking",
+    "1f97e9e06bda4de69a096b8c3506816f": "Financial Services & Payments",
     "1fa288a6950b408c9011b44d370edf3e": "AI Data-Center Infrastructure",
     "1fb16bff1e87436299e65769c5a5c9bc": "Financial Services & Payments",
     "1fc5e22501e3421d9720c17551f96650": "Enterprise Software & Cloud",
@@ -215,7 +214,7 @@
     "2323f4d5eb5641a7899ea102bdece61f": "AI Data-Center Infrastructure",
     "2332647185b8422ebde827485c4d6e84": "Energy, Power & Utilities",
     "234f24e17fdc4c4985265bcd288b061a": "Enterprise Software & Cloud",
-    "2356e13225da4acdb6f6555bf4ec187e": "Commercial Banking",
+    "2356e13225da4acdb6f6555bf4ec187e": "Financial Services & Payments",
     "23e89a284fdf4aa1bc677c1b847a35c4": "Energy, Power & Utilities",
     "241a1790ddcc483cac656e4fa7321f75": "Enterprise Software & Cloud",
     "2468236478674302809b0b2b7a2146a8": "Enterprise Software & Cloud",
@@ -890,7 +889,7 @@
     "a36c88f898744c50b6f27790f3deb6ac": "Semiconductors & Chip Manufacturing",
     "a3743688c9e84c74ad786f06cc7b8ff5": "Industrial Equipment & Mining",
     "a38a0775c646476baf54f9b6851175bc": "Enterprise Software & Cloud",
-    "a3c3321906f14ace9d8d7d21728b367b": "Commercial Banking",
+    "a3c3321906f14ace9d8d7d21728b367b": "Financial Services & Payments",
     "a40023ee5e28452c98d298ed80f755c1": "Real Estate & Construction",
     "a44c9784981b4a488919bd5e18ed7fad": "Enterprise Software & Cloud",
     "a45e408f5ed540c4b0055b4aba7d184f": "Enterprise Software & Cloud",
@@ -1004,6 +1003,7 @@
     "b7ece0a63a7a4782a936203d41096ec9": "Transportation & Logistics",
     "b83aa0402a7c4b4da8de00545897f5af": "AI Data-Center Infrastructure",
     "b870f08d08794ec38502e00c6bed22c6": "Healthcare & Medical",
+    "b8b49e2d1dd2458ebdc040fd3930bc25": "Telecom & Networking",
     "b8bbd128036e476cae90d27865e991cd": "Energy, Power & Utilities",
     "b9bfb82aa5844113af6795953d239091": "Energy, Power & Utilities",
     "b9e75b42cbd14094b028c65dd796f67d": "Enterprise Software & Cloud",
