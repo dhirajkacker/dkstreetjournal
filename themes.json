@@ -17,7 +17,8 @@
     "Transportation & Logistics",
     "Food & Agriculture",
     "Media & Digital Content",
-    "IT Services"
+    "IT Services",
+    "Automotive Technology"
   ],
   "assignments": {
     "000425c4b3094329b4de5ce35301f274": "Semiconductors & Chip Manufacturing",
@@ -160,6 +161,7 @@
     "19a9fc7d6ade456783d9187b99cd4465": "Energy, Power & Utilities",
     "1a07bf4ca82b487885fe32f3e4da439d": "Transportation & Logistics",
     "1a1436df282246c49056239db3d96602": "Enterprise Software & Cloud",
+    "1a221df15d9b4087912387aba12060b0": "Automotive Technology",
     "1a2f046cac9e4dca80077c4a2ff43d43": "AI Data-Center Infrastructure",
     "1a44b30c2cd940ba9b1e14cd47784146": "Enterprise Software & Cloud",
     "1a5212baa69d4200a8a0938c1c98febe": "Healthcare & Medical",
