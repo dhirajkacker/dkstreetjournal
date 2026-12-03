@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:42:34Z",
+  "generated_at": "2026-12-03T07:24:18Z",
   "n_at_last_recluster": 206,
   "order": [
     "Enterprise Software & Cloud",
@@ -17,7 +17,6 @@
     "Transportation & Logistics",
     "Food & Agriculture",
     "Media & Digital Content",
-    "Data Storage Hardware",
     "IT Services"
   ],
   "assignments": {
@@ -457,6 +456,7 @@
     "4ffd764fd19440c8a49f21717e57f6b5": "Energy, Power & Utilities",
     "5030e4bd8823467ab3f3db8d730c97ba": "Semiconductors & Chip Manufacturing",
     "50832333bd08404c94d24750627bd6a8": "Enterprise Software & Cloud",
+    "50ea6301c41e4f5f8a8c2e746dd28c17": "AI Data-Center Infrastructure",
     "51128a44fe4242a9bbae0de6d1835bea": "Semiconductors & Chip Manufacturing",
     "5131aba101244630a97bec909f5362f3": "Retail & Consumer Services",
     "5142d180202c4a82928d0ddd714487cd": "Retail & Consumer Services",
@@ -813,7 +813,7 @@
     "9614f7ab9d1d4d77856d98aaed169c95": "Energy, Power & Utilities",
     "963addbdba4e492bb0b37f6a002fdd89": "AI Data-Center Infrastructure",
     "965346dc301345a8af34e480fa0d24be": "Enterprise Software & Cloud",
-    "9654b4d6d1d440e1a753cc006cf97860": "Data Storage Hardware",
+    "9654b4d6d1d440e1a753cc006cf97860": "AI Data-Center Infrastructure",
     "96659d9fd4474edfad4d50e8d1e62154": "AI Data-Center Infrastructure",
     "9694c06437614595963045936442a216": "AI Data-Center Infrastructure",
     "969636fb64fa4039b677183ce1609dd7": "Energy, Power & Utilities",
