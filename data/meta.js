@@ -1479,8 +1479,8 @@ window.DKSJ.meta = {
   }
  ],
  "n_categories": 275,
- "n_changed": 0,
- "n_memo": 65,
+ "n_changed": 2,
+ "n_memo": 67,
  "net_down": 0,
  "net_up": 0,
  "sectors": [

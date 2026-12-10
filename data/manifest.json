@@ -3,7 +3,7 @@
  "files": {
   "data/meta.js": {
    "bytes": 36433,
-   "sha256": "56a81231f653339eb19e26cbb7b313444bf1979281d4f2c0b3e3065b32b11a35"
+   "sha256": "da886183c0c95bbae928717f3839c2d10438e5abab7e2d0e882e615a2c683a67"
   },
   "data/sectors/aerospace-defence-space.js": {
    "bytes": 59803,
@@ -26,8 +26,8 @@
    "sha256": "571a33ef2123c0f9fb96d80300228d65e85ff545514f88fb373f73d722ce6a37"
   },
   "data/sectors/funds-etfs-preferreds-crypto.js": {
-   "bytes": 174706,
-   "sha256": "8b02c7838e0bea775aba44672c4b15d70d2a5849143c2d023be7b755757bf05e"
+   "bytes": 177381,
+   "sha256": "04acce20420203b7595f77b95c68638ecb5bc8b18110db622b919cd9d12773ff"
   },
   "data/sectors/healthcare-services-devices-tools.js": {
    "bytes": 148108,
