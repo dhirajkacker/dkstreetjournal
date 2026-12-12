@@ -3,7 +3,7 @@
  "files": {
   "data/meta.js": {
    "bytes": 39127,
-   "sha256": "92da58fa2ebfc656f19df11ff26a5ab088de6eb39efdf2d0f7613cc3146cbd30"
+   "sha256": "729adb1a7b5065a501a6b604a8eb3dbbaf2dd1aead66245d84e4b97b8773e301"
   },
   "data/sectors/aerospace-defence-space.js": {
    "bytes": 464048,
@@ -66,8 +66,8 @@
    "sha256": "5c9f8dfb43768147226a7e8e5905cca3ef5018aba1bbfc457dc347f18b4a5a0f"
   },
   "data/sectors/semiconductors-hardware-data-centres.js": {
-   "bytes": 1437492,
-   "sha256": "4119777f4e61d7f995907177a677a671aa245de81953a07249335c5ed6333e45"
+   "bytes": 1480593,
+   "sha256": "c3c01b1a72d4c05c460419b7ebe4f00edf4557a8b221b659c9a8b923cfb8b27a"
   },
   "data/sectors/software-internet-cybersecurity.js": {
    "bytes": 1663288,
