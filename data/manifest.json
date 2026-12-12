@@ -3,7 +3,7 @@
  "files": {
   "data/meta.js": {
    "bytes": 39127,
-   "sha256": "729adb1a7b5065a501a6b604a8eb3dbbaf2dd1aead66245d84e4b97b8773e301"
+   "sha256": "4df571dbf8e5559ea49bc510e4183d95fb65634b424e125958f8c7eacf0d5dfd"
   },
   "data/sectors/aerospace-defence-space.js": {
    "bytes": 464048,
@@ -35,7 +35,7 @@
   },
   "data/sectors/industrials-machinery-construction.js": {
    "bytes": 1419222,
-   "sha256": "74eabde088f1fe0b7750d74e6f27576c121622ebb79da511def7d938693d1db9"
+   "sha256": "668a092effe26c3b06e510d55491c2ff831de128f39034b1f11f8c3f8a5ce6da"
   },
   "data/sectors/insurance.js": {
    "bytes": 626116,
@@ -66,8 +66,8 @@
    "sha256": "5c9f8dfb43768147226a7e8e5905cca3ef5018aba1bbfc457dc347f18b4a5a0f"
   },
   "data/sectors/semiconductors-hardware-data-centres.js": {
-   "bytes": 1480593,
-   "sha256": "c3c01b1a72d4c05c460419b7ebe4f00edf4557a8b221b659c9a8b923cfb8b27a"
+   "bytes": 1518957,
+   "sha256": "10c6f5dbdf5f29f34f18a3c5470b4f0302b45d3e22b70c8025beda2eb682d642"
   },
   "data/sectors/software-internet-cybersecurity.js": {
    "bytes": 1663288,
