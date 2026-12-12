@@ -3,45 +3,45 @@ window.DKSJ.meta = {
  "agents": [
   {
    "counts": {
-    "BUY": 9,
-    "SELL NOW": 272,
-    "UNSURE": 174,
-    "WATCH FOR BUY": 1952,
-    "WATCH FOR SELL": 299
+    "BUY": 11,
+    "SELL NOW": 315,
+    "UNSURE": 238,
+    "WATCH FOR BUY": 2421,
+    "WATCH FOR SELL": 364
    },
    "counts_h": {
     "10": {
-     "BUY": 612,
-     "SELL NOW": 272,
-     "UNSURE": 82,
-     "WATCH FOR BUY": 1453,
-     "WATCH FOR SELL": 287
+     "BUY": 732,
+     "SELL NOW": 315,
+     "UNSURE": 109,
+     "WATCH FOR BUY": 1848,
+     "WATCH FOR SELL": 345
     },
     "15": {
-     "BUY": 214,
-     "SELL NOW": 272,
-     "UNSURE": 130,
-     "WATCH FOR BUY": 1798,
-     "WATCH FOR SELL": 292
+     "BUY": 267,
+     "SELL NOW": 315,
+     "UNSURE": 177,
+     "WATCH FOR BUY": 2238,
+     "WATCH FOR SELL": 352
     },
     "20": {
-     "BUY": 58,
-     "SELL NOW": 272,
-     "UNSURE": 174,
-     "WATCH FOR BUY": 1904,
-     "WATCH FOR SELL": 298
+     "BUY": 71,
+     "SELL NOW": 315,
+     "UNSURE": 234,
+     "WATCH FOR BUY": 2367,
+     "WATCH FOR SELL": 362
     },
     "25": {
-     "BUY": 9,
-     "SELL NOW": 272,
-     "UNSURE": 174,
-     "WATCH FOR BUY": 1952,
-     "WATCH FOR SELL": 299
+     "BUY": 11,
+     "SELL NOW": 315,
+     "UNSURE": 238,
+     "WATCH FOR BUY": 2421,
+     "WATCH FOR SELL": 364
     }
    },
    "id": "a1",
-   "n_calls": 2706,
-   "n_memos": 2706,
+   "n_calls": 3349,
+   "n_memos": 3349,
    "name": "Muse"
   },
   {
@@ -88,52 +88,67 @@ window.DKSJ.meta = {
    "name": "Opus 5.5"
   }
  ],
- "asOf": "Dec 11, 2026",
+ "asOf": "Dec 10, 2026",
  "counts": {
-  "BUY": 9,
-  "SELL NOW": 295,
-  "UNSURE": 198,
-  "WATCH FOR BUY": 1963,
-  "WATCH FOR SELL": 308
+  "BUY": 11,
+  "SELL NOW": 328,
+  "UNSURE": 260,
+  "WATCH FOR BUY": 2425,
+  "WATCH FOR SELL": 370
  },
  "counts_h": {
   "10": {
-   "BUY": 616,
-   "SELL NOW": 295,
-   "UNSURE": 86,
-   "WATCH FOR BUY": 1471,
-   "WATCH FOR SELL": 295
+   "BUY": 733,
+   "SELL NOW": 328,
+   "UNSURE": 113,
+   "WATCH FOR BUY": 1862,
+   "WATCH FOR SELL": 350
   },
   "15": {
-   "BUY": 216,
-   "SELL NOW": 295,
-   "UNSURE": 146,
-   "WATCH FOR BUY": 1813,
-   "WATCH FOR SELL": 301
+   "BUY": 267,
+   "SELL NOW": 328,
+   "UNSURE": 192,
+   "WATCH FOR BUY": 2245,
+   "WATCH FOR SELL": 358
   },
   "20": {
-   "BUY": 58,
-   "SELL NOW": 295,
-   "UNSURE": 198,
-   "WATCH FOR BUY": 1915,
-   "WATCH FOR SELL": 307
+   "BUY": 71,
+   "SELL NOW": 328,
+   "UNSURE": 257,
+   "WATCH FOR BUY": 2372,
+   "WATCH FOR SELL": 368
   },
   "25": {
-   "BUY": 9,
-   "SELL NOW": 295,
-   "UNSURE": 198,
-   "WATCH FOR BUY": 1963,
-   "WATCH FOR SELL": 308
+   "BUY": 11,
+   "SELL NOW": 328,
+   "UNSURE": 260,
+   "WATCH FOR BUY": 2425,
+   "WATCH FOR SELL": 370
   }
  },
  "families": [
   {
-   "count": 249,
+   "count": 369,
+   "name": "Banks, Lending & Consumer Credit",
+   "slug": "banks-lending-consumer-credit"
+  },
+  {
+   "count": 272,
+   "name": "Software, Internet & Cybersecurity",
+   "slug": "software-internet-cybersecurity"
+  },
+  {
+   "count": 258,
    "name": "Industrials, Machinery & Construction",
    "slug": "industrials-machinery-construction"
   },
   {
-   "count": 230,
+   "count": 234,
+   "name": "Funds, ETFs, Preferreds & Crypto",
+   "slug": "funds-etfs-preferreds-crypto"
+  },
+  {
+   "count": 231,
    "name": "Biotech & Pharmaceuticals",
    "slug": "biotech-pharmaceuticals"
   },
@@ -141,11 +156,6 @@ window.DKSJ.meta = {
    "count": 223,
    "name": "Semiconductors, Hardware & Data Centres",
    "slug": "semiconductors-hardware-data-centres"
-  },
-  {
-   "count": 216,
-   "name": "Funds, ETFs, Preferreds & Crypto",
-   "slug": "funds-etfs-preferreds-crypto"
   },
   {
    "count": 200,
@@ -158,17 +168,17 @@ window.DKSJ.meta = {
    "slug": "retail-restaurants-travel-leisure"
   },
   {
-   "count": 181,
+   "count": 183,
    "name": "Mining, Metals, Chemicals & Agriculture",
    "slug": "mining-metals-chemicals-agriculture"
   },
   {
-   "count": 179,
+   "count": 180,
    "name": "Real Estate & Telecom Infrastructure",
    "slug": "real-estate-telecom-infrastructure"
   },
   {
-   "count": 173,
+   "count": 177,
    "name": "Oil, Gas & Energy Services",
    "slug": "oil-gas-energy-services"
   },
@@ -206,27 +216,197 @@ window.DKSJ.meta = {
    "count": 84,
    "name": "Aerospace, Defence & Space",
    "slug": "aerospace-defence-space"
-  },
-  {
-   "count": 62,
-   "name": "Software, Internet & Cybersecurity",
-   "slug": "software-internet-cybersecurity"
-  },
-  {
-   "count": 10,
-   "name": "Banks, Lending & Consumer Credit",
-   "slug": "banks-lending-consumer-credit"
   }
  ],
  "grouping": "categories-v2",
  "groups": [
+  {
+   "count": 162,
+   "fam": "Banks, Lending & Consumer Credit",
+   "name": "Regional & Community Banks"
+  },
+  {
+   "count": 29,
+   "fam": "Banks, Lending & Consumer Credit",
+   "name": "Large & Mid-Cap Banks"
+  },
+  {
+   "count": 29,
+   "fam": "Banks, Lending & Consumer Credit",
+   "name": "Middle-Market Credit (BDCs)"
+  },
+  {
+   "count": 28,
+   "fam": "Banks, Lending & Consumer Credit",
+   "name": "International Banks"
+  },
+  {
+   "count": 26,
+   "fam": "Banks, Lending & Consumer Credit",
+   "name": "Payment Networks & Processors"
+  },
+  {
+   "count": 13,
+   "fam": "Banks, Lending & Consumer Credit",
+   "name": "Investment Banking & Advisory"
+  },
+  {
+   "count": 12,
+   "fam": "Banks, Lending & Consumer Credit",
+   "name": "Credit Cards, Consumer Lending & Student Loans"
+  },
+  {
+   "count": 11,
+   "fam": "Banks, Lending & Consumer Credit",
+   "name": "Mortgage REITs & Agency RMBS"
+  },
+  {
+   "count": 11,
+   "fam": "Banks, Lending & Consumer Credit",
+   "name": "Specialty Finance"
+  },
+  {
+   "count": 8,
+   "fam": "Banks, Lending & Consumer Credit",
+   "name": "Mortgage Finance"
+  },
+  {
+   "count": 7,
+   "fam": "Banks, Lending & Consumer Credit",
+   "name": "Consumer Lending"
+  },
+  {
+   "count": 7,
+   "fam": "Banks, Lending & Consumer Credit",
+   "name": "Digital Banks, Neobanks & Fintech"
+  },
+  {
+   "count": 6,
+   "fam": "Banks, Lending & Consumer Credit",
+   "name": "European Banks"
+  },
+  {
+   "count": 6,
+   "fam": "Banks, Lending & Consumer Credit",
+   "name": "Fintech"
+  },
+  {
+   "count": 5,
+   "fam": "Banks, Lending & Consumer Credit",
+   "name": "Canadian Banks"
+  },
+  {
+   "count": 5,
+   "fam": "Banks, Lending & Consumer Credit",
+   "name": "Residential Mortgage Banking"
+  },
+  {
+   "count": 4,
+   "fam": "Banks, Lending & Consumer Credit",
+   "name": "Commercial Real Estate Finance"
+  },
+  {
+   "count": 37,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "IT Services & Consulting"
+  },
+  {
+   "count": 28,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Vertical SaaS"
+  },
+  {
+   "count": 25,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Cybersecurity"
+  },
+  {
+   "count": 22,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "DevTools/Design"
+  },
+  {
+   "count": 19,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Commerce/Payments SW"
+  },
+  {
+   "count": 17,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Global E-commerce & Specialised Marketplaces"
+  },
+  {
+   "count": 16,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Consumer Internet/Media"
+  },
+  {
+   "count": 16,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Data/Analytics Apps"
+  },
+  {
+   "count": 14,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Front-Office SaaS"
+  },
+  {
+   "count": 12,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "ERP/Back-Office"
+  },
+  {
+   "count": 11,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Social & Community Platforms"
+  },
+  {
+   "count": 10,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Security/Compliance Apps"
+  },
+  {
+   "count": 8,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Storage/Data Mgmt"
+  },
+  {
+   "count": 7,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Cloud Infrastructure & Application Software"
+  },
+  {
+   "count": 7,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Data Platforms"
+  },
+  {
+   "count": 7,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Shopping & Service Discovery"
+  },
+  {
+   "count": 6,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Dev Platforms/APIs"
+  },
+  {
+   "count": 5,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Property & Vehicle Marketplaces"
+  },
+  {
+   "count": 5,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Search, Browsers & Consumer Internet"
+  },
   {
    "count": 24,
    "fam": "Industrials, Machinery & Construction",
    "name": "Building Products, Components & Envelope"
   },
   {
-   "count": 22,
+   "count": 24,
    "fam": "Industrials, Machinery & Construction",
    "name": "Electrical Equipment, Cables & Grid Components"
   },
@@ -241,12 +421,12 @@ window.DKSJ.meta = {
    "name": "Diversified Conglomerates & Holding Companies"
   },
   {
-   "count": 15,
+   "count": 16,
    "fam": "Industrials, Machinery & Construction",
    "name": "Diversified Industrial Components"
   },
   {
-   "count": 13,
+   "count": 14,
    "fam": "Industrials, Machinery & Construction",
    "name": "Engineering, Construction & Infrastructure Services"
   },
@@ -261,9 +441,14 @@ window.DKSJ.meta = {
    "name": "Aggregates & Cement"
   },
   {
-   "count": 11,
+   "count": 12,
    "fam": "Industrials, Machinery & Construction",
    "name": "HVAC, Refrigeration & Building Systems"
+  },
+  {
+   "count": 11,
+   "fam": "Industrials, Machinery & Construction",
+   "name": "Power Generation, Engines & Propulsion"
   },
   {
    "count": 11,
@@ -273,22 +458,17 @@ window.DKSJ.meta = {
   {
    "count": 10,
    "fam": "Industrials, Machinery & Construction",
-   "name": "Power Generation, Engines & Propulsion"
-  },
-  {
-   "count": 10,
-   "fam": "Industrials, Machinery & Construction",
    "name": "Pumps, Valves & Filtration"
   },
   {
    "count": 9,
    "fam": "Industrials, Machinery & Construction",
-   "name": "Facility Operations & Support Services"
+   "name": "Construction, Agricultural & Heavy Equipment"
   },
   {
-   "count": 8,
+   "count": 9,
    "fam": "Industrials, Machinery & Construction",
-   "name": "Construction, Agricultural & Heavy Equipment"
+   "name": "Facility Operations & Support Services"
   },
   {
    "count": 7,
@@ -318,12 +498,12 @@ window.DKSJ.meta = {
   {
    "count": 6,
    "fam": "Industrials, Machinery & Construction",
-   "name": "Testing, Inspection, Certification & Safety"
+   "name": "Industrial Distribution & MRO"
   },
   {
-   "count": 5,
+   "count": 6,
    "fam": "Industrials, Machinery & Construction",
-   "name": "Industrial Distribution & MRO"
+   "name": "Testing, Inspection, Certification & Safety"
   },
   {
    "count": 5,
@@ -336,12 +516,47 @@ window.DKSJ.meta = {
    "name": "Protective Equipment & Ordnance"
   },
   {
-   "count": 4,
+   "count": 5,
    "fam": "Industrials, Machinery & Construction",
    "name": "Specialty Building & Industrial Products"
   },
   {
-   "count": 75,
+   "count": 133,
+   "fam": "Funds, ETFs, Preferreds & Crypto",
+   "name": "Closed-End Funds"
+  },
+  {
+   "count": 52,
+   "fam": "Funds, ETFs, Preferreds & Crypto",
+   "name": "Preferred Shares & Subordinated Notes"
+  },
+  {
+   "count": 15,
+   "fam": "Funds, ETFs, Preferreds & Crypto",
+   "name": "Crypto & Digital Assets"
+  },
+  {
+   "count": 14,
+   "fam": "Funds, ETFs, Preferreds & Crypto",
+   "name": "Country & Regional ETFs"
+  },
+  {
+   "count": 8,
+   "fam": "Funds, ETFs, Preferreds & Crypto",
+   "name": "ETFs \u2014 Broad, Thematic & Commodity"
+  },
+  {
+   "count": 7,
+   "fam": "Funds, ETFs, Preferreds & Crypto",
+   "name": "Bitcoin Miners"
+  },
+  {
+   "count": 5,
+   "fam": "Funds, ETFs, Preferreds & Crypto",
+   "name": "Nuclear & Uranium ETFs"
+  },
+  {
+   "count": 76,
    "fam": "Biotech & Pharmaceuticals",
    "name": "Biotech \u2014 Platform, Clinical-Stage & Other Therapeutics"
   },
@@ -454,41 +669,6 @@ window.DKSJ.meta = {
    "count": 6,
    "fam": "Semiconductors, Hardware & Data Centres",
    "name": "Technology Distributors"
-  },
-  {
-   "count": 128,
-   "fam": "Funds, ETFs, Preferreds & Crypto",
-   "name": "Closed-End Funds"
-  },
-  {
-   "count": 44,
-   "fam": "Funds, ETFs, Preferreds & Crypto",
-   "name": "Preferred Shares & Subordinated Notes"
-  },
-  {
-   "count": 15,
-   "fam": "Funds, ETFs, Preferreds & Crypto",
-   "name": "Crypto & Digital Assets"
-  },
-  {
-   "count": 11,
-   "fam": "Funds, ETFs, Preferreds & Crypto",
-   "name": "Country & Regional ETFs"
-  },
-  {
-   "count": 7,
-   "fam": "Funds, ETFs, Preferreds & Crypto",
-   "name": "Bitcoin Miners"
-  },
-  {
-   "count": 6,
-   "fam": "Funds, ETFs, Preferreds & Crypto",
-   "name": "ETFs \u2014 Broad, Thematic & Commodity"
-  },
-  {
-   "count": 5,
-   "fam": "Funds, ETFs, Preferreds & Crypto",
-   "name": "Nuclear & Uranium ETFs"
   },
   {
    "count": 15,
@@ -773,6 +953,11 @@ window.DKSJ.meta = {
   {
    "count": 7,
    "fam": "Mining, Metals, Chemicals & Agriculture",
+   "name": "Rare Earth & Battery Metals"
+  },
+  {
+   "count": 7,
+   "fam": "Mining, Metals, Chemicals & Agriculture",
    "name": "Steel Producers"
   },
   {
@@ -788,6 +973,11 @@ window.DKSJ.meta = {
   {
    "count": 6,
    "fam": "Mining, Metals, Chemicals & Agriculture",
+   "name": "Copper & Diversified Miners"
+  },
+  {
+   "count": 6,
+   "fam": "Mining, Metals, Chemicals & Agriculture",
    "name": "Critical Minerals \u2014 Exploration & Development"
   },
   {
@@ -796,19 +986,9 @@ window.DKSJ.meta = {
    "name": "Gold \u2014 Development & Exploration"
   },
   {
-   "count": 6,
-   "fam": "Mining, Metals, Chemicals & Agriculture",
-   "name": "Rare Earth & Battery Metals"
-  },
-  {
    "count": 5,
    "fam": "Mining, Metals, Chemicals & Agriculture",
    "name": "Advanced Polymers & Polyolefins"
-  },
-  {
-   "count": 5,
-   "fam": "Mining, Metals, Chemicals & Agriculture",
-   "name": "Copper & Diversified Miners"
   },
   {
    "count": 5,
@@ -908,6 +1088,11 @@ window.DKSJ.meta = {
   {
    "count": 5,
    "fam": "Real Estate & Telecom Infrastructure",
+   "name": "Retail REITs \u2014 Malls, Outlets & Centres"
+  },
+  {
+   "count": 5,
+   "fam": "Real Estate & Telecom Infrastructure",
    "name": "Self-Storage & Records REITs"
   },
   {
@@ -921,11 +1106,6 @@ window.DKSJ.meta = {
    "name": "Urban Mixed-Use Destinations"
   },
   {
-   "count": 4,
-   "fam": "Real Estate & Telecom Infrastructure",
-   "name": "Retail REITs \u2014 Malls, Outlets & Centres"
-  },
-  {
    "count": 20,
    "fam": "Oil, Gas & Energy Services",
    "name": "Diversified Midstream"
@@ -936,7 +1116,7 @@ window.DKSJ.meta = {
    "name": "Oilfield Services, Equipment & Logistics"
   },
   {
-   "count": 14,
+   "count": 15,
    "fam": "Oil, Gas & Energy Services",
    "name": "Refining & Fuel Marketing"
   },
@@ -969,6 +1149,11 @@ window.DKSJ.meta = {
    "count": 8,
    "fam": "Oil, Gas & Energy Services",
    "name": "Drilling & Offshore Services"
+  },
+  {
+   "count": 7,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "Appalachian gas E&P"
   },
   {
    "count": 7,
@@ -1014,11 +1199,6 @@ window.DKSJ.meta = {
    "count": 5,
    "fam": "Oil, Gas & Energy Services",
    "name": "Oilfield Water, Chemicals & Proppants"
-  },
-  {
-   "count": 4,
-   "fam": "Oil, Gas & Energy Services",
-   "name": "Appalachian gas E&P"
   },
   {
    "count": 13,
@@ -1434,96 +1614,6 @@ window.DKSJ.meta = {
    "count": 5,
    "fam": "Aerospace, Defence & Space",
    "name": "Unmanned, Autonomous & eVTOL Systems"
-  },
-  {
-   "count": 13,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Commerce/Payments SW"
-  },
-  {
-   "count": 12,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "DevTools/Design"
-  },
-  {
-   "count": 9,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Front-Office SaaS"
-  },
-  {
-   "count": 5,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Data/Analytics Apps"
-  },
-  {
-   "count": 3,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Cybersecurity"
-  },
-  {
-   "count": 3,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Data Platforms"
-  },
-  {
-   "count": 3,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Dev Platforms/APIs"
-  },
-  {
-   "count": 3,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "ERP/Back-Office"
-  },
-  {
-   "count": 3,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Global E-commerce & Specialised Marketplaces"
-  },
-  {
-   "count": 2,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Cloud Infrastructure & Application Software"
-  },
-  {
-   "count": 2,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "IT Services & Consulting"
-  },
-  {
-   "count": 2,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Vertical SaaS"
-  },
-  {
-   "count": 1,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Consumer Internet/Media"
-  },
-  {
-   "count": 1,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Security/Compliance Apps"
-  },
-  {
-   "count": 7,
-   "fam": "Banks, Lending & Consumer Credit",
-   "name": "Specialty Finance"
-  },
-  {
-   "count": 1,
-   "fam": "Banks, Lending & Consumer Credit",
-   "name": "Digital Banks, Neobanks & Fintech"
-  },
-  {
-   "count": 1,
-   "fam": "Banks, Lending & Consumer Credit",
-   "name": "International Banks"
-  },
-  {
-   "count": 1,
-   "fam": "Banks, Lending & Consumer Credit",
-   "name": "Investment Banking & Advisory"
   }
  ],
  "hurdle_default": 25,
@@ -1533,20 +1623,35 @@ window.DKSJ.meta = {
   20,
   25
  ],
- "n_categories": 261,
+ "n_categories": 279,
  "n_changed": 0,
- "n_memo": 2706,
- "n_memo_pages": 2706,
+ "n_memo": 3349,
+ "n_memo_pages": 3349,
  "net_down": 0,
  "net_up": 0,
  "sectors": [
   {
-   "count": 249,
+   "count": 369,
+   "name": "Banks, Lending & Consumer Credit",
+   "slug": "banks-lending-consumer-credit"
+  },
+  {
+   "count": 272,
+   "name": "Software, Internet & Cybersecurity",
+   "slug": "software-internet-cybersecurity"
+  },
+  {
+   "count": 258,
    "name": "Industrials, Machinery & Construction",
    "slug": "industrials-machinery-construction"
   },
   {
-   "count": 230,
+   "count": 234,
+   "name": "Funds, ETFs, Preferreds & Crypto",
+   "slug": "funds-etfs-preferreds-crypto"
+  },
+  {
+   "count": 231,
    "name": "Biotech & Pharmaceuticals",
    "slug": "biotech-pharmaceuticals"
   },
@@ -1554,11 +1659,6 @@ window.DKSJ.meta = {
    "count": 223,
    "name": "Semiconductors, Hardware & Data Centres",
    "slug": "semiconductors-hardware-data-centres"
-  },
-  {
-   "count": 216,
-   "name": "Funds, ETFs, Preferreds & Crypto",
-   "slug": "funds-etfs-preferreds-crypto"
   },
   {
    "count": 200,
@@ -1571,17 +1671,17 @@ window.DKSJ.meta = {
    "slug": "retail-restaurants-travel-leisure"
   },
   {
-   "count": 181,
+   "count": 183,
    "name": "Mining, Metals, Chemicals & Agriculture",
    "slug": "mining-metals-chemicals-agriculture"
   },
   {
-   "count": 179,
+   "count": 180,
    "name": "Real Estate & Telecom Infrastructure",
    "slug": "real-estate-telecom-infrastructure"
   },
   {
-   "count": 173,
+   "count": 177,
    "name": "Oil, Gas & Energy Services",
    "slug": "oil-gas-energy-services"
   },
@@ -1619,17 +1719,7 @@ window.DKSJ.meta = {
    "count": 84,
    "name": "Aerospace, Defence & Space",
    "slug": "aerospace-defence-space"
-  },
-  {
-   "count": 62,
-   "name": "Software, Internet & Cybersecurity",
-   "slug": "software-internet-cybersecurity"
-  },
-  {
-   "count": 10,
-   "name": "Banks, Lending & Consumer Credit",
-   "slug": "banks-lending-consumer-credit"
   }
  ],
- "total": 2745
+ "total": 3349
 };
