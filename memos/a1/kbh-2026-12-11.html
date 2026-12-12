@@ -56,7 +56,6 @@ article ul,article ol{padding-left:20px;margin:6px 0}
 .callbox p{margin:4px 0;text-align:left}
 .vhead{font-size:14px;font-weight:700;color:#2456E6;margin:12px 0 6px}
 .panel{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:6px 0}
-@media screen and (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
 .tile{background:#EEF3FE;border-radius:6px;padding:7px 9px}
 .tile .tname{font-size:11px;font-weight:600;color:#3B4A6B;line-height:1.25}
 .tile .tval{font-size:19px;font-weight:700;margin:2px 0;color:#14213D;line-height:1.15}
@@ -74,14 +73,13 @@ article thead th,article tr.hdr th{background:#2456E6;color:#fff;font-weight:600
 article tbody tr:nth-child(even) td,article tbody tr:nth-child(even) th{background:#EEF3FE}
 article td.num,article th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 article caption{caption-side:top;text-align:left;font-weight:700;color:#14213D;padding:2px 0 4px}
-.tblwrap{overflow-x:auto;margin:8px 0}
+.tblwrap{margin:8px 0}
 figure{margin:10px 0}
 figure.chart img{width:100%;height:auto;border:0;display:block}
 figcaption{font-size:.85em;color:#5B6475;margin-top:3px}
 /* the price chart beside its key-figures table */
 .side{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:start}
 .side figure{margin:0}
-@media screen and (max-width:760px){.side{grid-template-columns:1fr}}
 .toc{columns:2;font-size:.92em}
 .toc a{color:#14213D;text-decoration:none}
 footer{margin-top:24px;border-top:1px solid #D9E1F5;padding-top:14px}
@@ -130,6 +128,14 @@ footer p{font-size:12px;color:#5B6475;margin:0}
   #contents{break-after:page}
 }
 </style>
+<style media="screen">
+/* Screen only. A separate block because the PDF renderer (WeasyPrint)
+   cannot parse media FEATURES and does not know overflow-x — it warned on
+   every memo — and it skips a stylesheet whose media is not print. */
+@media (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
+.tblwrap{overflow-x:auto}
+@media (max-width:760px){.side{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -139,7 +145,7 @@ footer p{font-size:12px;color:#5B6475;margin:0}
 <p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="pill"><span class="pd r4"></span>KBH · WATCH FOR BUY · low conviction</span><span style="color:#5B6475;font-size:13px">Investment memo by Muse · Dec 11, 2026 · <a href="kbh-2026-12-11.pdf">Download PDF</a></span></p></div>
 <article>
 <h1 class='memotitle'>KB Home (KBH) — Investment Memo</h1>
-<p class="titleline">KB Home (KBH) | Dec 11, 2026 | Closing price $43.63 on Dec 10, 2026</p>
+<p class="titleline">KB Home (KBH) | Dec 11, 2026 | Closing price $43.63 on Dec 10, 2026 | Market cap $2.65B</p>
 <div class="callbox"><div class="cbrow"><span><span class="pd r4" style="display:inline-block;margin-right:6px"></span><span class="cbcall call r4">WATCH FOR BUY</span> · KBH <span style="font-weight:400">at the 25% hurdle</span></span><span><strong>Low conviction</strong></span></div><div class="cbrow"><span>Expected return: <strong>+15.9%/yr</strong> over 36 months</span><span></span></div><table class="ladder"><thead><tr><th>Hurdle</th><th>Call</th><th>Price needed in 36 months</th><th>Buy-below</th></tr></thead><tbody><tr><td>10% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$58.07</td><td>becomes a BUY at or below $50.98</td></tr><tr><td>15% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$66.36</td><td>becomes a BUY at or below $44.62</td></tr><tr><td>20% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$75.39</td><td>becomes a BUY at or below $39.27</td></tr><tr><td>25% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$85.21</td><td>becomes a BUY at or below $34.74</td></tr></tbody></table><p style="font-size:13px;color:#374151">0.70 times book, return 15.9%, price below averages — close $43.63 on Dec 10, 2026</p></div><h2>Valuation at a glance — KBH</h2><div class="panel"><div class="tile"><div class="tname">Price / earnings (trailing)</div><div class="tval">12.3x</div><div class="tsub">5-yr median 7.2x (71% above)<br>Peers 14.4x (14% below)</div></div><div class="tile key"><div class="tname">Price / earnings (forward)</div><div class="tval">12.3x</div><div class="tsub">Peers 15.7x (22% below)</div></div><div class="tile"><div class="tname">Forward P/E / growth</div><div class="tval">1.1x</div><div class="tsub"></div></div><div class="tile"><div class="tname">Price / sales</div><div class="tval">0.5x</div><div class="tsub">5-yr median 0.7x (22% below)<br>Peers 1.3x (62% below)</div></div><div class="tile"><div class="tname">Price / gross profit</div><div class="tval">3.1x</div><div class="tsub">5-yr median 3.1x (2% above)<br>Peers 6.0x (49% below)</div></div><div class="tile"><div class="tname">Price / free cash flow</div><div class="tval">83.8x</div><div class="tsub">5-yr median 17.1x (389% above)<br>Peers 17.9x (367% above)</div></div><div class="tile"><div class="tname">Free cash flow yield</div><div class="tval">1.2%</div><div class="tsub">5-yr median 5.2% (77% below)<br>Peers 5.6% (79% below)</div></div><div class="tile"><div class="tname">EV / EBITDA</div><div class="tval">14.6x</div><div class="tsub">5-yr median 7.1x (104% above)<br>Peers 10.7x (36% above)</div></div><div class="tile key"><div class="tname">Price / book value</div><div class="tval">0.7x</div><div class="tsub">5-yr median 1.1x (37% below)<br>Peers 1.8x (61% below)</div></div><div class="tile"><div class="tname">Dividend yield</div><div class="tval">2.3%</div><div class="tsub">5-yr median 1.5% (53% above)<br>Peers 1.1% (103% above)</div></div></div><p style="font-size:13px;color:#374151">Forward earnings and book value are key: builders are priced on through-cycle earnings power and on the land and inventory carried in book value, while sales multiples ignore margin differences of 15.8-24.8% across the group.</p>
 
 <section id="price-trend"><h2>Price and trend</h2>

@@ -56,7 +56,6 @@ article ul,article ol{padding-left:20px;margin:6px 0}
 .callbox p{margin:4px 0;text-align:left}
 .vhead{font-size:14px;font-weight:700;color:#2456E6;margin:12px 0 6px}
 .panel{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:6px 0}
-@media screen and (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
 .tile{background:#EEF3FE;border-radius:6px;padding:7px 9px}
 .tile .tname{font-size:11px;font-weight:600;color:#3B4A6B;line-height:1.25}
 .tile .tval{font-size:19px;font-weight:700;margin:2px 0;color:#14213D;line-height:1.15}
@@ -74,14 +73,13 @@ article thead th,article tr.hdr th{background:#2456E6;color:#fff;font-weight:600
 article tbody tr:nth-child(even) td,article tbody tr:nth-child(even) th{background:#EEF3FE}
 article td.num,article th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 article caption{caption-side:top;text-align:left;font-weight:700;color:#14213D;padding:2px 0 4px}
-.tblwrap{overflow-x:auto;margin:8px 0}
+.tblwrap{margin:8px 0}
 figure{margin:10px 0}
 figure.chart img{width:100%;height:auto;border:0;display:block}
 figcaption{font-size:.85em;color:#5B6475;margin-top:3px}
 /* the price chart beside its key-figures table */
 .side{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:start}
 .side figure{margin:0}
-@media screen and (max-width:760px){.side{grid-template-columns:1fr}}
 .toc{columns:2;font-size:.92em}
 .toc a{color:#14213D;text-decoration:none}
 footer{margin-top:24px;border-top:1px solid #D9E1F5;padding-top:14px}
@@ -130,6 +128,14 @@ footer p{font-size:12px;color:#5B6475;margin:0}
   #contents{break-after:page}
 }
 </style>
+<style media="screen">
+/* Screen only. A separate block because the PDF renderer (WeasyPrint)
+   cannot parse media FEATURES and does not know overflow-x — it warned on
+   every memo — and it skips a stylesheet whose media is not print. */
+@media (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
+.tblwrap{overflow-x:auto}
+@media (max-width:760px){.side{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -139,7 +145,7 @@ footer p{font-size:12px;color:#5B6475;margin:0}
 <p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="pill"><span class="pd r3"></span>ORI · UNSURE · medium conviction</span><span style="color:#5B6475;font-size:13px">Investment memo by Muse · Dec 11, 2026 · <a href="ori-2026-12-11.pdf">Download PDF</a></span></p></div>
 <article>
 <h1 class='memotitle'>Old Republic International Corporation (ORI) — Investment Memo</h1>
-<p class="titleline">Old Republic International Corporation (ORI) | Dec 11, 2026 | Closing price $38.56 on Dec 10, 2026</p>
+<p class="titleline">Old Republic International Corporation (ORI) | Dec 11, 2026 | Closing price $38.56 on Dec 10, 2026 | Market cap $9.25B</p>
 <div class="callbox"><div class="cbrow"><span><span class="pd r3" style="display:inline-block;margin-right:6px"></span><span class="cbcall call r3">UNSURE</span> · ORI <span style="font-weight:400">at the 25% hurdle</span></span><span><strong>Medium conviction</strong></span></div><div class="cbrow"><span>Expected return: <strong>+1.7%/yr</strong> over 36 months</span><span></span></div><table class="ladder"><thead><tr><th>Hurdle</th><th>Call</th><th>Price needed in 36 months</th><th>Buy-below</th></tr></thead><tbody><tr><td>10% a year</td><td class="call r3">UNSURE</td><td class="num">$51.32</td><td>becomes a BUY at or below $30.51</td></tr><tr><td>15% a year</td><td class="call r3">UNSURE</td><td class="num">$58.64</td><td>becomes a BUY at or below $26.70</td></tr><tr><td>20% a year</td><td class="call r3">UNSURE</td><td class="num">$66.63</td><td>becomes a BUY at or below $23.50</td></tr><tr><td>25% a year</td><td class="call r3">UNSURE</td><td class="num">$75.31</td><td>becomes a BUY at or below $20.79</td></tr></tbody></table><p style="font-size:13px;color:#374151">Steady insurer; expected return near 2% a year at $38.56 — close $38.56 on Dec 10, 2026</p></div><h2>Valuation at a glance — ORI</h2><div class="panel"><div class="tile"><div class="tname">Price / earnings (trailing)</div><div class="tval">8.5x</div><div class="tsub">5-yr median 11.0x (23% below)<br>Peers 11.3x (25% below)</div></div><div class="tile key"><div class="tname">Price / earnings (forward)</div><div class="tval">13.3x</div><div class="tsub">Peers 12.7x (5% above)</div></div><div class="tile"><div class="tname">Forward P/E / growth</div><div class="tval">1.3x</div><div class="tsub">5-yr median 0.2x (560% above)</div></div><div class="tile"><div class="tname">Price / sales</div><div class="tval">1.0x</div><div class="tsub">5-yr median 1.1x (16% below)<br>Peers 1.8x (48% below)</div></div><div class="tile"><div class="tname">Price / gross profit</div><div class="tval">1.9x</div><div class="tsub">5-yr median 1.8x (6% above)<br>Peers 4.7x (60% below)</div></div><div class="tile"><div class="tname">Price / free cash flow</div><div class="tval">8.1x</div><div class="tsub">5-yr median 7.6x (6% above)<br>Peers 9.0x (10% below)</div></div><div class="tile"><div class="tname">Free cash flow yield</div><div class="tval">12.4%</div><div class="tsub">5-yr median 13.2% (6% below)<br>Peers 11.1% (11% above)</div></div><div class="tile"><div class="tname">EV / EBITDA</div><div class="tval">8.1x</div><div class="tsub">5-yr median 9.4x (13% below)<br>Peers 8.7x (6% below)</div></div><div class="tile key"><div class="tname">Price / book value</div><div class="tval">1.6x</div><div class="tsub">5-yr median 1.3x (22% above)<br>Peers 3.0x (47% below)</div></div><div class="tile key"><div class="tname">Dividend yield</div><div class="tval">3.3%</div><div class="tsub">5-yr median 7.0% (53% below)</div></div></div><p style="font-size:13px;color:#374151">Forward earnings and book value are key: Old Republic is a mature underwriter valued on earnings power and the equity supporting it, with the dividend yield as the cash-return check.</p>
 
 <section id="price-trend"><h2>Price and trend</h2><div class="side"><figure class="chart"><img src="../../assets/memo/a1/ori-2026-12-11/price-ORI-12m-2026-12-10.png" alt="price chart, ORI, 12m"><figcaption>Old Republic International Corporation, 12 months, with 20/50/150-day averages</figcaption></figure><div><table class="compact"><thead><tr><th>Period</th><th class="num">Change</th><th class="num">S&amp;P 500</th></tr></thead><tbody>

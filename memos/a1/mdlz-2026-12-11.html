@@ -56,7 +56,6 @@ article ul,article ol{padding-left:20px;margin:6px 0}
 .callbox p{margin:4px 0;text-align:left}
 .vhead{font-size:14px;font-weight:700;color:#2456E6;margin:12px 0 6px}
 .panel{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:6px 0}
-@media screen and (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
 .tile{background:#EEF3FE;border-radius:6px;padding:7px 9px}
 .tile .tname{font-size:11px;font-weight:600;color:#3B4A6B;line-height:1.25}
 .tile .tval{font-size:19px;font-weight:700;margin:2px 0;color:#14213D;line-height:1.15}
@@ -74,14 +73,13 @@ article thead th,article tr.hdr th{background:#2456E6;color:#fff;font-weight:600
 article tbody tr:nth-child(even) td,article tbody tr:nth-child(even) th{background:#EEF3FE}
 article td.num,article th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 article caption{caption-side:top;text-align:left;font-weight:700;color:#14213D;padding:2px 0 4px}
-.tblwrap{overflow-x:auto;margin:8px 0}
+.tblwrap{margin:8px 0}
 figure{margin:10px 0}
 figure.chart img{width:100%;height:auto;border:0;display:block}
 figcaption{font-size:.85em;color:#5B6475;margin-top:3px}
 /* the price chart beside its key-figures table */
 .side{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:start}
 .side figure{margin:0}
-@media screen and (max-width:760px){.side{grid-template-columns:1fr}}
 .toc{columns:2;font-size:.92em}
 .toc a{color:#14213D;text-decoration:none}
 footer{margin-top:24px;border-top:1px solid #D9E1F5;padding-top:14px}
@@ -130,6 +128,14 @@ footer p{font-size:12px;color:#5B6475;margin:0}
   #contents{break-after:page}
 }
 </style>
+<style media="screen">
+/* Screen only. A separate block because the PDF renderer (WeasyPrint)
+   cannot parse media FEATURES and does not know overflow-x — it warned on
+   every memo — and it skips a stylesheet whose media is not print. */
+@media (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
+.tblwrap{overflow-x:auto}
+@media (max-width:760px){.side{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -139,7 +145,7 @@ footer p{font-size:12px;color:#5B6475;margin:0}
 <p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="pill"><span class="pd r4"></span>MDLZ · WATCH FOR BUY · medium conviction</span><span style="color:#5B6475;font-size:13px">Investment memo by Muse · Dec 11, 2026 · <a href="mdlz-2026-12-11.pdf">Download PDF</a></span></p></div>
 <article>
 <h1 class='memotitle'>Mondelez International, Inc. (MDLZ) — Investment Memo</h1>
-<p class="titleline">Mondelez International, Inc. (MDLZ) | Dec 11, 2026 | Closing price $65.34 on Dec 10, 2026</p>
+<p class="titleline">Mondelez International, Inc. (MDLZ) | Dec 11, 2026 | Closing price $65.34 on Dec 10, 2026 | Market cap $82.7B</p>
 <div class="callbox"><div class="cbrow"><span><span class="pd r4" style="display:inline-block;margin-right:6px"></span><span class="cbcall call r4">WATCH FOR BUY</span> · MDLZ <span style="font-weight:400">at the 25% hurdle</span></span><span><strong>Medium conviction</strong></span></div><div class="cbrow"><span>Expected return: <strong>+10.8%/yr</strong> over 36 months</span><span></span></div><table class="ladder"><thead><tr><th>Hurdle</th><th>Call</th><th>Price needed in 36 months</th><th>Buy-below</th></tr></thead><tbody><tr><td>10% a year</td><td class="call r5">BUY</td><td class="num">$86.97</td><td>stops being a BUY above $66.71</td></tr><tr><td>15% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$99.37</td><td>becomes a BUY at or below $58.38</td></tr><tr><td>20% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$112.91</td><td>becomes a BUY at or below $51.38</td></tr><tr><td>25% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$127.62</td><td>becomes a BUY at or below $45.46</td></tr></tbody></table><p style="font-size:13px;color:#374151">Volume recovery and cocoa relief, 10.8% a year expected at 21 times earnings — close $65.34 on Dec 10, 2026</p></div><h2>Valuation at a glance — MDLZ</h2><div class="panel"><div class="tile"><div class="tname">Price / earnings (trailing)</div><div class="tval">20.5x</div><div class="tsub">5-yr median 21.7x (6% below)<br>Peers 31.5x (35% below)</div></div><div class="tile key"><div class="tname">Price / earnings (forward)</div><div class="tval">21.4x</div><div class="tsub">Peers 27.3x (22% below)</div></div><div class="tile"><div class="tname">Forward P/E / growth</div><div class="tval">2.2x</div><div class="tsub"></div></div><div class="tile"><div class="tname">Price / sales</div><div class="tval">2.1x</div><div class="tsub">5-yr median 2.7x (22% below)<br>Peers 3.1x (32% below)</div></div><div class="tile"><div class="tname">Price / gross profit</div><div class="tval">6.1x</div><div class="tsub">5-yr median 7.2x (15% below)<br>Peers 8.7x (30% below)</div></div><div class="tile"><div class="tname">Price / free cash flow</div><div class="tval">22.6x</div><div class="tsub">5-yr median 27.4x (18% below)<br>Peers 34.1x (34% below)</div></div><div class="tile key"><div class="tname">Free cash flow yield</div><div class="tval">4.4%</div><div class="tsub">5-yr median 3.6% (22% above)<br>Peers 2.4% (83% above)</div></div><div class="tile"><div class="tname">EV / EBITDA</div><div class="tval">14.2x</div><div class="tsub">5-yr median 18.1x (22% below)<br>Peers 19.3x (26% below)</div></div><div class="tile"><div class="tname">Price / book value</div><div class="tval">3.1x</div><div class="tsub">5-yr median 3.3x (6% below)<br>Peers 3.9x (20% below)</div></div><div class="tile"><div class="tname">Dividend yield</div><div class="tval">3.2%</div><div class="tsub">5-yr median 2.2% (46% above)</div></div></div><p style="font-size:13px;color:#374151">Forward earnings and free-cash-flow yield are key: Mondelez is a mature, cash-generative snacking company priced on adjusted earnings, with about $3 billion of free cash flow funding a 3.2% dividend and buybacks. Price to gross profit is shown because cocoa swings gross margin.</p>
 
 <section id="price-trend">

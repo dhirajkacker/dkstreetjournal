@@ -56,7 +56,6 @@ article ul,article ol{padding-left:20px;margin:6px 0}
 .callbox p{margin:4px 0;text-align:left}
 .vhead{font-size:14px;font-weight:700;color:#2456E6;margin:12px 0 6px}
 .panel{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:6px 0}
-@media screen and (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
 .tile{background:#EEF3FE;border-radius:6px;padding:7px 9px}
 .tile .tname{font-size:11px;font-weight:600;color:#3B4A6B;line-height:1.25}
 .tile .tval{font-size:19px;font-weight:700;margin:2px 0;color:#14213D;line-height:1.15}
@@ -74,14 +73,13 @@ article thead th,article tr.hdr th{background:#2456E6;color:#fff;font-weight:600
 article tbody tr:nth-child(even) td,article tbody tr:nth-child(even) th{background:#EEF3FE}
 article td.num,article th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 article caption{caption-side:top;text-align:left;font-weight:700;color:#14213D;padding:2px 0 4px}
-.tblwrap{overflow-x:auto;margin:8px 0}
+.tblwrap{margin:8px 0}
 figure{margin:10px 0}
 figure.chart img{width:100%;height:auto;border:0;display:block}
 figcaption{font-size:.85em;color:#5B6475;margin-top:3px}
 /* the price chart beside its key-figures table */
 .side{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:start}
 .side figure{margin:0}
-@media screen and (max-width:760px){.side{grid-template-columns:1fr}}
 .toc{columns:2;font-size:.92em}
 .toc a{color:#14213D;text-decoration:none}
 footer{margin-top:24px;border-top:1px solid #D9E1F5;padding-top:14px}
@@ -130,6 +128,14 @@ footer p{font-size:12px;color:#5B6475;margin:0}
   #contents{break-after:page}
 }
 </style>
+<style media="screen">
+/* Screen only. A separate block because the PDF renderer (WeasyPrint)
+   cannot parse media FEATURES and does not know overflow-x — it warned on
+   every memo — and it skips a stylesheet whose media is not print. */
+@media (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
+.tblwrap{overflow-x:auto}
+@media (max-width:760px){.side{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -139,7 +145,7 @@ footer p{font-size:12px;color:#5B6475;margin:0}
 <p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="pill"><span class="pd r3"></span>TOU.TO · UNSURE · medium conviction</span><span style="color:#5B6475;font-size:13px">Investment memo by Muse · Dec 11, 2026 · <a href="tou-to-2026-12-11.pdf">Download PDF</a></span></p></div>
 <article>
 <h1 class='memotitle'>Tourmaline Oil Corp. (TOU.TO) — Investment Memo</h1>
-<p class="titleline">Tourmaline Oil Corp. (TOU.TO) | Dec 11, 2026 | Closing price $63.47 on Dec 10, 2026</p>
+<p class="titleline">Tourmaline Oil Corp. (TOU.TO) | Dec 11, 2026 | Closing price $63.47 on Dec 10, 2026 | Market cap $24.6B</p>
 <div class="callbox"><div class="cbrow"><span><span class="pd r3" style="display:inline-block;margin-right:6px"></span><span class="cbcall call r3">UNSURE</span> · TOU.TO <span style="font-weight:400">at the 25% hurdle</span></span><span><strong>Medium conviction</strong></span></div><div class="cbrow"><span>Expected return: <strong>+3.5%/yr</strong> over 36 months</span><span></span></div><table class="ladder"><thead><tr><th>Hurdle</th><th>Call</th><th>Price needed in 36 months</th><th>Buy-below</th></tr></thead><tbody><tr><td>10% a year</td><td class="call r3">UNSURE</td><td class="num">$84.48</td><td>becomes a BUY at or below $52.87</td></tr><tr><td>15% a year</td><td class="call r3">UNSURE</td><td class="num">$96.53</td><td>becomes a BUY at or below $46.27</td></tr><tr><td>20% a year</td><td class="call r3">UNSURE</td><td class="num">$109.68</td><td>becomes a BUY at or below $40.73</td></tr><tr><td>25% a year</td><td class="call r3">UNSURE</td><td class="num">$123.96</td><td>becomes a BUY at or below $36.03</td></tr></tbody></table><p style="font-size:13px;color:#374151">594,000 boe/d and C$1.8bn 2027 free cash flow, but 13.6x forward earnings — close $63.47 on Dec 10, 2026</p></div><h2>Valuation at a glance — TOU.TO</h2><div class="panel"><div class="tile"><div class="tname">Price / earnings (trailing)</div><div class="tval">29.8x</div><div class="tsub">5-yr median 11.7x (155% above)<br>Peers 10.3x (189% above)</div></div><div class="tile key"><div class="tname">Price / earnings (forward)</div><div class="tval">13.6x</div><div class="tsub">Peers 8.9x (53% above)</div></div><div class="tile"><div class="tname">Forward P/E / growth</div><div class="tval">1.7x</div><div class="tsub"></div></div><div class="tile"><div class="tname">Price / sales</div><div class="tval">4.1x</div><div class="tsub">5-yr median 4.0x (2% above)<br>Peers 2.5x (64% above)</div></div><div class="tile"><div class="tname">Price / gross profit</div><div class="tval">11.2x</div><div class="tsub">5-yr median 6.9x (62% above)<br>Peers 6.2x (81% above)</div></div><div class="tile key"><div class="tname">Price / free cash flow</div><div class="tval">138.6x</div><div class="tsub">5-yr median 14.7x (843% above)<br>Peers 13.4x (934% above)</div></div><div class="tile"><div class="tname">Free cash flow yield</div><div class="tval">0.7%</div><div class="tsub">5-yr median 6.8% (90% below)<br>Peers 7.4% (90% below)</div></div><div class="tile key"><div class="tname">EV / EBITDA</div><div class="tval">8.9x</div><div class="tsub">5-yr median 6.4x (39% above)<br>Peers 5.8x (53% above)</div></div><div class="tile"><div class="tname">Price / book value</div><div class="tval">1.5x</div><div class="tsub">5-yr median 1.5x (0% above)<br>Peers 1.7x (12% below)</div></div><div class="tile"><div class="tname">Dividend yield</div><div class="tval">3.3%</div><div class="tsub">5-yr median 5.4% (39% below)</div></div></div><p style="font-size:13px;color:#374151">Forward earnings, free-cash-flow yield and enterprise value to EBITDA are key: Tourmaline is priced on converting 630,000-plus barrels of oil equivalent a day into free cash flow, guided at C$1.8 billion for 2027, after C$2.6 billion of capital spending.</p>
 
 <section id="price-trend">

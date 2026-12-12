@@ -56,7 +56,6 @@ article ul,article ol{padding-left:20px;margin:6px 0}
 .callbox p{margin:4px 0;text-align:left}
 .vhead{font-size:14px;font-weight:700;color:#2456E6;margin:12px 0 6px}
 .panel{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:6px 0}
-@media screen and (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
 .tile{background:#EEF3FE;border-radius:6px;padding:7px 9px}
 .tile .tname{font-size:11px;font-weight:600;color:#3B4A6B;line-height:1.25}
 .tile .tval{font-size:19px;font-weight:700;margin:2px 0;color:#14213D;line-height:1.15}
@@ -74,14 +73,13 @@ article thead th,article tr.hdr th{background:#2456E6;color:#fff;font-weight:600
 article tbody tr:nth-child(even) td,article tbody tr:nth-child(even) th{background:#EEF3FE}
 article td.num,article th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 article caption{caption-side:top;text-align:left;font-weight:700;color:#14213D;padding:2px 0 4px}
-.tblwrap{overflow-x:auto;margin:8px 0}
+.tblwrap{margin:8px 0}
 figure{margin:10px 0}
 figure.chart img{width:100%;height:auto;border:0;display:block}
 figcaption{font-size:.85em;color:#5B6475;margin-top:3px}
 /* the price chart beside its key-figures table */
 .side{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:start}
 .side figure{margin:0}
-@media screen and (max-width:760px){.side{grid-template-columns:1fr}}
 .toc{columns:2;font-size:.92em}
 .toc a{color:#14213D;text-decoration:none}
 footer{margin-top:24px;border-top:1px solid #D9E1F5;padding-top:14px}
@@ -130,6 +128,14 @@ footer p{font-size:12px;color:#5B6475;margin:0}
   #contents{break-after:page}
 }
 </style>
+<style media="screen">
+/* Screen only. A separate block because the PDF renderer (WeasyPrint)
+   cannot parse media FEATURES and does not know overflow-x — it warned on
+   every memo — and it skips a stylesheet whose media is not print. */
+@media (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
+.tblwrap{overflow-x:auto}
+@media (max-width:760px){.side{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -139,7 +145,7 @@ footer p{font-size:12px;color:#5B6475;margin:0}
 <p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="pill"><span class="pd r4"></span>DOC · WATCH FOR BUY · medium conviction</span><span style="color:#5B6475;font-size:13px">Investment memo by Muse · Dec 11, 2026 · <a href="doc-2026-12-11.pdf">Download PDF</a></span></p></div>
 <article>
 <h1 class='memotitle'>Healthpeak Properties (DOC) — Investment Memo</h1>
-<p class="titleline">Healthpeak Properties, Inc. (DOC) | Dec 11, 2026 | Closing price $19.72 on Dec 10, 2026</p>
+<p class="titleline">Healthpeak Properties, Inc. (DOC) | Dec 11, 2026 | Closing price $19.72 on Dec 10, 2026 | Market cap $13.6B</p>
 <div class="callbox"><div class="cbrow"><span><span class="pd r4" style="display:inline-block;margin-right:6px"></span><span class="cbcall call r4">WATCH FOR BUY</span> · DOC <span style="font-weight:400">at the 25% hurdle</span></span><span><strong>Medium conviction</strong></span></div><div class="cbrow"><span>Expected return: <strong>+13%/yr</strong> over 36 months</span><span></span></div><table class="ladder"><thead><tr><th>Hurdle</th><th>Call</th><th>Price needed in 36 months</th><th>Buy-below</th></tr></thead><tbody><tr><td>10% a year</td><td class="call r5">BUY</td><td class="num">$26.25</td><td>stops being a BUY above $21.35</td></tr><tr><td>15% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$29.99</td><td>becomes a BUY at or below $18.69</td></tr><tr><td>20% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$34.08</td><td>becomes a BUY at or below $16.45</td></tr><tr><td>25% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$38.52</td><td>becomes a BUY at or below $14.55</td></tr></tbody></table><p style="font-size:13px;color:#374151">6.2% yield at 11.1x FFO leaves about 13% a year — close $19.72 on Dec 10, 2026</p></div><h2>Valuation at a glance — DOC</h2><div class="panel"><div class="tile"><div class="tname">Price / earnings (trailing)</div><div class="tval">36.5x</div><div class="tsub">5-yr median 38.8x (6% below)<br>Peers 108.0x (66% below)</div></div><div class="tile"><div class="tname">Price / earnings (forward)</div><div class="tval">46.4x</div><div class="tsub">Peers 97.0x (52% below)</div></div><div class="tile"><div class="tname">Forward P/E / growth</div><div class="tval"><span class="na">Not meaningful on reported earnings; no</span></div><div class="tsub"></div></div><div class="tile"><div class="tname">Price / sales</div><div class="tval">4.4x</div><div class="tsub">5-yr median 5.1x (12% below)<br>Peers 8.1x (45% below)</div></div><div class="tile"><div class="tname">Price / gross profit</div><div class="tval">133.0x</div><div class="tsub">5-yr median 11.3x (1079% above)<br>Peers 16.2x (723% above)</div></div><div class="tile"><div class="tname">Price / free cash flow</div><div class="tval">40.9x</div><div class="tsub">5-yr median 12.8x (220% above)<br>Peers 42.6x (4% below)</div></div><div class="tile"><div class="tname">Free-cash-flow yield</div><div class="tval">2.4%</div><div class="tsub">5-yr median 7.8% (69% below)<br>Peers 1.9% (31% above)</div></div><div class="tile key"><div class="tname">EV / EBITDA</div><div class="tval">12.7x</div><div class="tsub">5-yr median 14.5x (12% below)<br>Peers 23.3x (46% below)</div></div><div class="tile key"><div class="tname">Price / book value</div><div class="tval">1.7x</div><div class="tsub">5-yr median 1.7x (1% above)<br>Peers 2.5x (31% below)</div></div><div class="tile key"><div class="tname">Dividend yield</div><div class="tval">6.2%</div><div class="tsub">5-yr median 5.8% (7% above)</div></div></div><p style="font-size:13px;color:#374151">Dividend yield, enterprise earnings and book value: a diversified healthcare owner is priced on funds from operations and the cash yield, here 11.1 times and 6.2%. Book value brackets the Janus Living stake the market may undervalue.</p>
 
 <section id="price-trend"><h2>Price and trend</h2>

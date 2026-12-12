@@ -56,7 +56,6 @@ article ul,article ol{padding-left:20px;margin:6px 0}
 .callbox p{margin:4px 0;text-align:left}
 .vhead{font-size:14px;font-weight:700;color:#2456E6;margin:12px 0 6px}
 .panel{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:6px 0}
-@media screen and (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
 .tile{background:#EEF3FE;border-radius:6px;padding:7px 9px}
 .tile .tname{font-size:11px;font-weight:600;color:#3B4A6B;line-height:1.25}
 .tile .tval{font-size:19px;font-weight:700;margin:2px 0;color:#14213D;line-height:1.15}
@@ -74,14 +73,13 @@ article thead th,article tr.hdr th{background:#2456E6;color:#fff;font-weight:600
 article tbody tr:nth-child(even) td,article tbody tr:nth-child(even) th{background:#EEF3FE}
 article td.num,article th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 article caption{caption-side:top;text-align:left;font-weight:700;color:#14213D;padding:2px 0 4px}
-.tblwrap{overflow-x:auto;margin:8px 0}
+.tblwrap{margin:8px 0}
 figure{margin:10px 0}
 figure.chart img{width:100%;height:auto;border:0;display:block}
 figcaption{font-size:.85em;color:#5B6475;margin-top:3px}
 /* the price chart beside its key-figures table */
 .side{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:start}
 .side figure{margin:0}
-@media screen and (max-width:760px){.side{grid-template-columns:1fr}}
 .toc{columns:2;font-size:.92em}
 .toc a{color:#14213D;text-decoration:none}
 footer{margin-top:24px;border-top:1px solid #D9E1F5;padding-top:14px}
@@ -130,6 +128,14 @@ footer p{font-size:12px;color:#5B6475;margin:0}
   #contents{break-after:page}
 }
 </style>
+<style media="screen">
+/* Screen only. A separate block because the PDF renderer (WeasyPrint)
+   cannot parse media FEATURES and does not know overflow-x — it warned on
+   every memo — and it skips a stylesheet whose media is not print. */
+@media (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
+.tblwrap{overflow-x:auto}
+@media (max-width:760px){.side{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -139,7 +145,7 @@ footer p{font-size:12px;color:#5B6475;margin:0}
 <p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="pill"><span class="pd r4"></span>RSVR · WATCH FOR BUY · medium conviction</span><span style="color:#5B6475;font-size:13px">Investment memo by Muse · Dec 11, 2026 · <a href="rsvr-2026-12-11.pdf">Download PDF</a></span></p></div>
 <article>
 <h1 class='memotitle'>Reservoir Media, Inc. (RSVR) — Investment Memo</h1>
-<p class="titleline">Reservoir Media, Inc. (RSVR) | Dec 11, 2026 | Closing price $10.52 on Dec 10, 2026</p>
+<p class="titleline">Reservoir Media, Inc. (RSVR) | Dec 11, 2026 | Closing price $10.52 on Dec 10, 2026 | Market cap $694M</p>
 <div class="callbox"><div class="cbrow"><span><span class="pd r4" style="display:inline-block;margin-right:6px"></span><span class="cbcall call r4">WATCH FOR BUY</span> · RSVR <span style="font-weight:400">at the 25% hurdle</span></span><span><strong>Medium conviction</strong></span></div><div class="cbrow"><span>Expected return: <strong>+8%/yr</strong> over 36 months</span><span></span></div><table class="ladder"><thead><tr><th>Hurdle</th><th>Call</th><th>Price needed in 36 months</th><th>Buy-below</th></tr></thead><tbody><tr><td>10% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$14.00</td><td>becomes a BUY at or below $9.96</td></tr><tr><td>15% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$16.00</td><td>becomes a BUY at or below $8.72</td></tr><tr><td>20% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$18.18</td><td>becomes a BUY at or below $7.67</td></tr><tr><td>25% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$20.55</td><td>becomes a BUY at or below $6.79</td></tr></tbody></table><p style="font-size:13px;color:#374151">Catalog growing 8% with $10.50 bid support, expected 8.0% a year — close $10.52 on Dec 10, 2026</p></div><h2>Valuation at a glance — RSVR</h2><div class="panel"><div class="tile"><div class="tname">Price / earnings (trailing)</div><div class="tval">60.9x</div><div class="tsub">5-yr median 75.3x (19% below)<br>Peers 48.6x (25% above)</div></div><div class="tile"><div class="tname">Price / earnings (forward)</div><div class="tval">63.8x</div><div class="tsub">Peers 57.9x (10% above)</div></div><div class="tile"><div class="tname">Forward P/E / growth</div><div class="tval"><span class="na">Amortisation distorts earnings growth</span></div><div class="tsub"></div></div><div class="tile key"><div class="tname">Price / sales</div><div class="tval">3.8x</div><div class="tsub">5-yr median 3.6x (6% above)<br>Peers 4.9x (22% below)</div></div><div class="tile key"><div class="tname">Price / gross profit</div><div class="tval">5.8x</div><div class="tsub">5-yr median 5.6x (4% above)<br>Peers 19.7x (71% below)</div></div><div class="tile"><div class="tname">Price / free cash flow</div><div class="tval"><span class="na">Free cash flow negative after catalog buying</span></div><div class="tsub">Peers 25.3x</div></div><div class="tile"><div class="tname">Free cash flow yield</div><div class="tval">-2.1%</div><div class="tsub">5-yr median -9.8%<br>Peers 3.9%</div></div><div class="tile key"><div class="tname">EV / EBITDA</div><div class="tval">14.5x</div><div class="tsub">5-yr median 16.0x (9% below)<br>Peers 20.3x (29% below)</div></div><div class="tile"><div class="tname">Price / book value</div><div class="tval"><span class="na">Book figure not meaningful here</span></div><div class="tsub">5-yr median 1.5x<br>Peers 7.0x</div></div><div class="tile"><div class="tname">Dividend yield</div><div class="tval">0.0%</div><div class="tsub">5-yr median 0.0%</div></div></div><p style="font-size:13px;color:#374151">Enterprise value to adjusted operating earnings before depreciation, with sales and gross profit beside it — catalog companies are bought on cash earnings before amortisation of the catalogs, and net debt of $433.8m is too large to ignore. Earnings multiples near 61–64 times reflect that amortisation.</p>
 
 <section id="price-trend"><h2>Price and trend</h2><div class="side"><figure class="chart"><img src="../../assets/memo/a1/rsvr-2026-12-11/price-RSVR-12m-2026-12-10.png" alt="price chart, RSVR, 12m"><figcaption>Reservoir, 12 months, with 20/50/150-day averages</figcaption></figure><div><table class="compact"><thead><tr><th></th><th class="num">Reservoir</th><th class="num">S&amp;P 500</th></tr></thead><tbody><tr><td>1 month</td><td class="num">+2.2%</td><td class="num">-6.2%</td></tr><tr><td>3 months</td><td class="num">+19.3%</td><td class="num">-6.9%</td></tr><tr><td>6 months</td><td class="num">+2.5%</td><td class="num">-4.2%</td></tr><tr><td>12 months</td><td class="num">+38.8%</td><td class="num">+3.4%</td></tr><tr><td>20-day average</td><td class="num">$10.45 (+0.7%)</td><td class="num"></td></tr><tr><td>50-day average</td><td class="num">$10.02 (+5.0%)</td><td class="num"></td></tr><tr><td>150-day average</td><td class="num">$10.01 (+5.0%)</td><td class="num"></td></tr><tr><td>52-week range</td><td class="num">$7.22 – $11.14</td><td class="num"></td></tr></tbody></table></div></div><p>The trend is up but pinned. The price has been above its 50-day average since 2 November 2026 and its 150-day since 4 November, with the 20-day average ($10.45) above the 50-day, so there is no firm downtrend — that needs the price below both the 50-day and 150-day averages — and nothing severe, with the price 5.0% above, not 25% below, the 150-day average and up 19.3% over three months. The trend test does not block a BUY at any hurdle. The November report caused no drop: results came on 4 November and the stock rose 5.2% that day to $10.35 from $9.84, so no earnings-drop sell rule applies. At $10.52 the market is pricing a deal near the $10.50 proposal, not the catalog growth.</p></section>

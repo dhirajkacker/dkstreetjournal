@@ -56,7 +56,6 @@ article ul,article ol{padding-left:20px;margin:6px 0}
 .callbox p{margin:4px 0;text-align:left}
 .vhead{font-size:14px;font-weight:700;color:#2456E6;margin:12px 0 6px}
 .panel{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:6px 0}
-@media screen and (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
 .tile{background:#EEF3FE;border-radius:6px;padding:7px 9px}
 .tile .tname{font-size:11px;font-weight:600;color:#3B4A6B;line-height:1.25}
 .tile .tval{font-size:19px;font-weight:700;margin:2px 0;color:#14213D;line-height:1.15}
@@ -74,14 +73,13 @@ article thead th,article tr.hdr th{background:#2456E6;color:#fff;font-weight:600
 article tbody tr:nth-child(even) td,article tbody tr:nth-child(even) th{background:#EEF3FE}
 article td.num,article th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 article caption{caption-side:top;text-align:left;font-weight:700;color:#14213D;padding:2px 0 4px}
-.tblwrap{overflow-x:auto;margin:8px 0}
+.tblwrap{margin:8px 0}
 figure{margin:10px 0}
 figure.chart img{width:100%;height:auto;border:0;display:block}
 figcaption{font-size:.85em;color:#5B6475;margin-top:3px}
 /* the price chart beside its key-figures table */
 .side{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:start}
 .side figure{margin:0}
-@media screen and (max-width:760px){.side{grid-template-columns:1fr}}
 .toc{columns:2;font-size:.92em}
 .toc a{color:#14213D;text-decoration:none}
 footer{margin-top:24px;border-top:1px solid #D9E1F5;padding-top:14px}
@@ -130,6 +128,14 @@ footer p{font-size:12px;color:#5B6475;margin:0}
   #contents{break-after:page}
 }
 </style>
+<style media="screen">
+/* Screen only. A separate block because the PDF renderer (WeasyPrint)
+   cannot parse media FEATURES and does not know overflow-x — it warned on
+   every memo — and it skips a stylesheet whose media is not print. */
+@media (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
+.tblwrap{overflow-x:auto}
+@media (max-width:760px){.side{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -139,7 +145,7 @@ footer p{font-size:12px;color:#5B6475;margin:0}
 <p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="pill"><span class="pd r1"></span>LIME · SELL NOW · medium conviction</span><span style="color:#5B6475;font-size:13px">Investment memo by Muse · Dec 11, 2026 · <a href="lime-2026-12-11.pdf">Download PDF</a></span></p></div>
 <article>
 <h1 class='memotitle'>Neutron Holdings, Inc. (LIME) — Investment Memo</h1>
-<p class="titleline">Neutron Holdings, Inc. (LIME) | Dec 11, 2026 | Closing price $15.76 on Dec 10, 2026</p>
+<p class="titleline">Neutron Holdings, Inc. (LIME) | Dec 11, 2026 | Closing price $15.76 on Dec 10, 2026 | Market cap $1.01B</p>
 <div class="callbox"><div class="cbrow"><span><span class="pd r1" style="display:inline-block;margin-right:6px"></span><span class="cbcall call r1">SELL NOW</span> · LIME <span style="font-weight:400">at the 25% hurdle</span></span><span><strong>Medium conviction</strong></span></div><div class="cbrow"><span>Expected return: <strong>+26.6%/yr</strong> over 36 months</span><span></span></div><table class="ladder"><thead><tr><th>Hurdle</th><th>Call</th><th>Price needed in 36 months</th><th>Buy-below</th></tr></thead><tbody><tr><td>10% a year</td><td class="call r1">SELL NOW</td><td class="num">$20.98</td><td>becomes a BUY at or below $24.04</td></tr><tr><td>15% a year</td><td class="call r1">SELL NOW</td><td class="num">$23.97</td><td>becomes a BUY at or below $21.04</td></tr><tr><td>20% a year</td><td class="call r1">SELL NOW</td><td class="num">$27.23</td><td>becomes a BUY at or below $18.52</td></tr><tr><td>25% a year</td><td class="call r1">SELL NOW</td><td class="num">$30.78</td><td>becomes a BUY at or below $16.38</td></tr></tbody></table><p style="font-size:13px;color:#374151">Down 27.8% after earnings on EBITDA guide cut; 49.5% in three months — close $15.76 on Dec 10, 2026</p></div><h2>Valuation at a glance — LIME</h2><div class="panel"><div class="tile"><div class="tname">Price / earnings (trailing)</div><div class="tval">3.6x</div><div class="tsub">Peers 17.0x (78% below)</div></div><div class="tile"><div class="tname">Price / earnings (forward)</div><div class="tval">4.1x</div><div class="tsub">Peers 11.7x (65% below)</div></div><div class="tile"><div class="tname">Forward P/E / growth</div><div class="tval">0.3x</div><div class="tsub">Peers 1.9x (86% below)</div></div><div class="tile key"><div class="tname">Price / sales</div><div class="tval">1.2x</div><div class="tsub">5-yr median 2.4x (50% below)<br>Peers 2.3x (47% below)</div></div><div class="tile key"><div class="tname">Price / gross profit</div><div class="tval">3.0x</div><div class="tsub">5-yr median 5.9x (49% below)<br>Peers 3.8x (21% below)</div></div><div class="tile"><div class="tname">Price / free cash flow</div><div class="tval"><span class="na">Negative free cash flow</span></div><div class="tsub">5-yr median 35.2x<br>Peers 35.6x</div></div><div class="tile"><div class="tname">Free cash flow yield</div><div class="tval">-0.2%</div><div class="tsub">5-yr median 2.8% (107% below)<br>Peers 3.3% (106% below)</div></div><div class="tile key"><div class="tname">EV / EBITDA</div><div class="tval">6.6x</div><div class="tsub">5-yr median 28.8x (77% below)<br>Peers 11.5x (43% below)</div></div><div class="tile"><div class="tname">Price / book value</div><div class="tval">1.1x</div><div class="tsub">Peers 5.1x (78% below)</div></div><div class="tile"><div class="tname">Dividend yield</div><div class="tval">0.0%</div><div class="tsub">5-yr median 0.0%</div></div></div><p style="font-size:13px;color:#374151">Price to sales, price to gross profit and enterprise value to EBITDA: trailing earnings are distorted by a $295 million second-quarter net income figure from listing-related items, so sales, gross profit and cash operating profit carry the comparison.</p>
 
 <section id="price-trend"><h2>Price and trend</h2><div class="side"><figure class="chart"><img src="../../assets/memo/a1/lime-2026-12-11/price-LIME-12m-2026-12-10.png" alt="price chart, LIME, 12m"><figcaption>Neutron Holdings, Inc., 12 months, with 20/50/150-day averages</figcaption></figure><div><table class="compact"><thead><tr><th></th><th class="num">LIME</th><th class="num">S&amp;P 500</th></tr></thead><tbody><tr><td>1 month</td><td class="num">-14.9%</td><td class="num">-7.2%</td></tr><tr><td>3 months</td><td class="num">-49.5%</td><td class="num">-7.5%</td></tr><tr><td>6 months</td><td class="num">n/a</td><td class="num">-4.4%</td></tr><tr><td>12 months</td><td class="num">n/a</td><td class="num">+3.5%</td></tr><tr><td>20-day average</td><td class="num">$19.00 (-17.1%)</td><td class="num"></td></tr><tr><td>50-day average</td><td class="num">$22.22 (-29.1%)</td><td class="num"></td></tr><tr><td>150-day average</td><td class="num">not enough history</td><td class="num"></td></tr><tr><td>52-week range</td><td class="num">$15.76 – $43.27</td><td class="num"></td></tr></tbody></table></div></div><p>Down 27.8% after results, 49.5% in three months and 37% below the $25 July listing price, at $15.76 against a 20-day average of $19.00 and 50-day of $22.22. No 150-day average exists yet, so the formal firm-downtrend test cannot be completed, but the trend is bearish. Earnings-drop rule: -27.8% reaction to the 3 November report, caused by adjusted EBITDA of $118m missing $120-130m guidance, full-year EBITDA guidance cut to $253-255m and revenue per vehicle per day down 4.8%, with a bearish trend after. This holds at all hurdles despite expected return of about 26.6% a year.</p></section>

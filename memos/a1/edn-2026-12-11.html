@@ -56,7 +56,6 @@ article ul,article ol{padding-left:20px;margin:6px 0}
 .callbox p{margin:4px 0;text-align:left}
 .vhead{font-size:14px;font-weight:700;color:#2456E6;margin:12px 0 6px}
 .panel{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:6px 0}
-@media screen and (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
 .tile{background:#EEF3FE;border-radius:6px;padding:7px 9px}
 .tile .tname{font-size:11px;font-weight:600;color:#3B4A6B;line-height:1.25}
 .tile .tval{font-size:19px;font-weight:700;margin:2px 0;color:#14213D;line-height:1.15}
@@ -74,14 +73,13 @@ article thead th,article tr.hdr th{background:#2456E6;color:#fff;font-weight:600
 article tbody tr:nth-child(even) td,article tbody tr:nth-child(even) th{background:#EEF3FE}
 article td.num,article th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 article caption{caption-side:top;text-align:left;font-weight:700;color:#14213D;padding:2px 0 4px}
-.tblwrap{overflow-x:auto;margin:8px 0}
+.tblwrap{margin:8px 0}
 figure{margin:10px 0}
 figure.chart img{width:100%;height:auto;border:0;display:block}
 figcaption{font-size:.85em;color:#5B6475;margin-top:3px}
 /* the price chart beside its key-figures table */
 .side{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:start}
 .side figure{margin:0}
-@media screen and (max-width:760px){.side{grid-template-columns:1fr}}
 .toc{columns:2;font-size:.92em}
 .toc a{color:#14213D;text-decoration:none}
 footer{margin-top:24px;border-top:1px solid #D9E1F5;padding-top:14px}
@@ -130,6 +128,14 @@ footer p{font-size:12px;color:#5B6475;margin:0}
   #contents{break-after:page}
 }
 </style>
+<style media="screen">
+/* Screen only. A separate block because the PDF renderer (WeasyPrint)
+   cannot parse media FEATURES and does not know overflow-x — it warned on
+   every memo — and it skips a stylesheet whose media is not print. */
+@media (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
+.tblwrap{overflow-x:auto}
+@media (max-width:760px){.side{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -139,7 +145,7 @@ footer p{font-size:12px;color:#5B6475;margin:0}
 <p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="pill"><span class="pd r4"></span>EDN · WATCH FOR BUY · low conviction</span><span style="color:#5B6475;font-size:13px">Investment memo by Muse · Dec 11, 2026 · <a href="edn-2026-12-11.pdf">Download PDF</a></span></p></div>
 <article>
 <h1 class='memotitle'>Empresa Distribuidora y Comercializadora Norte S.A. (Edenor) (EDN) — Investment Memo</h1>
-<p class="titleline">Empresa Distribuidora y Comercializadora Norte Sociedad Anónima (EDN) | Dec 11, 2026 | Closing price $12.67 on Dec 10, 2026</p>
+<p class="titleline">Empresa Distribuidora y Comercializadora Norte Sociedad Anónima (EDN) | Dec 11, 2026 | Closing price $12.67 on Dec 10, 2026 | Market cap $621M</p>
 <div class="callbox"><div class="cbrow"><span><span class="pd r4" style="display:inline-block;margin-right:6px"></span><span class="cbcall call r4">WATCH FOR BUY</span> · EDN <span style="font-weight:400">at the 25% hurdle</span></span><span><strong>Low conviction</strong></span></div><div class="cbrow"><span>Expected return: <strong>+10.6%/yr</strong> over 36 months</span><span></span></div><table class="ladder"><thead><tr><th>Hurdle</th><th>Call</th><th>Price needed in 36 months</th><th>Buy-below</th></tr></thead><tbody><tr><td>10% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$16.86</td><td>becomes a BUY at or below $12.87</td></tr><tr><td>15% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$19.27</td><td>becomes a BUY at or below $11.26</td></tr><tr><td>20% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$21.89</td><td>becomes a BUY at or below $9.91</td></tr><tr><td>25% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$24.75</td><td>becomes a BUY at or below $8.77</td></tr></tbody></table><p style="font-size:13px;color:#374151">EBITDA up 58% normalised, but severe downtrend and Metrogas debt cap call — close $12.67 on Dec 10, 2026</p></div><h2>Valuation at a glance — EDN</h2><div class="panel"><div class="tile key"><div class="tname">Price / earnings (trailing)</div><div class="tval">3.4x</div><div class="tsub">5-yr median 6.3x (46% below)<br>Peers 10.2x (67% below)</div></div><div class="tile"><div class="tname">Price / earnings (forward)</div><div class="tval">5.1x</div><div class="tsub"></div></div><div class="tile"><div class="tname">Forward P/E / growth</div><div class="tval"><span class="na">Earnings estimates rest on one analyst</span></div><div class="tsub"></div></div><div class="tile key"><div class="tname">Price / sales</div><div class="tval">0.2x</div><div class="tsub">5-yr median 0.3x (32% below)<br>Peers 1.2x (81% below)</div></div><div class="tile"><div class="tname">Price / gross profit</div><div class="tval">1.0x</div><div class="tsub">5-yr median 2.8x (66% below)<br>Peers 4.2x (77% below)</div></div><div class="tile"><div class="tname">Price / free cash flow</div><div class="tval"><span class="na">Free cash flow negative</span></div><div class="tsub">Peers 11.5x</div></div><div class="tile"><div class="tname">Free cash flow yield</div><div class="tval">-18.5%</div><div class="tsub">5-yr median -7.8% (137% above)<br>Peers 8.7% (313% below)</div></div><div class="tile key"><div class="tname">EV / EBITDA</div><div class="tval">3.4x</div><div class="tsub">5-yr median 0.5x (580% above)<br>Peers 7.9x (57% below)</div></div><div class="tile"><div class="tname">Price / book value</div><div class="tval">0.3x</div><div class="tsub">5-yr median 0.6x (41% below)<br>Peers 1.1x (71% below)</div></div><div class="tile"><div class="tname">Dividend yield</div><div class="tval">0.0%</div><div class="tsub">5-yr median 0.0%</div></div></div><p style="font-size:13px;color:#374151">Earnings, sales and enterprise value to EBITDA are key for a regulated distributor; free cash flow is negative while capital spending and the Metrogas commitment absorb cash.</p>
 
 <section id="price-trend"><h2>Price and trend</h2><div class="side"><figure class="chart"><img src="../../assets/memo/a1/edn-2026-12-11/price-EDN-12m-2026-12-10.png" alt="price chart, EDN, 12m"><figcaption>Edenor, 12 months, with 20/50/150-day averages</figcaption></figure><div><table class="compact"><thead><tr><th></th><th class="num">EDN</th><th class="num">S&amp;P 500</th></tr></thead><tbody><tr><td>1 month</td><td class="num">-12.9%</td><td class="num">-7.4%</td></tr><tr><td>3 months</td><td class="num">-48.2%</td><td class="num">-7.7%</td></tr><tr><td>6 months</td><td class="num">-54.0%</td><td class="num">-4.7%</td></tr><tr><td>12 months</td><td class="num">-59.0%</td><td class="num">+3.2%</td></tr><tr><td>20-day average</td><td class="num">$12.65 (+0.1%)</td><td class="num"></td></tr><tr><td>50-day average</td><td class="num">$15.88 (-20.2%)</td><td class="num"></td></tr><tr><td>150-day average</td><td class="num">$21.77 (-41.8%)</td><td class="num"></td></tr><tr><td>52-week range</td><td class="num">$11.50 – $32.66</td><td class="num"></td></tr></tbody></table></div></div><p>The downtrend is severe on both tests: $12.67 sits 20.2% below the 50-day average of $15.88 (since 11 September) and 41.8% below the 150-day average of $21.77, with the 20-day average of $12.65 below the 50-day, and the three-month fall is 48.2%. A severe downtrend blocks a BUY at every hurdle whatever the return arithmetic, until a turn — a close above $15.88, the 20-day average turning up, and at least half of peers above their own 50-day averages. Third-quarter results in early November caused no earnings drop: the shares fell 0.5% on 6 November to $14.08 after a 5.0% market-led fall the prior day, well short of a 10% reaction.</p></section><section id="company"><h2>The company</h2><p>Empresa Distribuidora y Comercializadora Norte, known as Edenor, distributes electricity to 3.42 million customers across 4,637 square kilometres of northern Greater Buenos Aires under a concession running to 2087. Each depositary share represents twenty Class B shares. Nine-month 2026 revenue was 3,051 billion pesos in constant currency, distribution margin 1,225 billion pesos, EBITDA 506 billion pesos and net income 209 billion pesos, down 12.5% year on year as 277 billion pesos of financial costs absorbed operating gains. Capital spending was 264 billion pesos in nine months against operating cash flow of 244 billion. Cash was about 1,006 billion pesos; borrowings were 2.45 trillion pesos, about 88% in dollars, with about 800 billion pesos of wholesale-market payment-plan obligations besides. Edenor has agreed to buy 70% of Metrogas and 5% of MetroEnergia for $780 million, paying a $78 million deposit, subject to approvals.</p></section>

@@ -56,7 +56,6 @@ article ul,article ol{padding-left:20px;margin:6px 0}
 .callbox p{margin:4px 0;text-align:left}
 .vhead{font-size:14px;font-weight:700;color:#2456E6;margin:12px 0 6px}
 .panel{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:6px 0}
-@media screen and (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
 .tile{background:#EEF3FE;border-radius:6px;padding:7px 9px}
 .tile .tname{font-size:11px;font-weight:600;color:#3B4A6B;line-height:1.25}
 .tile .tval{font-size:19px;font-weight:700;margin:2px 0;color:#14213D;line-height:1.15}
@@ -74,14 +73,13 @@ article thead th,article tr.hdr th{background:#2456E6;color:#fff;font-weight:600
 article tbody tr:nth-child(even) td,article tbody tr:nth-child(even) th{background:#EEF3FE}
 article td.num,article th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 article caption{caption-side:top;text-align:left;font-weight:700;color:#14213D;padding:2px 0 4px}
-.tblwrap{overflow-x:auto;margin:8px 0}
+.tblwrap{margin:8px 0}
 figure{margin:10px 0}
 figure.chart img{width:100%;height:auto;border:0;display:block}
 figcaption{font-size:.85em;color:#5B6475;margin-top:3px}
 /* the price chart beside its key-figures table */
 .side{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:start}
 .side figure{margin:0}
-@media screen and (max-width:760px){.side{grid-template-columns:1fr}}
 .toc{columns:2;font-size:.92em}
 .toc a{color:#14213D;text-decoration:none}
 footer{margin-top:24px;border-top:1px solid #D9E1F5;padding-top:14px}
@@ -130,6 +128,14 @@ footer p{font-size:12px;color:#5B6475;margin:0}
   #contents{break-after:page}
 }
 </style>
+<style media="screen">
+/* Screen only. A separate block because the PDF renderer (WeasyPrint)
+   cannot parse media FEATURES and does not know overflow-x — it warned on
+   every memo — and it skips a stylesheet whose media is not print. */
+@media (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
+.tblwrap{overflow-x:auto}
+@media (max-width:760px){.side{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -139,7 +145,7 @@ footer p{font-size:12px;color:#5B6475;margin:0}
 <p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="pill"><span class="pd r4"></span>OMAB · WATCH FOR BUY · medium conviction</span><span style="color:#5B6475;font-size:13px">Investment memo by Muse · Dec 11, 2026 · <a href="omab-2026-12-11.pdf">Download PDF</a></span></p></div>
 <article>
 <h1 class='memotitle'>Grupo Aeroportuario del Centro Norte (OMA) (OMAB) — Investment Memo</h1>
-<p class="titleline">Grupo Aeroportuario del Centro Norte, S.A.B. de C.V. (OMAB) | Dec 11, 2026 | Closing price $98.21 on Dec 10, 2026</p>
+<p class="titleline">Grupo Aeroportuario del Centro Norte, S.A.B. de C.V. (OMAB) | Dec 11, 2026 | Closing price $98.21 on Dec 10, 2026 | Market cap $4.74B</p>
 <div class="callbox"><div class="cbrow"><span><span class="pd r4" style="display:inline-block;margin-right:6px"></span><span class="cbcall call r4">WATCH FOR BUY</span> · OMAB <span style="font-weight:400">at the 25% hurdle</span></span><span><strong>Medium conviction</strong></span></div><div class="cbrow"><span>Expected return: <strong>+16.3%/yr</strong> over 36 months</span><span></span></div><table class="ladder"><thead><tr><th>Hurdle</th><th>Call</th><th>Price needed in 36 months</th><th>Buy-below</th></tr></thead><tbody><tr><td>10% a year</td><td class="call r5">BUY</td><td class="num">$130.72</td><td>stops being a BUY above $115.97</td></tr><tr><td>15% a year</td><td class="call r5">BUY</td><td class="num">$149.37</td><td>stops being a BUY above $101.49</td></tr><tr><td>20% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$169.71</td><td>becomes a BUY at or below $89.32</td></tr><tr><td>25% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$191.82</td><td>becomes a BUY at or below $79.03</td></tr></tbody></table><p style="font-size:13px;color:#374151">75% EBITDA margin and 16.5x forward earnings; expected return about 16.3% a year — close $98.21 on Dec 10, 2026</p></div><h2>Valuation at a glance — OMAB</h2><div class="panel"><div class="tile"><div class="tname">Price / earnings (trailing)</div><div class="tval">17.4x</div><div class="tsub">5-yr median 15.3x (14% above)<br>Peers 16.3x (7% above)</div></div><div class="tile key"><div class="tname">Price / earnings (forward)</div><div class="tval">16.5x</div><div class="tsub">Peers 18.4x (10% below)</div></div><div class="tile"><div class="tname">Forward P/E / growth</div><div class="tval">0.9x</div><div class="tsub">5-yr median 0.5x (83% above)<br>Peers 1.1x (18% below)</div></div><div class="tile"><div class="tname">Price / sales</div><div class="tval">4.7x</div><div class="tsub">5-yr median 4.9x (4% below)<br>Peers 4.3x (9% above)</div></div><div class="tile"><div class="tname">Price / gross profit</div><div class="tval">7.5x</div><div class="tsub">5-yr median 7.9x (5% below)<br>Peers 8.9x (16% below)</div></div><div class="tile"><div class="tname">Price / free cash flow</div><div class="tval">14.9x</div><div class="tsub">5-yr median 12.8x (16% above)<br>Peers 32.1x (54% below)</div></div><div class="tile key"><div class="tname">Free cash flow yield</div><div class="tval">6.7%</div><div class="tsub">5-yr median 7.8% (14% below)<br>Peers 4.0% (68% above)</div></div><div class="tile key"><div class="tname">EV / EBITDA</div><div class="tval">9.6x</div><div class="tsub">5-yr median 9.6x (0% below)<br>Peers 11.3x (15% below)</div></div><div class="tile"><div class="tname">Price / book value</div><div class="tval">8.7x</div><div class="tsub">5-yr median 6.9x (25% above)<br>Peers 4.0x (118% above)</div></div><div class="tile"><div class="tname">Dividend yield</div><div class="tval">5.4%</div><div class="tsub">5-yr median 5.4% (0% above)<br>Peers 4.4% (23% above)</div></div></div><p style="font-size:13px;color:#374151">Forward earnings in dollars and enterprise value to EBITDA are key; each ADS is eight shares at 19.95 pesos per dollar implied on 10 December 2026. Free-cash-flow yield of 6.7% supports the dividend part of the return.</p>
 
 <section id="price-trend"><h2>Price and trend</h2><div class="side"><figure class="chart"><img src="../../assets/memo/a1/omab-2026-12-11/price-OMAB-12m-2026-12-10.png" alt="price chart, OMAB, 12m"><figcaption>Grupo Aeroportuario del Centro Norte (OMA), 12 months, with 20/50/150-day averages</figcaption></figure><div><table class="compact"><thead><tr><th></th><th class="num">OMAB</th><th class="num">S&amp;P 500</th></tr></thead><tbody><tr><td>1 month</td><td class="num">-9.7%</td><td class="num">-7.4%</td></tr><tr><td>3 months</td><td class="num">+2.1%</td><td class="num">-7.7%</td></tr><tr><td>6 months</td><td class="num">-0.9%</td><td class="num">-4.7%</td></tr><tr><td>12 months</td><td class="num">-4.4%</td><td class="num">+3.2%</td></tr><tr><td>20-day average</td><td class="num">$104.36 (-5.9%)</td><td class="num"></td></tr><tr><td>50-day average</td><td class="num">$99.36 (-1.2%)</td><td class="num"></td></tr><tr><td>150-day average</td><td class="num">$100.63 (-2.4%)</td><td class="num"></td></tr><tr><td>52-week range</td><td class="num">$86.46 – $127.78</td><td class="num"></td></tr></tbody></table></div></div><p>The price closed at $98.21 on 10 December 2026, 1.2% below its 50-day average since 2026-12-10 and 2.4% below its 150-day average since 2026-12-10. The price is below the 50-day and 150-day averages, but the 20-day average remains above the 50-day, so this is not a firm downtrend and no trend block applies yet. Third-quarter results on 27 October caused no drop; the shares rose about 3.1% on 29 October.</p></section>

@@ -56,7 +56,6 @@ article ul,article ol{padding-left:20px;margin:6px 0}
 .callbox p{margin:4px 0;text-align:left}
 .vhead{font-size:14px;font-weight:700;color:#2456E6;margin:12px 0 6px}
 .panel{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:6px 0}
-@media screen and (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
 .tile{background:#EEF3FE;border-radius:6px;padding:7px 9px}
 .tile .tname{font-size:11px;font-weight:600;color:#3B4A6B;line-height:1.25}
 .tile .tval{font-size:19px;font-weight:700;margin:2px 0;color:#14213D;line-height:1.15}
@@ -74,14 +73,13 @@ article thead th,article tr.hdr th{background:#2456E6;color:#fff;font-weight:600
 article tbody tr:nth-child(even) td,article tbody tr:nth-child(even) th{background:#EEF3FE}
 article td.num,article th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 article caption{caption-side:top;text-align:left;font-weight:700;color:#14213D;padding:2px 0 4px}
-.tblwrap{overflow-x:auto;margin:8px 0}
+.tblwrap{margin:8px 0}
 figure{margin:10px 0}
 figure.chart img{width:100%;height:auto;border:0;display:block}
 figcaption{font-size:.85em;color:#5B6475;margin-top:3px}
 /* the price chart beside its key-figures table */
 .side{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:start}
 .side figure{margin:0}
-@media screen and (max-width:760px){.side{grid-template-columns:1fr}}
 .toc{columns:2;font-size:.92em}
 .toc a{color:#14213D;text-decoration:none}
 footer{margin-top:24px;border-top:1px solid #D9E1F5;padding-top:14px}
@@ -130,6 +128,14 @@ footer p{font-size:12px;color:#5B6475;margin:0}
   #contents{break-after:page}
 }
 </style>
+<style media="screen">
+/* Screen only. A separate block because the PDF renderer (WeasyPrint)
+   cannot parse media FEATURES and does not know overflow-x — it warned on
+   every memo — and it skips a stylesheet whose media is not print. */
+@media (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
+.tblwrap{overflow-x:auto}
+@media (max-width:760px){.side{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -139,7 +145,7 @@ footer p{font-size:12px;color:#5B6475;margin:0}
 <p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="pill"><span class="pd r4"></span>CSTM · WATCH FOR BUY · low conviction</span><span style="color:#5B6475;font-size:13px">Investment memo by Muse · Dec 11, 2026 · <a href="cstm-2026-12-11.pdf">Download PDF</a></span></p></div>
 <article>
 <h1 class='memotitle'>Constellium SE (CSTM) — Investment Memo</h1>
-<p class="titleline">Constellium SE (CSTM) | Dec 11, 2026 | Closing price $20.28 on Dec 10, 2026</p>
+<p class="titleline">Constellium SE (CSTM) | Dec 11, 2026 | Closing price $20.28 on Dec 10, 2026 | Market cap $2.73B</p>
 <div class="callbox"><div class="cbrow"><span><span class="pd r4" style="display:inline-block;margin-right:6px"></span><span class="cbcall call r4">WATCH FOR BUY</span> · CSTM <span style="font-weight:400">at the 25% hurdle</span></span><span><strong>Low conviction</strong></span></div><div class="cbrow"><span>Expected return: <strong>+5.5%/yr</strong> over 36 months</span><span></span></div><table class="ladder"><thead><tr><th>Hurdle</th><th>Call</th><th>Price needed in 36 months</th><th>Buy-below</th></tr></thead><tbody><tr><td>10% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$26.99</td><td>becomes a BUY at or below $17.89</td></tr><tr><td>15% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$30.84</td><td>becomes a BUY at or below $15.66</td></tr><tr><td>20% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$35.04</td><td>becomes a BUY at or below $13.78</td></tr><tr><td>25% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$39.61</td><td>becomes a BUY at or below $12.19</td></tr></tbody></table><p style="font-size:13px;color:#374151">Record EBITDA at 5.0x forward earnings, severe downtrend, earnings falling — close $20.28 on Dec 10, 2026</p></div><h2>Valuation at a glance — CSTM</h2><div class="panel"><div class="tile"><div class="tname">Price / earnings (trailing)</div><div class="tval">4.8x</div><div class="tsub">5-yr median 9.7x (50% below)<br>Peers 16.7x (71% below)</div></div><div class="tile key"><div class="tname">Price / earnings (forward)</div><div class="tval">5.0x</div><div class="tsub">Peers 21.8x (77% below)</div></div><div class="tile"><div class="tname">Forward P/E / growth</div><div class="tval"><span class="na">Earnings expected to fall</span></div><div class="tsub">5-yr median 0.0x</div></div><div class="tile"><div class="tname">Price / sales</div><div class="tval">0.3x</div><div class="tsub">5-yr median 0.3x (13% below)<br>Peers 2.0x (86% below)</div></div><div class="tile"><div class="tname">Price / gross profit</div><div class="tval">2.1x</div><div class="tsub">5-yr median 2.8x (25% below)<br>Peers 12.5x (83% below)</div></div><div class="tile"><div class="tname">Price / free cash flow</div><div class="tval">8.5x</div><div class="tsub">5-yr median 17.2x (50% below)<br>Peers 20.2x (58% below)</div></div><div class="tile"><div class="tname">Free cash flow yield</div><div class="tval">11.8%</div><div class="tsub">5-yr median 5.6% (110% above)<br>Peers 5.0% (138% above)</div></div><div class="tile key"><div class="tname">EV / EBITDA</div><div class="tval">4.0x</div><div class="tsub">5-yr median 6.2x (35% below)<br>Peers 11.4x (65% below)</div></div><div class="tile"><div class="tname">Price / book value</div><div class="tval">2.0x</div><div class="tsub">5-yr median 2.8x (26% below)<br>Peers 4.2x (52% below)</div></div><div class="tile"><div class="tname">Dividend yield</div><div class="tval">0.0%</div><div class="tsub">5-yr median 0.0%</div></div></div><p style="font-size:13px;color:#374151">Forward earnings and enterprise value to EBITDA: Constellium passes metal prices through, so revenue multiples mislead, and cash earnings after the metal-price lag are what the market capitalises.</p>
 
 <section id="price-trend">

@@ -56,7 +56,6 @@ article ul,article ol{padding-left:20px;margin:6px 0}
 .callbox p{margin:4px 0;text-align:left}
 .vhead{font-size:14px;font-weight:700;color:#2456E6;margin:12px 0 6px}
 .panel{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:6px 0}
-@media screen and (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
 .tile{background:#EEF3FE;border-radius:6px;padding:7px 9px}
 .tile .tname{font-size:11px;font-weight:600;color:#3B4A6B;line-height:1.25}
 .tile .tval{font-size:19px;font-weight:700;margin:2px 0;color:#14213D;line-height:1.15}
@@ -74,14 +73,13 @@ article thead th,article tr.hdr th{background:#2456E6;color:#fff;font-weight:600
 article tbody tr:nth-child(even) td,article tbody tr:nth-child(even) th{background:#EEF3FE}
 article td.num,article th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 article caption{caption-side:top;text-align:left;font-weight:700;color:#14213D;padding:2px 0 4px}
-.tblwrap{overflow-x:auto;margin:8px 0}
+.tblwrap{margin:8px 0}
 figure{margin:10px 0}
 figure.chart img{width:100%;height:auto;border:0;display:block}
 figcaption{font-size:.85em;color:#5B6475;margin-top:3px}
 /* the price chart beside its key-figures table */
 .side{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:start}
 .side figure{margin:0}
-@media screen and (max-width:760px){.side{grid-template-columns:1fr}}
 .toc{columns:2;font-size:.92em}
 .toc a{color:#14213D;text-decoration:none}
 footer{margin-top:24px;border-top:1px solid #D9E1F5;padding-top:14px}
@@ -130,6 +128,14 @@ footer p{font-size:12px;color:#5B6475;margin:0}
   #contents{break-after:page}
 }
 </style>
+<style media="screen">
+/* Screen only. A separate block because the PDF renderer (WeasyPrint)
+   cannot parse media FEATURES and does not know overflow-x — it warned on
+   every memo — and it skips a stylesheet whose media is not print. */
+@media (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
+.tblwrap{overflow-x:auto}
+@media (max-width:760px){.side{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -139,7 +145,7 @@ footer p{font-size:12px;color:#5B6475;margin:0}
 <p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="pill"><span class="pd r4"></span>B3SA3.SA · WATCH FOR BUY · medium conviction</span><span style="color:#5B6475;font-size:13px">Investment memo by Muse · Dec 11, 2026 · <a href="b3sa3-sa-2026-12-11.pdf">Download PDF</a></span></p></div>
 <article>
 <h1 class='memotitle'>B3 S.A. - Brasil, Bolsa, Balcão (B3SA3.SA) — Investment Memo</h1>
-<p class="titleline">B3 S.A. - Brasil, Bolsa, Balcão (B3SA3.SA) | Dec 11, 2026 | Closing price $14.95 on Dec 10, 2026</p>
+<p class="titleline">B3 S.A. - Brasil, Bolsa, Balcão (B3SA3.SA) | Dec 11, 2026 | Closing price $14.95 on Dec 10, 2026 | Market cap BRL 74.9B</p>
 <div class="callbox"><div class="cbrow"><span><span class="pd r4" style="display:inline-block;margin-right:6px"></span><span class="cbcall call r4">WATCH FOR BUY</span> · B3SA3.SA <span style="font-weight:400">at the 25% hurdle</span></span><span><strong>Medium conviction</strong></span></div><div class="cbrow"><span>Expected return: <strong>+15.2%/yr</strong> over 36 months</span><span></span></div><table class="ladder"><thead><tr><th>Hurdle</th><th>Call</th><th>Price needed in 36 months</th><th>Buy-below</th></tr></thead><tbody><tr><td>10% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$19.90</td><td>becomes a BUY at or below $17.17</td></tr><tr><td>15% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$22.74</td><td>becomes a BUY at or below $15.02</td></tr><tr><td>20% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$25.83</td><td>becomes a BUY at or below $13.22</td></tr><tr><td>25% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$29.20</td><td>becomes a BUY at or below $11.70</td></tr></tbody></table><p style="font-size:13px;color:#374151">Monopoly exchange at 12.4x, downtrend blocks buy — close $14.95 on Dec 10, 2026</p></div><h2>Valuation at a glance — B3SA3.SA</h2><div class="panel"><div class="tile"><div class="tname">Price / earnings (trailing)</div><div class="tval">13.1x</div><div class="tsub">5-yr median 15.6x (16% below)<br>Peers 28.9x (55% below)</div></div><div class="tile key"><div class="tname">Price / earnings (forward)</div><div class="tval">12.4x</div><div class="tsub">Peers 27.1x (54% below)</div></div><div class="tile"><div class="tname">Forward P/E / growth</div><div class="tval">1.9x</div><div class="tsub">5-yr median 1.8x (8% above)</div></div><div class="tile"><div class="tname">Price / sales</div><div class="tval">6.8x</div><div class="tsub">5-yr median 7.6x (11% below)<br>Peers 9.6x (29% below)</div></div><div class="tile"><div class="tname">Price / gross profit</div><div class="tval">8.6x</div><div class="tsub">5-yr median 9.7x (11% below)<br>Peers 12.1x (29% below)</div></div><div class="tile"><div class="tname">Price / free cash flow</div><div class="tval">28.2x</div><div class="tsub">5-yr median 22.0x (28% above)<br>Peers 25.3x (11% above)</div></div><div class="tile"><div class="tname">Free cash flow yield</div><div class="tval">3.5%</div><div class="tsub">5-yr median 4.5% (22% below)<br>Peers 4.0% (10% below)</div></div><div class="tile key"><div class="tname">EV / EBITDA</div><div class="tval">8.0x</div><div class="tsub">5-yr median 9.9x (20% below)<br>Peers 17.7x (55% below)</div></div><div class="tile"><div class="tname">Price / book value</div><div class="tval">4.0x</div><div class="tsub">5-yr median 3.9x (1% above)<br>Peers 5.2x (24% below)</div></div><div class="tile key"><div class="tname">Dividend yield</div><div class="tval">4.7%</div><div class="tsub">5-yr median 3.5% (34% above)</div></div></div><p style="font-size:13px;color:#374151">Earnings and distributions are the measures the market prices B3 on; free cash flow is depressed by the multi-year platform modernisation programme.</p>
 
 <section id="price-trend"><h2>Price and trend</h2><div class="side"><figure class="chart"><img src="../../assets/memo/a1/b3sa3-sa-2026-12-11/price-B3SA3.SA-12m-2026-12-10.png" alt="price chart, B3SA3.SA, 12m"><figcaption>B3 S.A. - Brasil, Bolsa, Balcão, 12 months, with 20/50/150-day averages</figcaption></figure><div><table class="compact"><thead><tr><th>Change</th><th>1 month</th><th>3 months</th><th>6 months</th><th>12 months</th></tr></thead><tbody><tr><td>B3SA3.SA</td><td class="num">+3.2%</td><td class="num">-14.3%</td><td class="num">-0.5%</td><td class="num">+11.6%</td></tr><tr><td>S&amp;P 500</td><td class="num">-6.2%</td><td class="num">-6.9%</td><td class="num">-4.2%</td><td class="num">+3.4%</td></tr></tbody></table></div></div><p>The shares closed at R$14.95 on 10 December 2026, up 3.2% over one month, down 14.3% over three, down 0.5% over six and up 11.6% over twelve, against S&amp;P 500 moves of -6.2%, -6.9%, -4.2% and +3.4% in dollar terms. The price sits 2.5% below its 20-day average of R$15.34, 14.5% below its 50-day average of R$17.49 and 7.9% below its 150-day average of R$16.24, inside a 52-week range of R$12.48 to R$23.71. That is a firm downtrend — below both the 50- and 150-day averages with the 20-day below the 50-day — but not severe, since the price is 7.9% below the 150-day average and the three-month fall is 14.3%, short of 30%. A buy under a firm downtrend needs an expected return at least 15 points above the hurdle with a positive bear case; neither condition is met.</p></section>

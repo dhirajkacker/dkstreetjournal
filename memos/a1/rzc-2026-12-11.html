@@ -56,7 +56,6 @@ article ul,article ol{padding-left:20px;margin:6px 0}
 .callbox p{margin:4px 0;text-align:left}
 .vhead{font-size:14px;font-weight:700;color:#2456E6;margin:12px 0 6px}
 .panel{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:6px 0}
-@media screen and (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
 .tile{background:#EEF3FE;border-radius:6px;padding:7px 9px}
 .tile .tname{font-size:11px;font-weight:600;color:#3B4A6B;line-height:1.25}
 .tile .tval{font-size:19px;font-weight:700;margin:2px 0;color:#14213D;line-height:1.15}
@@ -74,14 +73,13 @@ article thead th,article tr.hdr th{background:#2456E6;color:#fff;font-weight:600
 article tbody tr:nth-child(even) td,article tbody tr:nth-child(even) th{background:#EEF3FE}
 article td.num,article th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 article caption{caption-side:top;text-align:left;font-weight:700;color:#14213D;padding:2px 0 4px}
-.tblwrap{overflow-x:auto;margin:8px 0}
+.tblwrap{margin:8px 0}
 figure{margin:10px 0}
 figure.chart img{width:100%;height:auto;border:0;display:block}
 figcaption{font-size:.85em;color:#5B6475;margin-top:3px}
 /* the price chart beside its key-figures table */
 .side{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:start}
 .side figure{margin:0}
-@media screen and (max-width:760px){.side{grid-template-columns:1fr}}
 .toc{columns:2;font-size:.92em}
 .toc a{color:#14213D;text-decoration:none}
 footer{margin-top:24px;border-top:1px solid #D9E1F5;padding-top:14px}
@@ -130,6 +128,14 @@ footer p{font-size:12px;color:#5B6475;margin:0}
   #contents{break-after:page}
 }
 </style>
+<style media="screen">
+/* Screen only. A separate block because the PDF renderer (WeasyPrint)
+   cannot parse media FEATURES and does not know overflow-x — it warned on
+   every memo — and it skips a stylesheet whose media is not print. */
+@media (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
+.tblwrap{overflow-x:auto}
+@media (max-width:760px){.side{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -139,7 +145,7 @@ footer p{font-size:12px;color:#5B6475;margin:0}
 <p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="pill"><span class="pd r4"></span>RZC · WATCH FOR BUY · medium conviction</span><span style="color:#5B6475;font-size:13px">Investment memo by Muse · Dec 11, 2026 · <a href="rzc-2026-12-11.pdf">Download PDF</a></span></p></div>
 <article>
 <h1 class='memotitle'>Reinsurance Group of America 7.125% Subordinated Debentures due 2052 (RZC) — Investment Memo</h1>
-<p class="titleline">Reinsurance Group of America, Incorporated (RZC) | Dec 11, 2026 | Closing price $25.09 on Dec 10, 2026</p>
+<p class="titleline">Reinsurance Group of America, Incorporated (RZC) | Dec 11, 2026 | Closing price $25.09 on Dec 10, 2026 | Market cap $17.5B</p>
 <div class="callbox"><div class="cbrow"><span><span class="pd r4" style="display:inline-block;margin-right:6px"></span><span class="cbcall call r4">WATCH FOR BUY</span> · RZC <span style="font-weight:400">at the 25% hurdle</span></span><span><strong>Medium conviction</strong></span></div><div class="cbrow"><span>Expected return: <strong>+6.2%/yr</strong> over 36 months</span><span></span></div><table class="ladder"><thead><tr><th>Hurdle</th><th>Call</th><th>Price needed in 36 months</th><th>Buy-below</th></tr></thead><tbody><tr><td>10% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$33.39</td><td>becomes a BUY at or below $22.60</td></tr><tr><td>15% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$38.16</td><td>becomes a BUY at or below $19.78</td></tr><tr><td>20% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$43.36</td><td>becomes a BUY at or below $17.41</td></tr><tr><td>25% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$49.00</td><td>becomes a BUY at or below $15.40</td></tr></tbody></table><p style="font-size:13px;color:#374151">7.125% note above $25 par; 6.2% a year including coupons — close $25.09 on Dec 10, 2026</p></div><h2>Valuation at a glance — RZC</h2><div class="panel"><div class="tile"><div class="tname">Price / earnings (trailing)</div><div class="tval"><span class="na">Subordinated note; not applicable</span></div><div class="tsub"></div></div><div class="tile"><div class="tname">Price / earnings (forward)</div><div class="tval"><span class="na">Subordinated note; not applicable</span></div><div class="tsub"></div></div><div class="tile"><div class="tname">Forward P/E / growth</div><div class="tval"><span class="na">Subordinated note; not applicable</span></div><div class="tsub"></div></div><div class="tile"><div class="tname">Price / sales</div><div class="tval"><span class="na">Subordinated note; not applicable</span></div><div class="tsub"></div></div><div class="tile"><div class="tname">Price / gross profit</div><div class="tval"><span class="na">Subordinated note; not applicable</span></div><div class="tsub"></div></div><div class="tile"><div class="tname">Price / free cash flow</div><div class="tval"><span class="na">Subordinated note; not applicable</span></div><div class="tsub"></div></div><div class="tile"><div class="tname">Free cash flow yield</div><div class="tval"><span class="na">Subordinated note; not applicable</span></div><div class="tsub"></div></div><div class="tile"><div class="tname">EV / EBITDA</div><div class="tval"><span class="na">Subordinated note; not applicable</span></div><div class="tsub"></div></div><div class="tile"><div class="tname">Price / book value</div><div class="tval"><span class="na">Subordinated note; not applicable</span></div><div class="tsub"></div></div><div class="tile key"><div class="tname">Dividend yield</div><div class="tval">7.1%</div><div class="tsub"></div></div></div><p style="font-size:13px;color:#374151">Current yield (7.1%) against $25 par is the measure that matters: this is a fixed-rate-reset subordinated note of Reinsurance Group of America, with no earnings, sales or book value of its own. Issuer strength is judged from its excess capital and return on equity.</p>
 
 <section id="price-trend"><h2>Price and trend</h2><div class="side"><figure class="chart"><img src="../../assets/memo/a1/rzc-2026-12-11/price-RZC-12m-2026-12-10.png" alt="price chart, RZC, 12m"><figcaption>RGA 7.125% subordinated debentures, 12 months, with 20/50/150-day averages</figcaption></figure><div><table class="compact"><thead><tr><th></th><th class="num">RZC</th><th class="num">S&amp;P 500</th></tr></thead><tbody><tr><td>1 month</td><td class="num">-1.1%</td><td class="num">-6.2%</td></tr><tr><td>3 months</td><td class="num">-0.1%</td><td class="num">-6.9%</td></tr><tr><td>6 months</td><td class="num">+1.8%</td><td class="num">-4.2%</td></tr><tr><td>12 months</td><td class="num">+4.8%</td><td class="num">+3.4%</td></tr><tr><td>20-day average</td><td class="num">$25.21 (-0.5%)</td><td class="num"></td></tr><tr><td>50-day average</td><td class="num">$25.20 (-0.4%)</td><td class="num"></td></tr><tr><td>150-day average</td><td class="num">$25.00 (+0.4%)</td><td class="num"></td></tr><tr><td>52-week range</td><td class="num">$23.88 – $25.59</td><td class="num"></td></tr></tbody></table></div></div><p>The price barely moves, as a near-par note should: 0.4% below the 50-day average since 8 December 2026, 0.4% above the 150-day average since 21 May, and the 20-day average ($25.21) above the 50-day ($25.20). There is no firm downtrend — that needs the price below both the 50-day and 150-day averages with the 20-day below the 50-day — and nothing severe. The issuer's third-quarter results on 5 November caused no drop in the note, which stayed inside its $23.88–$25.59 52-week range, so no earnings-drop sell rule applies. What blocks a BUY is arithmetic, not trend.</p></section>

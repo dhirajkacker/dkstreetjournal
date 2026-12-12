@@ -56,7 +56,6 @@ article ul,article ol{padding-left:20px;margin:6px 0}
 .callbox p{margin:4px 0;text-align:left}
 .vhead{font-size:14px;font-weight:700;color:#2456E6;margin:12px 0 6px}
 .panel{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:6px 0}
-@media screen and (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
 .tile{background:#EEF3FE;border-radius:6px;padding:7px 9px}
 .tile .tname{font-size:11px;font-weight:600;color:#3B4A6B;line-height:1.25}
 .tile .tval{font-size:19px;font-weight:700;margin:2px 0;color:#14213D;line-height:1.15}
@@ -74,14 +73,13 @@ article thead th,article tr.hdr th{background:#2456E6;color:#fff;font-weight:600
 article tbody tr:nth-child(even) td,article tbody tr:nth-child(even) th{background:#EEF3FE}
 article td.num,article th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 article caption{caption-side:top;text-align:left;font-weight:700;color:#14213D;padding:2px 0 4px}
-.tblwrap{overflow-x:auto;margin:8px 0}
+.tblwrap{margin:8px 0}
 figure{margin:10px 0}
 figure.chart img{width:100%;height:auto;border:0;display:block}
 figcaption{font-size:.85em;color:#5B6475;margin-top:3px}
 /* the price chart beside its key-figures table */
 .side{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:start}
 .side figure{margin:0}
-@media screen and (max-width:760px){.side{grid-template-columns:1fr}}
 .toc{columns:2;font-size:.92em}
 .toc a{color:#14213D;text-decoration:none}
 footer{margin-top:24px;border-top:1px solid #D9E1F5;padding-top:14px}
@@ -130,6 +128,14 @@ footer p{font-size:12px;color:#5B6475;margin:0}
   #contents{break-after:page}
 }
 </style>
+<style media="screen">
+/* Screen only. A separate block because the PDF renderer (WeasyPrint)
+   cannot parse media FEATURES and does not know overflow-x — it warned on
+   every memo — and it skips a stylesheet whose media is not print. */
+@media (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
+.tblwrap{overflow-x:auto}
+@media (max-width:760px){.side{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -139,7 +145,7 @@ footer p{font-size:12px;color:#5B6475;margin:0}
 <p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="pill"><span class="pd r4"></span>ELPC · WATCH FOR BUY · medium conviction</span><span style="color:#5B6475;font-size:13px">Investment memo by Muse · Dec 11, 2026 · <a href="elpc-2026-12-11.pdf">Download PDF</a></span></p></div>
 <article>
 <h1 class='memotitle'>Companhia Paranaense de Energia (Copel) (ELPC) — Investment Memo</h1>
-<p class="titleline">Companhia Paranaense de Energia (ELPC) | Dec 11, 2026 | Closing price $10.28 on Dec 10, 2026</p>
+<p class="titleline">Companhia Paranaense de Energia (ELPC) | Dec 11, 2026 | Closing price $10.28 on Dec 10, 2026 | Market cap $7.63B</p>
 <div class="callbox"><div class="cbrow"><span><span class="pd r4" style="display:inline-block;margin-right:6px"></span><span class="cbcall call r4">WATCH FOR BUY</span> · ELPC <span style="font-weight:400">at the 25% hurdle</span></span><span><strong>Medium conviction</strong></span></div><div class="cbrow"><span>Expected return: <strong>+5.2%/yr</strong> over 36 months</span><span></span></div><table class="ladder"><thead><tr><th>Hurdle</th><th>Call</th><th>Price needed in 36 months</th><th>Buy-below</th></tr></thead><tbody><tr><td>10% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$13.68</td><td>becomes a BUY at or below $8.99</td></tr><tr><td>15% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$15.63</td><td>becomes a BUY at or below $7.87</td></tr><tr><td>20% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$17.76</td><td>becomes a BUY at or below $6.93</td></tr><tr><td>25% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$20.08</td><td>becomes a BUY at or below $6.13</td></tr></tbody></table><p style="font-size:13px;color:#374151">Tariff reset lifts earnings, but 13.2x forward earnings leaves 5.2% a year — close $10.28 on Dec 10, 2026</p></div><h2>Valuation at a glance — ELPC</h2><div class="panel"><div class="tile"><div class="tname">Price / earnings (trailing)</div><div class="tval">12.4x</div><div class="tsub">Peers 9.9x (25% above)</div></div><div class="tile key"><div class="tname">Price / earnings (forward)</div><div class="tval">13.2x</div><div class="tsub">Peers 9.8x (34% above)</div></div><div class="tile"><div class="tname">Forward P/E / growth</div><div class="tval">2.6x</div><div class="tsub"></div></div><div class="tile"><div class="tname">Price / sales</div><div class="tval">1.6x</div><div class="tsub">Peers 1.1x (44% above)</div></div><div class="tile"><div class="tname">Price / gross profit</div><div class="tval">5.7x</div><div class="tsub">Peers 4.0x (43% above)</div></div><div class="tile"><div class="tname">Price / free cash flow</div><div class="tval">28.6x</div><div class="tsub"></div></div><div class="tile"><div class="tname">Free-cash-flow yield</div><div class="tval">3.5%</div><div class="tsub">Peers 10.9% (68% below)</div></div><div class="tile key"><div class="tname">EV / EBITDA</div><div class="tval">8.6x</div><div class="tsub">Peers 6.7x (29% above)</div></div><div class="tile"><div class="tname">Price / book value</div><div class="tval">1.7x</div><div class="tsub">Peers 1.1x (63% above)</div></div><div class="tile key"><div class="tname">Dividend yield</div><div class="tval">5.0%</div><div class="tsub">Peers 5.9% (15% below)</div></div></div><p style="font-size:13px;color:#374151">Forward earnings, enterprise value to EBITDA and dividend yield: Copel is a mature regulated utility with a minimum 75% payout, so earnings, cash generation before capital spending and cash returned matter most. History is left blank where the old unit structure makes it mixed-currency.</p>
 
 <section id="price-trend"><h2>Price and trend</h2><div class="side"><figure class="chart"><img src="../../assets/memo/a1/elpc-2026-12-11/price-ELPC-12m-2026-12-10.png" alt="price chart, ELPC, 12m"><figcaption>Companhia Paranaense de Energia (Copel), 12 months, with 20/50/150-day averages</figcaption></figure><div><table class="compact"><thead><tr><th></th><th class="num">1 mo</th><th class="num">3 mo</th><th class="num">6 mo</th><th class="num">12 mo</th></tr></thead><tbody><tr><td>ELPC</td><td class="num">-6.2%</td><td class="num">-17.6%</td><td class="num">-11.5%</td><td class="num">+5.6%</td></tr><tr><td>S&amp;P 500</td><td class="num">-7.4%</td><td class="num">-7.7%</td><td class="num">-4.7%</td><td class="num">+3.2%</td></tr></tbody></table></div></div><p>The price is 3.9% below its 20-day average of $10.69, 12.6% below its 50-day average of $11.77 and 12.3% below its 150-day average of $11.72, below the two longer averages since 26 October, with the 20-day average below the 50-day. That is a firm downtrend; it is not severe, as the gap to the 150-day average is under 25% and the three-month fall is 17.6%, under 30%. The 52-week range is $8.73 to $14.19. A turn would need a close back above $11.77, the 20-day average turning up, and at least half the peer group above their own 50-day averages.</p></section>

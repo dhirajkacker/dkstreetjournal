@@ -56,7 +56,6 @@ article ul,article ol{padding-left:20px;margin:6px 0}
 .callbox p{margin:4px 0;text-align:left}
 .vhead{font-size:14px;font-weight:700;color:#2456E6;margin:12px 0 6px}
 .panel{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:6px 0}
-@media screen and (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
 .tile{background:#EEF3FE;border-radius:6px;padding:7px 9px}
 .tile .tname{font-size:11px;font-weight:600;color:#3B4A6B;line-height:1.25}
 .tile .tval{font-size:19px;font-weight:700;margin:2px 0;color:#14213D;line-height:1.15}
@@ -74,14 +73,13 @@ article thead th,article tr.hdr th{background:#2456E6;color:#fff;font-weight:600
 article tbody tr:nth-child(even) td,article tbody tr:nth-child(even) th{background:#EEF3FE}
 article td.num,article th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 article caption{caption-side:top;text-align:left;font-weight:700;color:#14213D;padding:2px 0 4px}
-.tblwrap{overflow-x:auto;margin:8px 0}
+.tblwrap{margin:8px 0}
 figure{margin:10px 0}
 figure.chart img{width:100%;height:auto;border:0;display:block}
 figcaption{font-size:.85em;color:#5B6475;margin-top:3px}
 /* the price chart beside its key-figures table */
 .side{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:start}
 .side figure{margin:0}
-@media screen and (max-width:760px){.side{grid-template-columns:1fr}}
 .toc{columns:2;font-size:.92em}
 .toc a{color:#14213D;text-decoration:none}
 footer{margin-top:24px;border-top:1px solid #D9E1F5;padding-top:14px}
@@ -130,6 +128,14 @@ footer p{font-size:12px;color:#5B6475;margin:0}
   #contents{break-after:page}
 }
 </style>
+<style media="screen">
+/* Screen only. A separate block because the PDF renderer (WeasyPrint)
+   cannot parse media FEATURES and does not know overflow-x — it warned on
+   every memo — and it skips a stylesheet whose media is not print. */
+@media (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
+.tblwrap{overflow-x:auto}
+@media (max-width:760px){.side{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -139,7 +145,7 @@ footer p{font-size:12px;color:#5B6475;margin:0}
 <p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="pill"><span class="pd r1"></span>MUX · SELL NOW · medium conviction</span><span style="color:#5B6475;font-size:13px">Investment memo by Muse · Dec 11, 2026 · <a href="mux-2026-12-11.pdf">Download PDF</a></span></p></div>
 <article>
 <h1 class='memotitle'>McEwen Inc. (MUX) — Investment Memo</h1>
-<p class="titleline">McEwen Mining Inc. (MUX) | Dec 11, 2026 | Closing price $9.41 on Dec 10, 2026</p>
+<p class="titleline">McEwen Mining Inc. (MUX) | Dec 11, 2026 | Closing price $9.41 on Dec 10, 2026 | Market cap $580M</p>
 <div class="callbox"><div class="cbrow"><span><span class="pd r1" style="display:inline-block;margin-right:6px"></span><span class="cbcall call r1">SELL NOW</span> · MUX <span style="font-weight:400">at the 25% hurdle</span></span><span><strong>Medium conviction</strong></span></div><div class="cbrow"><span>Expected return: <strong>-0.8%/yr</strong> over 36 months</span><span></span></div><table class="ladder"><thead><tr><th>Hurdle</th><th>Call</th><th>Price needed in 36 months</th><th>Buy-below</th></tr></thead><tbody><tr><td>10% a year</td><td class="call r1">SELL NOW</td><td class="num">$12.52</td><td>becomes a BUY at or below $6.89</td></tr><tr><td>15% a year</td><td class="call r1">SELL NOW</td><td class="num">$14.31</td><td>becomes a BUY at or below $6.03</td></tr><tr><td>20% a year</td><td class="call r1">SELL NOW</td><td class="num">$16.26</td><td>becomes a BUY at or below $5.31</td></tr><tr><td>25% a year</td><td class="call r1">SELL NOW</td><td class="num">$18.38</td><td>becomes a BUY at or below $4.70</td></tr></tbody></table><p style="font-size:13px;color:#374151">Q3 loss cut shares 16.5%; severe downtrend, negative return — close $9.41 on Dec 10, 2026</p></div><h2>Valuation at a glance — MUX</h2><div class="panel"><div class="tile"><div class="tname">Price / earnings (trailing)</div><div class="tval">11.9x</div><div class="tsub">Peers 15.7x (24% below)</div></div><div class="tile"><div class="tname">Price / earnings (forward)</div><div class="tval">39.6x</div><div class="tsub">Peers 10.7x (270% above)</div></div><div class="tile key"><div class="tname">Forward P/E / growth</div><div class="tval">1.2x</div><div class="tsub"></div></div><div class="tile"><div class="tname">Price / sales</div><div class="tval">2.4x</div><div class="tsub">5-yr median 2.5x (5% below)<br>Peers 2.7x (11% below)</div></div><div class="tile key"><div class="tname">Price / gross profit</div><div class="tval">12.4x</div><div class="tsub">5-yr median 19.3x (36% below)<br>Peers 6.6x (87% above)</div></div><div class="tile"><div class="tname">Price / free cash flow</div><div class="tval"><span class="na">not meaningful today; no usable five-year median</span></div><div class="tsub">Peers 15.1x</div></div><div class="tile"><div class="tname">Free-cash-flow yield</div><div class="tval">-6.3%</div><div class="tsub">Peers 6.6% (196% below)</div></div><div class="tile key"><div class="tname">EV / EBITDA</div><div class="tval">28.1x</div><div class="tsub">Peers 5.3x (430% above)</div></div><div class="tile"><div class="tname">Price / book value</div><div class="tval">0.9x</div><div class="tsub">5-yr median 0.9x (1% below)<br>Peers 2.8x (70% below)</div></div><div class="tile"><div class="tname">Dividend yield</div><div class="tval">0.0%</div><div class="tsub"></div></div></div><p style="font-size:13px;color:#374151">Price to sales, price to book value and enterprise value to EBITDA are key: earnings swing with investment gains and tax, so the market prices McEwen on sales, asset value including the copper stake, and cash earnings.</p>
 
 <section id="price-trend"><h2>Price and trend</h2><div class="side"><figure class="chart"><img src="../../assets/memo/a1/mux-2026-12-11/price-MUX-12m-2026-12-10.png" alt="price chart, MUX, 12m"><figcaption>McEwen Inc., 12 months, with 20/50/150-day averages</figcaption></figure><div><table class="compact"><thead><tr><th></th><th class="num">MUX</th><th class="num">S&amp;P 500</th></tr></thead><tbody><tr><td>1 month</td><td class="num">-23.0%</td><td class="num">-7.2%</td></tr><tr><td>3 months</td><td class="num">-49.9%</td><td class="num">-7.5%</td></tr><tr><td>6 months</td><td class="num">-48.2%</td><td class="num">-4.4%</td></tr><tr><td>12 months</td><td class="num">-49.2%</td><td class="num">+3.5%</td></tr><tr><td>20-day average</td><td class="num">$9.98 (-5.7%)</td><td class="num"></td></tr><tr><td>50-day average</td><td class="num">$13.35 (-29.5%)</td><td class="num"></td></tr><tr><td>150-day average</td><td class="num">$17.36 (-45.8%)</td><td class="num"></td></tr><tr><td>52-week range</td><td class="num">$8.94 – $29.05</td><td class="num"></td></tr></tbody></table></div></div><p>At the 10 December close of $9.41, The price sits 29.5% below its 50-day average of $13.35 and 45.8% below its 150-day average of $17.36, the 20-day average of $9.98 is below the 50-day, and the three-month fall is 49.9%. That is a severe downtrend on both tests. The earnings-drop rule also fires: third-quarter results reported after the close on 9 November at $16.23 were followed by a 16.5% fall to $13.55 the next session, because the loss of $0.60 a share missed expected earnings of $0.09 on revenue down 14% to $43.6 million, with Gold Bar, Fox and San José all disrupted. A fall of 10% or more on a report in a bearish trend is a SELL NOW at every hurdle, whatever the asset value underneath.</p></section>

@@ -293,6 +293,16 @@ function memoList(c){
   const items = c.memos.map(m => `<a class="memocard" href="${esc(m.href)}"><span style="font-size: 12px; color: #3340B8; font-weight: 600">${esc(m.aname)} · ${esc(m.date)}${m.earlier ? ' <span class="mu" style="font-weight: 400">(earlier)</span>' : ""}${m.n > 1 ? ` <span class="mu" style="font-weight: 400">· covers ${m.n} companies</span>` : ""}</span><span style="color: #111827; font-weight: 500">${esc(m.title)}</span></a>`).join("");
   return `<div style="display: flex; flex-direction: column; gap: 8px"><h3 style="font-size: 13px; font-weight: 600">Investment memos (${c.memos.length})</h3>${items}<a href="memos/index.html" style="font-size: 12px; color: #3340B8">All memos →</a></div>`;
 }
+// The server's own close, market cap and multiples (row.val), the same
+// for every agent; absent rows render nothing.
+function valStrip(v){
+  if (!v) return "";
+  const items = (v.items || []).map(([k, x]) => `<div><div class="mu" style="font-size: 11px">${esc(k)}</div><div class="num" style="font-weight: 500; font-size: 13px">${esc(x)}</div></div>`).join("");
+  return `<div style="display: flex; flex-direction: column; gap: 8px; margin-top: 4px">
+    <p style="margin: 0; font-size: 14px"><span class="num" style="font-weight: 600">${esc(v.price_s)}</span> <span class="mu" style="font-size: 12px">close ${esc(v.asof)}</span>${v.cap_s ? ` <span class="mu" style="font-size: 12px">·</span> <span style="font-size: 13px">Market cap <span class="num" style="font-weight: 600">${esc(v.cap_s)}</span></span>` : ""}</p>
+    ${items ? `<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 8px 12px">${items}</div>` : ""}
+  </div>`;
+}
 function openPanel(t){
   const base = byT[t] ? atHurdle(byT[t]) : null; if (!base) return;
   const c = asAgent(base) || base;
@@ -317,6 +327,7 @@ function openPanel(t){
       <button id="pclose" aria-label="Close" style="background: none; border: 0; cursor: pointer; font-size: 20px; line-height: 1; color: #5B6475; padding: 4px">×</button>
     </div>
     <h2 style="font-size: 22px; line-height: 1.2; font-weight: 600">${esc(c.name)} <span class="mu" style="font-weight: 500">${esc(c.t)}</span></h2>
+    ${valStrip(base.val)}
   </div>
   <div style="display: flex; align-items: center; gap: 10px; padding: 12px 14px; background: #F7F8FA; border-radius: 10px">
     <span class="${RCLS[c.r]}" style="width: 14px; height: 14px; border-radius: 50%; flex: none"></span>

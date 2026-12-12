@@ -56,7 +56,6 @@ article ul,article ol{padding-left:20px;margin:6px 0}
 .callbox p{margin:4px 0;text-align:left}
 .vhead{font-size:14px;font-weight:700;color:#2456E6;margin:12px 0 6px}
 .panel{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:6px 0}
-@media screen and (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
 .tile{background:#EEF3FE;border-radius:6px;padding:7px 9px}
 .tile .tname{font-size:11px;font-weight:600;color:#3B4A6B;line-height:1.25}
 .tile .tval{font-size:19px;font-weight:700;margin:2px 0;color:#14213D;line-height:1.15}
@@ -74,14 +73,13 @@ article thead th,article tr.hdr th{background:#2456E6;color:#fff;font-weight:600
 article tbody tr:nth-child(even) td,article tbody tr:nth-child(even) th{background:#EEF3FE}
 article td.num,article th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 article caption{caption-side:top;text-align:left;font-weight:700;color:#14213D;padding:2px 0 4px}
-.tblwrap{overflow-x:auto;margin:8px 0}
+.tblwrap{margin:8px 0}
 figure{margin:10px 0}
 figure.chart img{width:100%;height:auto;border:0;display:block}
 figcaption{font-size:.85em;color:#5B6475;margin-top:3px}
 /* the price chart beside its key-figures table */
 .side{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:start}
 .side figure{margin:0}
-@media screen and (max-width:760px){.side{grid-template-columns:1fr}}
 .toc{columns:2;font-size:.92em}
 .toc a{color:#14213D;text-decoration:none}
 footer{margin-top:24px;border-top:1px solid #D9E1F5;padding-top:14px}
@@ -130,6 +128,14 @@ footer p{font-size:12px;color:#5B6475;margin:0}
   #contents{break-after:page}
 }
 </style>
+<style media="screen">
+/* Screen only. A separate block because the PDF renderer (WeasyPrint)
+   cannot parse media FEATURES and does not know overflow-x — it warned on
+   every memo — and it skips a stylesheet whose media is not print. */
+@media (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
+.tblwrap{overflow-x:auto}
+@media (max-width:760px){.side{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -139,7 +145,7 @@ footer p{font-size:12px;color:#5B6475;margin:0}
 <p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="pill"><span class="pd r4"></span>AQN · WATCH FOR BUY · low conviction</span><span style="color:#5B6475;font-size:13px">Investment memo by Muse · Dec 11, 2026 · <a href="aqn-2026-12-11.pdf">Download PDF</a></span></p></div>
 <article>
 <h1 class='memotitle'>Algonquin Power &amp; Utilities Corp. (AQN) — Investment Memo</h1>
-<p class="titleline">Algonquin Power &amp; Utilities Corp. (AQN) | Dec 11, 2026 | Closing price $5.71 on Dec 10, 2026</p>
+<p class="titleline">Algonquin Power &amp; Utilities Corp. (AQN) | Dec 11, 2026 | Closing price $5.71 on Dec 10, 2026 | Market cap $4.40B</p>
 <div class="callbox"><div class="cbrow"><span><span class="pd r4" style="display:inline-block;margin-right:6px"></span><span class="cbcall call r4">WATCH FOR BUY</span> · AQN <span style="font-weight:400">at the 25% hurdle</span></span><span><strong>Low conviction</strong></span></div><div class="cbrow"><span>Expected return: <strong>+11.5%/yr</strong> over 36 months</span><span></span></div><table class="ladder"><thead><tr><th>Hurdle</th><th>Call</th><th>Price needed in 36 months</th><th>Buy-below</th></tr></thead><tbody><tr><td>10% a year</td><td class="call r5">BUY</td><td class="num">$7.60</td><td>stops being a BUY above $5.94</td></tr><tr><td>15% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$8.68</td><td>becomes a BUY at or below $5.20</td></tr><tr><td>20% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$9.87</td><td>becomes a BUY at or below $4.58</td></tr><tr><td>25% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$11.15</td><td>becomes a BUY at or below $4.05</td></tr></tbody></table><p style="font-size:13px;color:#374151">1.27m regulated connections at 0.9x book, but recovery leaves 11.5% a year — close $5.71 on Dec 10, 2026</p></div><h2>Valuation at a glance — AQN</h2><div class="panel"><div class="tile"><div class="tname">Price / earnings (trailing)</div><div class="tval">27.7x</div><div class="tsub">5-yr median 35.2x (21% below)<br>Peers 17.9x (55% above)</div></div><div class="tile key"><div class="tname">Price / earnings (forward)</div><div class="tval">15.7x</div><div class="tsub">Peers 16.8x (6% below)</div></div><div class="tile"><div class="tname">Forward P/E / growth</div><div class="tval">1.3x</div><div class="tsub"></div></div><div class="tile"><div class="tname">Price / sales</div><div class="tval">1.7x</div><div class="tsub">5-yr median 1.8x (6% below)<br>Peers 3.1x (45% below)</div></div><div class="tile"><div class="tname">Price / gross profit</div><div class="tval">3.7x</div><div class="tsub">5-yr median 2.6x (41% above)<br>Peers 5.9x (38% below)</div></div><div class="tile"><div class="tname">Price / free cash flow</div><div class="tval"><span class="na">Free cash flow is negative during heavy</span></div><div class="tsub"></div></div><div class="tile"><div class="tname">Free cash flow yield</div><div class="tval">-0.7%</div><div class="tsub">5-yr median -11.0% (94% below)<br>Peers -5.4% (87% below)</div></div><div class="tile key"><div class="tname">EV / EBITDA</div><div class="tval">11.7x</div><div class="tsub">5-yr median 18.9x (38% below)<br>Peers 11.1x (5% above)</div></div><div class="tile key"><div class="tname">Price / book value</div><div class="tval">0.9x</div><div class="tsub">5-yr median 0.9x (9% above)<br>Peers 1.6x (42% below)</div></div><div class="tile"><div class="tname">Dividend yield</div><div class="tval">4.6%</div><div class="tsub">5-yr median 7.7% (41% below)</div></div></div><p style="font-size:13px;color:#374151">Forward earnings, EV/EBITDA and price to book are key: a regulated utility is bought for allowed earnings on rate base, and book value tracks that rate base per share.</p>
 
 <section id="price-trend"><h2>Price and trend</h2><div class="side"><figure class="chart"><img src="../../assets/memo/a1/aqn-2026-12-11/price-AQN-12m-2026-12-10.png" alt="price chart, AQN, 12m"><figcaption>Algonquin Power &amp; Utilities Corp., 12 months, with 20/50/150-day averages</figcaption></figure><div><table class="compact"><thead><tr><th></th><th class="num">AQN</th><th class="num">S&amp;P 500</th></tr></thead><tbody><tr><td>1 month</td><td class="num">+1.2%</td><td class="num">-6.2%</td></tr><tr><td>3 months</td><td class="num">+6.5%</td><td class="num">-6.9%</td></tr><tr><td>6 months</td><td class="num">-0.7%</td><td class="num">-4.2%</td></tr><tr><td>12 months</td><td class="num">+1.9%</td><td class="num">+3.4%</td></tr><tr><td>20-day average</td><td class="num">$5.71 (-0.1%)</td><td class="num"></td></tr><tr><td>50-day average</td><td class="num">$5.48 (+4.2%)</td><td class="num"></td></tr><tr><td>150-day average</td><td class="num">$5.59 (+2.2%)</td><td class="num"></td></tr><tr><td>52-week range</td><td class="num">$4.94 – $6.74</td><td class="num"></td></tr></tbody></table></div></div><p>Above its 50-day average since 22 October and its 150-day since 23 November; up 6.5% in three months, 1.9% in a year. The price is above both the 50-day and 150-day averages, so there is no firm or severe downtrend and the trend test does not block a BUY at any hurdle. The latest earnings report caused no 10% fall, so no earnings-drop sell rule applies.</p></section>

@@ -56,7 +56,6 @@ article ul,article ol{padding-left:20px;margin:6px 0}
 .callbox p{margin:4px 0;text-align:left}
 .vhead{font-size:14px;font-weight:700;color:#2456E6;margin:12px 0 6px}
 .panel{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:6px 0}
-@media screen and (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
 .tile{background:#EEF3FE;border-radius:6px;padding:7px 9px}
 .tile .tname{font-size:11px;font-weight:600;color:#3B4A6B;line-height:1.25}
 .tile .tval{font-size:19px;font-weight:700;margin:2px 0;color:#14213D;line-height:1.15}
@@ -74,14 +73,13 @@ article thead th,article tr.hdr th{background:#2456E6;color:#fff;font-weight:600
 article tbody tr:nth-child(even) td,article tbody tr:nth-child(even) th{background:#EEF3FE}
 article td.num,article th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 article caption{caption-side:top;text-align:left;font-weight:700;color:#14213D;padding:2px 0 4px}
-.tblwrap{overflow-x:auto;margin:8px 0}
+.tblwrap{margin:8px 0}
 figure{margin:10px 0}
 figure.chart img{width:100%;height:auto;border:0;display:block}
 figcaption{font-size:.85em;color:#5B6475;margin-top:3px}
 /* the price chart beside its key-figures table */
 .side{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:start}
 .side figure{margin:0}
-@media screen and (max-width:760px){.side{grid-template-columns:1fr}}
 .toc{columns:2;font-size:.92em}
 .toc a{color:#14213D;text-decoration:none}
 footer{margin-top:24px;border-top:1px solid #D9E1F5;padding-top:14px}
@@ -130,6 +128,14 @@ footer p{font-size:12px;color:#5B6475;margin:0}
   #contents{break-after:page}
 }
 </style>
+<style media="screen">
+/* Screen only. A separate block because the PDF renderer (WeasyPrint)
+   cannot parse media FEATURES and does not know overflow-x — it warned on
+   every memo — and it skips a stylesheet whose media is not print. */
+@media (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
+.tblwrap{overflow-x:auto}
+@media (max-width:760px){.side{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -139,7 +145,7 @@ footer p{font-size:12px;color:#5B6475;margin:0}
 <p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="pill"><span class="pd r4"></span>CPT · WATCH FOR BUY · medium conviction</span><span style="color:#5B6475;font-size:13px">Investment memo by Muse · Dec 11, 2026 · <a href="cpt-2026-12-11.pdf">Download PDF</a></span></p></div>
 <article>
 <h1 class='memotitle'>Camden Property Trust (CPT) — Investment Memo</h1>
-<p class="titleline">Camden Property Trust (CPT) | Dec 11, 2026 | Closing price $96.64 on Dec 10, 2026</p>
+<p class="titleline">Camden Property Trust (CPT) | Dec 11, 2026 | Closing price $96.64 on Dec 10, 2026 | Market cap $9.67B</p>
 <div class="callbox"><div class="cbrow"><span><span class="pd r4" style="display:inline-block;margin-right:6px"></span><span class="cbcall call r4">WATCH FOR BUY</span> · CPT <span style="font-weight:400">at the 25% hurdle</span></span><span><strong>Medium conviction</strong></span></div><div class="cbrow"><span>Expected return: <strong>+6.5%/yr</strong> over 36 months</span><span></span></div><table class="ladder"><thead><tr><th>Hurdle</th><th>Call</th><th>Price needed in 36 months</th><th>Buy-below</th></tr></thead><tbody><tr><td>10% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$128.63</td><td>becomes a BUY at or below $87.83</td></tr><tr><td>15% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$146.98</td><td>becomes a BUY at or below $76.86</td></tr><tr><td>20% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$166.99</td><td>becomes a BUY at or below $67.65</td></tr><tr><td>25% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$188.75</td><td>becomes a BUY at or below $59.85</td></tr></tbody></table><p style="font-size:13px;color:#374151">4.4% yield at 14.3x core FFO, but flat FFO leaves about 7% a year — close $96.64 on Dec 10, 2026</p></div><h2>Valuation at a glance — CPT</h2><div class="panel"><div class="tile"><div class="tname">Price / earnings (trailing)</div><div class="tval">8.9x</div><div class="tsub">5-yr median 31.1x (71% below)<br>Peers 35.7x (75% below)</div></div><div class="tile"><div class="tname">Price / earnings (forward)</div><div class="tval"><span class="na">Forward earnings include sale gain</span></div><div class="tsub">Peers 40.9x</div></div><div class="tile"><div class="tname">Forward P/E / growth</div><div class="tval"><span class="na">Peer figure not available</span></div><div class="tsub">5-yr median 0.2x</div></div><div class="tile key"><div class="tname">Price / sales</div><div class="tval">6.2x</div><div class="tsub">5-yr median 8.2x (24% below)<br>Peers 6.1x (1% above)</div></div><div class="tile"><div class="tname">Price / gross profit</div><div class="tval"><span class="na">Gross profit distorted in 2026</span></div><div class="tsub">5-yr median 13.3x<br>Peers 12.4x</div></div><div class="tile"><div class="tname">Price / free cash flow</div><div class="tval">27.6x</div><div class="tsub">5-yr median 33.0x (16% below)</div></div><div class="tile"><div class="tname">Free cash flow yield</div><div class="tval">3.6%</div><div class="tsub">5-yr median 3.0% (19% above)<br>Peers 4.7% (23% below)</div></div><div class="tile"><div class="tname">EV / EBITDA</div><div class="tval"><span class="na">EBITDA includes sale gain</span></div><div class="tsub">5-yr median 18.1x<br>Peers 14.6x</div></div><div class="tile key"><div class="tname">Price / book value</div><div class="tval">2.2x</div><div class="tsub">5-yr median 2.7x (18% below)<br>Peers 2.6x (15% below)</div></div><div class="tile key"><div class="tname">Dividend yield</div><div class="tval">4.4%</div><div class="tsub">5-yr median 3.6% (23% above)</div></div></div><p style="font-size:13px;color:#374151">Funds from operations, the dividend and book value price an apartment landlord; reported earnings include a roughly $1 billion California sale gain.</p>
 
 <section id="price-trend"><h2>Price and trend</h2>

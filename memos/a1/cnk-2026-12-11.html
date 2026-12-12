@@ -56,7 +56,6 @@ article ul,article ol{padding-left:20px;margin:6px 0}
 .callbox p{margin:4px 0;text-align:left}
 .vhead{font-size:14px;font-weight:700;color:#2456E6;margin:12px 0 6px}
 .panel{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:6px 0}
-@media screen and (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
 .tile{background:#EEF3FE;border-radius:6px;padding:7px 9px}
 .tile .tname{font-size:11px;font-weight:600;color:#3B4A6B;line-height:1.25}
 .tile .tval{font-size:19px;font-weight:700;margin:2px 0;color:#14213D;line-height:1.15}
@@ -74,14 +73,13 @@ article thead th,article tr.hdr th{background:#2456E6;color:#fff;font-weight:600
 article tbody tr:nth-child(even) td,article tbody tr:nth-child(even) th{background:#EEF3FE}
 article td.num,article th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 article caption{caption-side:top;text-align:left;font-weight:700;color:#14213D;padding:2px 0 4px}
-.tblwrap{overflow-x:auto;margin:8px 0}
+.tblwrap{margin:8px 0}
 figure{margin:10px 0}
 figure.chart img{width:100%;height:auto;border:0;display:block}
 figcaption{font-size:.85em;color:#5B6475;margin-top:3px}
 /* the price chart beside its key-figures table */
 .side{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:start}
 .side figure{margin:0}
-@media screen and (max-width:760px){.side{grid-template-columns:1fr}}
 .toc{columns:2;font-size:.92em}
 .toc a{color:#14213D;text-decoration:none}
 footer{margin-top:24px;border-top:1px solid #D9E1F5;padding-top:14px}
@@ -130,6 +128,14 @@ footer p{font-size:12px;color:#5B6475;margin:0}
   #contents{break-after:page}
 }
 </style>
+<style media="screen">
+/* Screen only. A separate block because the PDF renderer (WeasyPrint)
+   cannot parse media FEATURES and does not know overflow-x — it warned on
+   every memo — and it skips a stylesheet whose media is not print. */
+@media (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
+.tblwrap{overflow-x:auto}
+@media (max-width:760px){.side{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -139,7 +145,7 @@ footer p{font-size:12px;color:#5B6475;margin:0}
 <p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="pill"><span class="pd r4"></span>CNK · WATCH FOR BUY · medium conviction</span><span style="color:#5B6475;font-size:13px">Investment memo by Muse · Dec 11, 2026 · <a href="cnk-2026-12-11.pdf">Download PDF</a></span></p></div>
 <article>
 <h1 class='memotitle'>Cinemark Holdings, Inc. (CNK) — Investment Memo</h1>
-<p class="titleline">Cinemark Holdings, Inc. (CNK) | Dec 11, 2026 | Closing price $40.07 on Dec 10, 2026</p>
+<p class="titleline">Cinemark Holdings, Inc. (CNK) | Dec 11, 2026 | Closing price $40.07 on Dec 10, 2026 | Market cap $4.64B</p>
 <div class="callbox"><div class="cbrow"><span><span class="pd r4" style="display:inline-block;margin-right:6px"></span><span class="cbcall call r4">WATCH FOR BUY</span> · CNK <span style="font-weight:400">at the 25% hurdle</span></span><span><strong>Medium conviction</strong></span></div><div class="cbrow"><span>Expected return: <strong>+10.9%/yr</strong> over 36 months</span><span></span></div><table class="ladder"><thead><tr><th>Hurdle</th><th>Call</th><th>Price needed in 36 months</th><th>Buy-below</th></tr></thead><tbody><tr><td>10% a year</td><td class="call r5">BUY</td><td class="num">$53.33</td><td>stops being a BUY above $41.01</td></tr><tr><td>15% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$60.94</td><td>becomes a BUY at or below $35.89</td></tr><tr><td>20% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$69.24</td><td>becomes a BUY at or below $31.59</td></tr><tr><td>25% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$78.26</td><td>becomes a BUY at or below $27.95</td></tr></tbody></table><p style="font-size:13px;color:#374151">Cheapest large exhibitor at 14.8x forward earnings, expected 10.9% a year — close $40.07 on Dec 10, 2026</p></div><h2>Valuation at a glance — CNK</h2><div class="panel"><div class="tile"><div class="tname">Price / earnings (trailing)</div><div class="tval">16.1x</div><div class="tsub">5-yr median 12.2x (32% above)<br>Peers 36.8x (56% below)</div></div><div class="tile key"><div class="tname">Price / earnings (forward)</div><div class="tval">14.8x</div><div class="tsub">Peers 32.9x (55% below)</div></div><div class="tile"><div class="tname">Forward P/E / growth</div><div class="tval"><span class="na">Earnings flat in 2027 consensus</span></div><div class="tsub"></div></div><div class="tile"><div class="tname">Price / sales</div><div class="tval">1.3x</div><div class="tsub">5-yr median 0.9x (44% above)<br>Peers 3.2x (59% below)</div></div><div class="tile"><div class="tname">Price / gross profit</div><div class="tval">3.1x</div><div class="tsub">5-yr median 1.9x (63% above)<br>Peers 6.6x (53% below)</div></div><div class="tile"><div class="tname">Price / free cash flow</div><div class="tval">13.6x</div><div class="tsub">5-yr median 15.2x (10% below)<br>Peers 17.1x (20% below)</div></div><div class="tile key"><div class="tname">Free cash flow yield</div><div class="tval">7.3%</div><div class="tsub">5-yr median 6.6% (11% above)<br>Peers 5.8% (26% above)</div></div><div class="tile key"><div class="tname">EV / EBITDA</div><div class="tval">9.5x</div><div class="tsub">5-yr median 10.9x (13% below)<br>Peers 21.7x (56% below)</div></div><div class="tile"><div class="tname">Price / book value</div><div class="tval">7.5x</div><div class="tsub">5-yr median 6.2x (21% above)<br>Peers 5.1x (47% above)</div></div><div class="tile"><div class="tname">Dividend yield</div><div class="tval">0.9%</div><div class="tsub">5-yr median 0.0%</div></div></div><p style="font-size:13px;color:#374151">Forward earnings, enterprise cash earnings and free-cash-flow yield — a profitable, capital-intensive exhibitor with about $2.4 billion of net debt, where cash conversion matters as much as earnings.</p>
 
 <section id="price-trend"><h2>Price and trend</h2><div class="side"><figure class="chart"><img src="../../assets/memo/a1/cnk-2026-12-11/price-CNK-12m-2026-12-10.png" alt="price chart, CNK, 12m"><figcaption>Cinemark, 12 months, with 20/50/150-day averages</figcaption></figure><div><table class="compact"><thead><tr><th></th><th class="num">Cinemark</th><th class="num">S&amp;P 500</th></tr></thead><tbody><tr><td>1 month</td><td class="num">-2.5%</td><td class="num">-6.2%</td></tr><tr><td>3 months</td><td class="num">+14.3%</td><td class="num">-6.9%</td></tr><tr><td>6 months</td><td class="num">+18.4%</td><td class="num">-4.2%</td></tr><tr><td>12 months</td><td class="num">+61.2%</td><td class="num">+3.4%</td></tr><tr><td>20-day average</td><td class="num">$39.18 (+2.3%)</td><td class="num"></td></tr><tr><td>50-day average</td><td class="num">$38.78 (+3.3%)</td><td class="num"></td></tr><tr><td>150-day average</td><td class="num">$34.91 (+14.8%)</td><td class="num"></td></tr><tr><td>52-week range</td><td class="num">$21.69 – $41.37</td><td class="num"></td></tr></tbody></table></div></div><p>Trend up with a one-month pause: above the 150-day average since 26 May 2026 and 14.8% above it, back above 20-day and 50-day averages on 9 December, 20-day above 50-day since 14 October, so no firm downtrend — that needs price below both 50-day and 150-day averages — and nothing severe, up 14.3% in three months. Gate does not block a BUY. November report caused no drop: before the open on 3 November, close $38.51 against $38.75 prior, down 0.6%, then +4.9% next day. At $40.07, 3.1% below the high after +61.2% in 12 months, lower hurdles only.</p></section>

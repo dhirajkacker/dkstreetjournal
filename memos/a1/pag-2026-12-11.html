@@ -56,7 +56,6 @@ article ul,article ol{padding-left:20px;margin:6px 0}
 .callbox p{margin:4px 0;text-align:left}
 .vhead{font-size:14px;font-weight:700;color:#2456E6;margin:12px 0 6px}
 .panel{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:6px 0}
-@media screen and (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
 .tile{background:#EEF3FE;border-radius:6px;padding:7px 9px}
 .tile .tname{font-size:11px;font-weight:600;color:#3B4A6B;line-height:1.25}
 .tile .tval{font-size:19px;font-weight:700;margin:2px 0;color:#14213D;line-height:1.15}
@@ -74,14 +73,13 @@ article thead th,article tr.hdr th{background:#2456E6;color:#fff;font-weight:600
 article tbody tr:nth-child(even) td,article tbody tr:nth-child(even) th{background:#EEF3FE}
 article td.num,article th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 article caption{caption-side:top;text-align:left;font-weight:700;color:#14213D;padding:2px 0 4px}
-.tblwrap{overflow-x:auto;margin:8px 0}
+.tblwrap{margin:8px 0}
 figure{margin:10px 0}
 figure.chart img{width:100%;height:auto;border:0;display:block}
 figcaption{font-size:.85em;color:#5B6475;margin-top:3px}
 /* the price chart beside its key-figures table */
 .side{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:start}
 .side figure{margin:0}
-@media screen and (max-width:760px){.side{grid-template-columns:1fr}}
 .toc{columns:2;font-size:.92em}
 .toc a{color:#14213D;text-decoration:none}
 footer{margin-top:24px;border-top:1px solid #D9E1F5;padding-top:14px}
@@ -130,6 +128,14 @@ footer p{font-size:12px;color:#5B6475;margin:0}
   #contents{break-after:page}
 }
 </style>
+<style media="screen">
+/* Screen only. A separate block because the PDF renderer (WeasyPrint)
+   cannot parse media FEATURES and does not know overflow-x — it warned on
+   every memo — and it skips a stylesheet whose media is not print. */
+@media (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
+.tblwrap{overflow-x:auto}
+@media (max-width:760px){.side{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -139,7 +145,7 @@ footer p{font-size:12px;color:#5B6475;margin:0}
 <p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="pill"><span class="pd r2"></span>PAG · WATCH FOR SELL · medium conviction</span><span style="color:#5B6475;font-size:13px">Investment memo by Muse · Dec 11, 2026 · <a href="pag-2026-12-11.pdf">Download PDF</a></span></p></div>
 <article>
 <h1 class='memotitle'>Penske Automotive Group, Inc. (PAG) — Investment Memo</h1>
-<p class="titleline">Penske Automotive Group, Inc. (PAG) | Dec 11, 2026 | Closing price $213.20 on Dec 10, 2026</p>
+<p class="titleline">Penske Automotive Group, Inc. (PAG) | Dec 11, 2026 | Closing price $213.20 on Dec 10, 2026 | Market cap $14.0B</p>
 <div class="callbox"><div class="cbrow"><span><span class="pd r2" style="display:inline-block;margin-right:6px"></span><span class="cbcall call r2">WATCH FOR SELL</span> · PAG <span style="font-weight:400">at the 25% hurdle</span></span><span><strong>Medium conviction</strong></span></div><div class="cbrow"><span>Expected return: <strong>-0.7%/yr</strong> over 36 months</span><span></span></div><table class="ladder"><thead><tr><th>Hurdle</th><th>Call</th><th>Price needed in 36 months</th><th>Buy-below</th></tr></thead><tbody><tr><td>10% a year</td><td class="call r2">WATCH FOR SELL</td><td class="num">$283.77</td><td>becomes a BUY at or below $156.70</td></tr><tr><td>15% a year</td><td class="call r2">WATCH FOR SELL</td><td class="num">$324.25</td><td>becomes a BUY at or below $137.14</td></tr><tr><td>20% a year</td><td class="call r2">WATCH FOR SELL</td><td class="num">$368.41</td><td>becomes a BUY at or below $120.70</td></tr><tr><td>25% a year</td><td class="call r2">WATCH FOR SELL</td><td class="num">$416.41</td><td>becomes a BUY at or below $106.79</td></tr></tbody></table><p style="font-size:13px;color:#374151">Signed $212 cash take-private caps return; price $213.20 already above deal — close $213.20 on Dec 10, 2026</p></div><h2>Valuation at a glance — PAG</h2><div class="panel"><div class="tile"><div class="tname">Price / earnings (trailing)</div><div class="tval">15.6x</div><div class="tsub">5-yr median 10.4x (50% above)<br>Peers 8.3x (88% above)</div></div><div class="tile key"><div class="tname">Price / earnings (forward)</div><div class="tval">16.1x</div><div class="tsub">Peers 8.0x (101% above)</div></div><div class="tile"><div class="tname">Forward P/E / growth</div><div class="tval">2.6x</div><div class="tsub"></div></div><div class="tile"><div class="tname">Price / sales</div><div class="tval">0.4x</div><div class="tsub">5-yr median 0.3x (28% above)<br>Peers 0.2x (158% above)</div></div><div class="tile"><div class="tname">Price / gross profit</div><div class="tval">2.6x</div><div class="tsub">5-yr median 2.0x (33% above)<br>Peers 1.2x (126% above)</div></div><div class="tile"><div class="tname">Price / free cash flow</div><div class="tval">26.2x</div><div class="tsub">5-yr median 12.6x (108% above)<br>Peers 10.3x (154% above)</div></div><div class="tile"><div class="tname">Free cash flow yield</div><div class="tval">3.8%</div><div class="tsub">5-yr median 8.0% (52% below)<br>Peers 9.7% (61% below)</div></div><div class="tile key"><div class="tname">EV / EBITDA</div><div class="tval">13.2x</div><div class="tsub">5-yr median 10.0x (32% above)<br>Peers 10.2x (30% above)</div></div><div class="tile"><div class="tname">Price / book value</div><div class="tval">2.4x</div><div class="tsub">5-yr median 2.1x (14% above)<br>Peers 1.0x (146% above)</div></div><div class="tile key"><div class="tname">Dividend yield</div><div class="tval">2.7%</div><div class="tsub">5-yr median 1.8% (50% above)</div></div></div><p style="font-size:13px;color:#374151">Forward earnings and enterprise value show the takeover premium against peers and history; dividend yield is the only cash return left before closing. The binding figure is the $212.00 cash consideration, which no multiple captures.</p>
 
 <section id="price-trend"><h2>Price and trend</h2><div class="side"><figure class="chart"><img src="../../assets/memo/a1/pag-2026-12-11/price-PAG-12m-2026-12-10.png" alt="price chart, PAG, 12m"><figcaption>Penske, 12 months, with 20/50/150-day averages</figcaption></figure><div><table class="compact"><thead><tr><th></th><th class="num">Penske</th><th class="num">S&amp;P 500</th></tr></thead><tbody><tr><td>1 month</td><td class="num">+0.6%</td><td class="num">-6.2%</td></tr><tr><td>3 months</td><td class="num">-0.9%</td><td class="num">-6.9%</td></tr><tr><td>6 months</td><td class="num">+19.4%</td><td class="num">-4.2%</td></tr><tr><td>12 months</td><td class="num">+29.3%</td><td class="num">+3.4%</td></tr><tr><td>20-day average</td><td class="num">$212.83 (+0.2%)</td><td class="num"></td></tr><tr><td>50-day average</td><td class="num">$208.85 (+2.1%)</td><td class="num"></td></tr><tr><td>150-day average</td><td class="num">$199.20 (+7.0%)</td><td class="num"></td></tr><tr><td>52-week range</td><td class="num">$137.52 – $220.45</td><td class="num"></td></tr></tbody></table></div></div><p>The price sits above all three averages — 0.2% above the 20-day average of $212.83, 2.1% above the 50-day average of $208.85 and 7.0% above the 150-day average of $199.20 — so there is no firm or severe downtrend and the trend test does not apply. The trend is a deal price, not a market verdict: the shares rose 29.3% in 12 months and 19.4% in six months, then flattened at the $212.00 cash consideration agreed on 15 October 2026, trading $1.20 above it at the 10 December close. The third-quarter report on 28 October, earnings of $3.36 a share against about $3.42 expected, caused no 10% fall, so no earnings-drop sell rule applies; the signed deal supersedes ordinary price signals in any case.</p></section>

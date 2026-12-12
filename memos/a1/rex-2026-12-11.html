@@ -56,7 +56,6 @@ article ul,article ol{padding-left:20px;margin:6px 0}
 .callbox p{margin:4px 0;text-align:left}
 .vhead{font-size:14px;font-weight:700;color:#2456E6;margin:12px 0 6px}
 .panel{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:6px 0}
-@media screen and (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
 .tile{background:#EEF3FE;border-radius:6px;padding:7px 9px}
 .tile .tname{font-size:11px;font-weight:600;color:#3B4A6B;line-height:1.25}
 .tile .tval{font-size:19px;font-weight:700;margin:2px 0;color:#14213D;line-height:1.15}
@@ -74,14 +73,13 @@ article thead th,article tr.hdr th{background:#2456E6;color:#fff;font-weight:600
 article tbody tr:nth-child(even) td,article tbody tr:nth-child(even) th{background:#EEF3FE}
 article td.num,article th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 article caption{caption-side:top;text-align:left;font-weight:700;color:#14213D;padding:2px 0 4px}
-.tblwrap{overflow-x:auto;margin:8px 0}
+.tblwrap{margin:8px 0}
 figure{margin:10px 0}
 figure.chart img{width:100%;height:auto;border:0;display:block}
 figcaption{font-size:.85em;color:#5B6475;margin-top:3px}
 /* the price chart beside its key-figures table */
 .side{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:start}
 .side figure{margin:0}
-@media screen and (max-width:760px){.side{grid-template-columns:1fr}}
 .toc{columns:2;font-size:.92em}
 .toc a{color:#14213D;text-decoration:none}
 footer{margin-top:24px;border-top:1px solid #D9E1F5;padding-top:14px}
@@ -130,6 +128,14 @@ footer p{font-size:12px;color:#5B6475;margin:0}
   #contents{break-after:page}
 }
 </style>
+<style media="screen">
+/* Screen only. A separate block because the PDF renderer (WeasyPrint)
+   cannot parse media FEATURES and does not know overflow-x — it warned on
+   every memo — and it skips a stylesheet whose media is not print. */
+@media (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
+.tblwrap{overflow-x:auto}
+@media (max-width:760px){.side{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -139,7 +145,7 @@ footer p{font-size:12px;color:#5B6475;margin:0}
 <p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="pill"><span class="pd r3"></span>REX · UNSURE · low conviction</span><span style="color:#5B6475;font-size:13px">Investment memo by Muse · Dec 11, 2026 · <a href="rex-2026-12-11.pdf">Download PDF</a></span></p></div>
 <article>
 <h1 class='memotitle'>REX American Resources Corporation (REX) — Investment Memo</h1>
-<p class="titleline">REX American Resources Corporation (REX) | Dec 11, 2026 | Closing price $34.00 on Dec 10, 2026</p>
+<p class="titleline">REX American Resources Corporation (REX) | Dec 11, 2026 | Closing price $34.00 on Dec 10, 2026 | Market cap $1.13B</p>
 <div class="callbox"><div class="cbrow"><span><span class="pd r3" style="display:inline-block;margin-right:6px"></span><span class="cbcall call r3">UNSURE</span> · REX <span style="font-weight:400">at the 25% hurdle</span></span><span><strong>Low conviction</strong></span></div><div class="cbrow"><span>Expected return: <strong>+2.8%/yr</strong> over 36 months</span><span></span></div><table class="ladder"><thead><tr><th>Hurdle</th><th>Call</th><th>Price needed in 36 months</th><th>Buy-below</th></tr></thead><tbody><tr><td>10% a year</td><td class="call r3">UNSURE</td><td class="num">$45.25</td><td>becomes a BUY at or below $27.72</td></tr><tr><td>15% a year</td><td class="call r3">UNSURE</td><td class="num">$51.71</td><td>becomes a BUY at or below $24.26</td></tr><tr><td>20% a year</td><td class="call r3">UNSURE</td><td class="num">$58.75</td><td>becomes a BUY at or below $21.35</td></tr><tr><td>25% a year</td><td class="call r3">UNSURE</td><td class="num">$66.41</td><td>becomes a BUY at or below $18.89</td></tr></tbody></table><p style="font-size:13px;color:#374151">Record earnings at 8.3x trailing, but normalised return only 2.8% — close $34.00 on Dec 10, 2026</p></div><h2>Valuation at a glance — REX</h2><div class="panel"><div class="tile key"><div class="tname">Price / earnings (trailing)</div><div class="tval">8.3x</div><div class="tsub">5-yr median 12.6x (34% below)<br>Peers 44.4x (81% below)</div></div><div class="tile"><div class="tname">Price / earnings (forward)</div><div class="tval">22.7x</div><div class="tsub">Peers 23.0x (2% below)</div></div><div class="tile"><div class="tname">Forward P/E / growth</div><div class="tval"><span class="na">Not meaningful on current estimates</span></div><div class="tsub">5-yr median 0.1x</div></div><div class="tile"><div class="tname">Price / sales</div><div class="tval">1.6x</div><div class="tsub">5-yr median 0.9x (86% above)<br>Peers 3.7x (57% below)</div></div><div class="tile"><div class="tname">Price / gross profit</div><div class="tval">6.7x</div><div class="tsub">5-yr median 8.0x (17% below)<br>Peers 17.0x (61% below)</div></div><div class="tile"><div class="tname">Price / free cash flow</div><div class="tval">18.3x</div><div class="tsub">5-yr median 11.4x (61% above)<br>Peers 21.7x (15% below)</div></div><div class="tile key"><div class="tname">Free cash flow yield</div><div class="tval">5.5%</div><div class="tsub">5-yr median 6.8% (20% below)<br>Peers -2.4% (328% below)</div></div><div class="tile"><div class="tname">EV / EBITDA</div><div class="tval">6.4x</div><div class="tsub">5-yr median 4.9x (32% above)<br>Peers 20.8x (69% below)</div></div><div class="tile key"><div class="tname">Price / book value</div><div class="tval">1.6x</div><div class="tsub">5-yr median 1.3x (18% above)<br>Peers 3.5x (54% below)</div></div><div class="tile"><div class="tname">Dividend yield</div><div class="tval">0.0%</div><div class="tsub">5-yr median 0.0%</div></div></div><p style="font-size:13px;color:#374151">Trailing earnings and cash generation are the anchors for a profitable ethanol producer; forward earnings rest on one analyst, so the forward multiple is shown but not relied on.</p>
 
 <section id="price-trend"><h2>Price and trend</h2><div class="side"><figure class="chart"><img src="../../assets/memo/a1/rex-2026-12-11/price-REX-12m-2026-12-10.png" alt="price chart, REX, 12m"><figcaption>REX American Resources Corporation, 12 months, with 20/50/150-day averages</figcaption></figure><div><table class="compact"><thead><tr><th></th><th class="num">REX</th><th class="num">S&amp;P 500</th></tr></thead><tbody><tr><td>1 month</td><td class="num">-14.6%</td><td class="num">-6.2%</td></tr><tr><td>3 months</td><td class="num">-19.3%</td><td class="num">-6.9%</td></tr><tr><td>6 months</td><td class="num">-20.9%</td><td class="num">-4.2%</td></tr><tr><td>12 months</td><td class="num">+2.1%</td><td class="num">+3.4%</td></tr><tr><td>20-day average</td><td class="num">$35.12 (-3.2%)</td><td class="num"></td></tr><tr><td>50-day average</td><td class="num">$38.61 (-11.9%)</td><td class="num"></td></tr><tr><td>150-day average</td><td class="num">$42.72 (-20.4%)</td><td class="num"></td></tr><tr><td>52-week range</td><td class="num">$31.88 – $51.16</td><td class="num"></td></tr></tbody></table></div></div><p>At $34.00 on 10 December 2026 the shares are 3.2% below the 20-day average, 11.9% below the 50-day average and 20.4% below the 150-day average. That is a firm downtrend — below both the 50-day and 150-day averages with the 20-day average below the 50-day — but not severe, since the price is 20.4% below the 150-day average (under 25%) and down 19.3% in three months (under 30%). A BUY in a firm downtrend needs an expected return 15 points above the hurdle with a positive bear case; the 2.8% expected return and negative bear case fail that at every hurdle. The 3 December report drew a 1.9% rise, so no earnings-drop rule applies.</p></section>

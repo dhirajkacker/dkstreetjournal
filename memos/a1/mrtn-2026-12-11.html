@@ -56,7 +56,6 @@ article ul,article ol{padding-left:20px;margin:6px 0}
 .callbox p{margin:4px 0;text-align:left}
 .vhead{font-size:14px;font-weight:700;color:#2456E6;margin:12px 0 6px}
 .panel{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:6px 0}
-@media screen and (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
 .tile{background:#EEF3FE;border-radius:6px;padding:7px 9px}
 .tile .tname{font-size:11px;font-weight:600;color:#3B4A6B;line-height:1.25}
 .tile .tval{font-size:19px;font-weight:700;margin:2px 0;color:#14213D;line-height:1.15}
@@ -74,14 +73,13 @@ article thead th,article tr.hdr th{background:#2456E6;color:#fff;font-weight:600
 article tbody tr:nth-child(even) td,article tbody tr:nth-child(even) th{background:#EEF3FE}
 article td.num,article th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 article caption{caption-side:top;text-align:left;font-weight:700;color:#14213D;padding:2px 0 4px}
-.tblwrap{overflow-x:auto;margin:8px 0}
+.tblwrap{margin:8px 0}
 figure{margin:10px 0}
 figure.chart img{width:100%;height:auto;border:0;display:block}
 figcaption{font-size:.85em;color:#5B6475;margin-top:3px}
 /* the price chart beside its key-figures table */
 .side{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:start}
 .side figure{margin:0}
-@media screen and (max-width:760px){.side{grid-template-columns:1fr}}
 .toc{columns:2;font-size:.92em}
 .toc a{color:#14213D;text-decoration:none}
 footer{margin-top:24px;border-top:1px solid #D9E1F5;padding-top:14px}
@@ -130,6 +128,14 @@ footer p{font-size:12px;color:#5B6475;margin:0}
   #contents{break-after:page}
 }
 </style>
+<style media="screen">
+/* Screen only. A separate block because the PDF renderer (WeasyPrint)
+   cannot parse media FEATURES and does not know overflow-x — it warned on
+   every memo — and it skips a stylesheet whose media is not print. */
+@media (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
+.tblwrap{overflow-x:auto}
+@media (max-width:760px){.side{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -139,7 +145,7 @@ footer p{font-size:12px;color:#5B6475;margin:0}
 <p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="pill"><span class="pd r4"></span>MRTN · WATCH FOR BUY · low conviction</span><span style="color:#5B6475;font-size:13px">Investment memo by Muse · Dec 11, 2026 · <a href="mrtn-2026-12-11.pdf">Download PDF</a></span></p></div>
 <article>
 <h1 class='memotitle'>Marten Transport, Ltd. (MRTN) — Investment Memo</h1>
-<p class="titleline">Marten Transport, Ltd. (MRTN) | Dec 11, 2026 | Closing price $11.66 on Dec 10, 2026</p>
+<p class="titleline">Marten Transport, Ltd. (MRTN) | Dec 11, 2026 | Closing price $11.66 on Dec 10, 2026 | Market cap $952M</p>
 <div class="callbox"><div class="cbrow"><span><span class="pd r4" style="display:inline-block;margin-right:6px"></span><span class="cbcall call r4">WATCH FOR BUY</span> · MRTN <span style="font-weight:400">at the 25% hurdle</span></span><span><strong>Low conviction</strong></span></div><div class="cbrow"><span>Expected return: <strong>+10.1%/yr</strong> over 36 months</span><span></span></div><table class="ladder"><thead><tr><th>Hurdle</th><th>Call</th><th>Price needed in 36 months</th><th>Buy-below</th></tr></thead><tbody><tr><td>10% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$15.52</td><td>becomes a BUY at or below $11.68</td></tr><tr><td>15% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$17.73</td><td>becomes a BUY at or below $10.22</td></tr><tr><td>20% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$20.15</td><td>becomes a BUY at or below $9.00</td></tr><tr><td>25% a year</td><td class="call r4">WATCH FOR BUY</td><td class="num">$22.77</td><td>becomes a BUY at or below $7.96</td></tr></tbody></table><p style="font-size:13px;color:#374151">Reefer pricing up 14% per mile, but 1.4% operating margin caps return near 10% — close $11.66 on Dec 10, 2026</p></div><h2>Valuation at a glance — MRTN</h2><div class="panel"><div class="tile"><div class="tname">Price / earnings (trailing)</div><div class="tval">71.3x</div><div class="tsub">5-yr median 24.1x (196% above)<br>Peers 29.6x (141% above)</div></div><div class="tile"><div class="tname">Price / earnings (forward)</div><div class="tval">59.0x</div><div class="tsub">Peers 22.5x (162% above)</div></div><div class="tile"><div class="tname">Forward P/E / growth</div><div class="tval"><span class="na">Growth not meaningful at trough</span></div><div class="tsub"></div></div><div class="tile"><div class="tname">Price / sales</div><div class="tval">1.1x</div><div class="tsub">5-yr median 1.3x (16% below)<br>Peers 1.0x (16% above)</div></div><div class="tile"><div class="tname">Price / gross profit</div><div class="tval">58.9x</div><div class="tsub">5-yr median 9.0x (552% above)<br>Peers 5.5x (977% above)</div></div><div class="tile"><div class="tname">Price / free cash flow</div><div class="tval"><span class="na">Free cash flow negative or near zero</span></div><div class="tsub">Peers 33.2x</div></div><div class="tile"><div class="tname">Free cash flow yield</div><div class="tval">0.4%</div><div class="tsub">5-yr median -4.5%<br>Peers 3.0% (87% below)</div></div><div class="tile key"><div class="tname">EV / EBITDA</div><div class="tval">7.3x</div><div class="tsub">5-yr median 6.9x (6% above)<br>Peers 18.5x (60% below)</div></div><div class="tile key"><div class="tname">Price / book value</div><div class="tval">1.2x</div><div class="tsub">5-yr median 2.2x (43% below)<br>Peers 6.4x (80% below)</div></div><div class="tile"><div class="tname">Dividend yield</div><div class="tval">2.1%</div><div class="tsub">5-yr median 1.5% (37% above)</div></div></div><p style="font-size:13px;color:#374151">Enterprise value to EBITDA and price to book value are key: Marten owns tractors and refrigerated trailers, so earnings at a 1.4% operating margin say little, while the fleet and $91.5 million of cash support the book value. Price to gross profit is not used because reported gross profit is close to operating income in the current presentation.</p>
 
 <section id="price-trend">
