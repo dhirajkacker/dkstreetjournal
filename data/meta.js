@@ -47,51 +47,51 @@ window.DKSJ.meta = {
   {
    "counts": {
     "BUY": 0,
-    "SELL NOW": 30,
+    "SELL NOW": 33,
     "UNSURE": 24,
-    "WATCH FOR BUY": 18,
+    "WATCH FOR BUY": 23,
     "WATCH FOR SELL": 11
    },
    "counts_h": {
     "10": {
-     "BUY": 5,
-     "SELL NOW": 30,
+     "BUY": 7,
+     "SELL NOW": 33,
      "UNSURE": 4,
-     "WATCH FOR BUY": 34,
+     "WATCH FOR BUY": 37,
      "WATCH FOR SELL": 10
     },
     "15": {
-     "BUY": 2,
-     "SELL NOW": 30,
+     "BUY": 3,
+     "SELL NOW": 33,
      "UNSURE": 16,
-     "WATCH FOR BUY": 24,
+     "WATCH FOR BUY": 28,
      "WATCH FOR SELL": 11
     },
     "20": {
-     "BUY": 0,
-     "SELL NOW": 30,
+     "BUY": 1,
+     "SELL NOW": 33,
      "UNSURE": 24,
-     "WATCH FOR BUY": 18,
+     "WATCH FOR BUY": 22,
      "WATCH FOR SELL": 11
     },
     "25": {
      "BUY": 0,
-     "SELL NOW": 30,
+     "SELL NOW": 33,
      "UNSURE": 24,
-     "WATCH FOR BUY": 18,
+     "WATCH FOR BUY": 23,
      "WATCH FOR SELL": 11
     }
    },
    "id": "a2",
-   "n_calls": 83,
+   "n_calls": 91,
    "n_memos": 0,
    "name": "Opus 5.5"
   }
  ],
- "asOf": "Dec 10, 2026",
+ "asOf": "Dec 11, 2026",
  "counts": {
   "BUY": 11,
-  "SELL NOW": 328,
+  "SELL NOW": 330,
   "UNSURE": 260,
   "WATCH FOR BUY": 2425,
   "WATCH FOR SELL": 370
@@ -99,28 +99,28 @@ window.DKSJ.meta = {
  "counts_h": {
   "10": {
    "BUY": 733,
-   "SELL NOW": 328,
+   "SELL NOW": 330,
    "UNSURE": 113,
    "WATCH FOR BUY": 1862,
    "WATCH FOR SELL": 350
   },
   "15": {
    "BUY": 267,
-   "SELL NOW": 328,
+   "SELL NOW": 330,
    "UNSURE": 192,
-   "WATCH FOR BUY": 2245,
+   "WATCH FOR BUY": 2246,
    "WATCH FOR SELL": 358
   },
   "20": {
-   "BUY": 71,
-   "SELL NOW": 328,
+   "BUY": 72,
+   "SELL NOW": 330,
    "UNSURE": 257,
    "WATCH FOR BUY": 2372,
    "WATCH FOR SELL": 368
   },
   "25": {
    "BUY": 11,
-   "SELL NOW": 328,
+   "SELL NOW": 330,
    "UNSURE": 260,
    "WATCH FOR BUY": 2425,
    "WATCH FOR SELL": 370
