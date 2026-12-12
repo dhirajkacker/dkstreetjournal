@@ -6,7 +6,9 @@ const DATA = (function(){
   M.sectors.forEach(s => { (S[s.slug] || []).forEach(c => companies.push(c)); });
   return { companies: companies, groups: M.groups, families: M.families,
            counts: M.counts, n_changed: M.n_changed, n_memo: M.n_memo,
-           net_up: M.net_up, net_down: M.net_down, total: M.total };
+           net_up: M.net_up, net_down: M.net_down, total: M.total,
+           agents: M.agents || [], hurdles: M.hurdles || null,
+           hurdle_default: M.hurdle_default, counts_h: M.counts_h || null };
 })();
 if (!DATA){
   document.getElementById("ledger").innerHTML =
@@ -17,8 +19,11 @@ if (!DATA){
 const CALLS = ["BUY","WATCH FOR BUY","UNSURE","WATCH FOR SELL","SELL NOW"];
 const RCLS = {5:"r5",4:"r4",3:"r3",2:"r2",1:"r1"};
 const byT = {}; DATA.companies.forEach(c => byT[c.t] = c);
+const MULTI = DATA.agents.length > 1;
+const AGENT_NAME = {}; DATA.agents.forEach(a => AGENT_NAME[a.id] = a.name);
 const state = { calls: new Set(), changed: false, memo: false, sector: "All",
-                conv: "All", sort: "ret", q: "", open: {}, more: {}, sel: null };
+                conv: "All", sort: "ret", q: "", open: {}, more: {}, sel: null,
+                agent: "all", hurdle: DATA.hurdle_default };
 const GROUP_NOUN = (DATA.families && DATA.families.length) ? "category" : "sector";
 
 const $ = id => document.getElementById(id);
@@ -26,10 +31,87 @@ const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, ch => ({"&":"&amp
 const fmtN = n => n.toLocaleString("en-US");
 const cap1 = s => s ? s.charAt(0).toUpperCase() + s.slice(1) : "";
 
+// ---- agent views ------------------------------------------------------
+// A row carries `views` (one per covering agent) when published by the
+// multi-agent server. With one agent selected the ledger behaves exactly as
+// a single-agent ledger built from that agent's view; with "all agents" the
+// headline is the row's own fields (the median call) and a call filter
+// matches when ANY agent holds that call.
+function viewsOf(c){ return c.views || []; }
+function viewFor(c, agent){ return viewsOf(c).find(v => v.agent === agent) || null; }
+function asAgent(c){
+  if (state.agent === "all") return c;
+  const v = viewFor(c, state.agent);
+  if (!v) return null;
+  return Object.assign({}, c, v, {views: c.views});
+}
+// ---- the hurdle ladder ------------------------------------------------
+// When an agent sends its call at each hurdle (10/15/20/25% a year), rows
+// and views carry `hz` and the reader's hurdle re-states every call: the
+// view takes its rung's call and buy-below, the tape and "Upgraded / Cut"
+// are read at that hurdle, and the headline is the median AT that hurdle
+// (`c.hz[h].agent` names the view it came from). A view without a ladder
+// shows its one call at every hurdle (`single`).
+const LADDER = !!(DATA.hurdles && DATA.hurdles.length);
+function histAt(hist){
+  const out = [];
+  (hist || []).forEach(e => {
+    const call = e.hz && e.hz[state.hurdle] ? e.hz[state.hurdle] : e.call;
+    if (out.length && out[out.length - 1].call === call) return;
+    out.push(Object.assign({}, e, {call: call, r: rankOf(call)}));
+  });
+  return out;
+}
+function changeOf(hist){
+  if (hist.length < 2) return {changed: false, chg: "No change"};
+  const p = hist[hist.length - 2].call, n = hist[hist.length - 1].call;
+  return {changed: true, chg: (rankOf(n) > rankOf(p) ? "Upgraded from " : "Cut from ") + p};
+}
+function viewAt(v){
+  const rung = v.hz ? v.hz[state.hurdle] : null;
+  const hist = histAt(v.hist);
+  return Object.assign({}, v, rung || {}, {hist: hist, single: !v.hz}, changeOf(hist));
+}
+function atHurdle(c){
+  if (!LADDER || !c.hz) return c;
+  const views = viewsOf(c).map(viewAt);
+  const pick = c.hz[state.hurdle] || {};
+  const head = views.find(v => v.agent === pick.agent) || views[0];
+  const ranks = views.map(v => v.r);
+  return Object.assign({}, c, head, {views: views, hz: c.hz,
+    cons: {n: views.length, split: Math.max.apply(null, ranks) - Math.min.apply(null, ranks) >= 2}});
+}
+function companiesNow(){
+  const base = LADDER ? DATA.companies.map(atHurdle) : DATA.companies;
+  if (state.agent === "all") return base;
+  return base.map(asAgent).filter(Boolean);
+}
+function countsNow(){
+  const h = LADDER ? String(state.hurdle) : null;
+  if (state.agent === "all") return h && DATA.counts_h && DATA.counts_h[h] ? DATA.counts_h[h] : DATA.counts;
+  const a = DATA.agents.find(x => x.id === state.agent);
+  if (!a) return DATA.counts;
+  return h && a.counts_h && a.counts_h[h] ? a.counts_h[h] : a.counts;
+}
+function ladderTable(v){
+  // One agent's call at every hurdle, the reader's hurdle highlighted.
+  if (!LADDER) return "";
+  if (!v || !v.hz) return v ? `<p class="mu" style="margin: 0; font-size: 12px">${esc(v.aname || "This agent")} made one call for every hurdle.</p>` : "";
+  const rows = DATA.hurdles.map(h => {
+    const r = v.hz[h] || {}, on = String(h) === String(state.hurdle);
+    return `<tr${on ? ' style="background: #EEF0FB"' : ""}><th scope="row" style="font-size: 12px">${h}% a year${on ? " ◀" : ""}</th><td><div style="display: flex; align-items: center; gap: 6px; font-size: 12px"><span class="pd ${RCLS[r.r]}"></span><span>${esc(r.call)}</span></div></td><td class="num" style="text-align: right; font-size: 12px">${esc(r.bb_s || "—")}</td></tr>`;
+  }).join("");
+  return `<table class="t"><thead><tr><th scope="col" style="font-size: 12px">Hurdle</th><th scope="col" style="font-size: 12px">Call</th><th scope="col" style="font-size: 12px; text-align: right">Buy below</th></tr></thead><tbody>${rows}</tbody></table>`;
+}
+function callsOf(c){
+  if (state.agent === "all" && viewsOf(c).length) return viewsOf(c).map(v => v.call);
+  return [c.call];
+}
+
 function pass(c){
-  if (state.calls.size && !state.calls.has(c.call)) return false;
+  if (state.calls.size && !callsOf(c).some(call => state.calls.has(call))) return false;
   if (state.changed && !c.changed) return false;
-  if (state.memo && !c.memo) return false;
+  if (state.memo && !(c.memo || c.memos || viewsOf(c).some(v => v.memo))) return false;
   if (state.conv !== "All" && c.conv !== state.conv) return false;
   if (state.q){
     const q = state.q.toLowerCase();
@@ -53,6 +135,7 @@ function tape(c){
 function rankOf(call){ return 5 - CALLS.indexOf(call); }
 const BANDC = {strong_bull:"#0B6E4F", mild_bull:"#5DBB9B", neutral:"#D5DAE3", mild_bear:"#F2A873", strong_bear:"#BF3A2B"};
 const BANDW = {strong_bull:"Strong bull", mild_bull:"Mild bull", neutral:"Neutral", mild_bear:"Mild bear", strong_bear:"Strong bear"};
+const POLC = {good:"#0B6E4F", neutral:"#9A6A12", bad:"#BF3A2B", na:"#5B6475"};
 function strip(c, big){
   if (!c.ribbon || !c.ribbon.length) return "";
   const w = big ? 9 : 6, h = big ? 14 : 10;
@@ -60,10 +143,22 @@ function strip(c, big){
   const label = "Monthly trend, oldest to newest: " + c.ribbon.map(b => BANDW[b] || b).join(", ");
   return `<span role="img" aria-label="${esc(label)}" title="${esc(label)}" style="display: inline-flex; gap: 1.5px">${cells}</span>`;
 }
+function agentStrip(c){
+  // All-agents view only: one dot per covering agent, in call colour.
+  if (!MULTI || state.agent !== "all") return "";
+  const vs = viewsOf(c);
+  if (!vs.length) return "";
+  const dots = vs.map(v => `<span class="pd ${RCLS[v.r]}" title="${esc(v.aname)} · ${esc(v.call)}"></span>`).join("");
+  const label = vs.map(v => v.aname + ": " + v.call).join("; ");
+  const badge = vs.length > 1
+    ? `<span class="tag" style="margin-left: 6px">${vs.length} agents${c.cons && c.cons.split ? " · split" : ""}</span>`
+    : `<span class="mu" style="font-size: 11px; margin-left: 6px">${esc(vs[0].aname)}</span>`;
+  return `<div role="img" aria-label="${esc(label)}" style="display: flex; align-items: center; gap: 3px; padding-left: 18px; margin-top: 2px">${dots}${badge}</div>`;
+}
 function rowHTML(c){
   return `<tr class="${state.sel === c.t ? "sel" : ""}">
-  <th scope="row"><button class="co" data-t="${esc(c.t)}" style="display: flex; flex-direction: column; justify-content: center; gap: 2px; width: 100%; min-height: 44px; padding: 0; background: none; border: 0; cursor: pointer; text-align: left"><span class="el" style="max-width: 100%"><strong style="font-weight: 600">${esc(c.t)}</strong> ${esc(c.name)}${c.memo ? ' <span class="tag">Memo</span>' : ""}</span><span class="mu el" style="font-size: 12px; max-width: 100%">${esc(c.ind)}</span></button></th>
-  <td><div style="display: flex; align-items: center; gap: 8px"><span class="pd ${RCLS[c.r]}"></span><span style="font-weight: 500">${esc(c.call)}</span></div><div class="mu" style="font-size: 12px; padding-left: 18px; white-space: nowrap">${esc(c.chg)}</div>${c.conv ? `<div class="mu" style="font-size: 11px; padding-left: 18px; white-space: nowrap">${esc(cap1(c.conv))} conviction</div>` : ""}<div class="el" title="${esc(c.why)}" style="font-size: 11px; color: #5B6475; padding-left: 18px; max-width: 100%">${esc(c.why)}</div></td>
+  <th scope="row"><button class="co" data-t="${esc(c.t)}" style="display: flex; flex-direction: column; justify-content: center; gap: 2px; width: 100%; min-height: 44px; padding: 0; background: none; border: 0; cursor: pointer; text-align: left"><span class="el" style="max-width: 100%"><strong style="font-weight: 600">${esc(c.t)}</strong> ${esc(c.name)}${c.memos ? ` <span class="tag">${c.memos.length} memos</span>` : ((c.memo || viewsOf(c).some(v => v.memo)) ? ' <span class="tag">Memo</span>' : "")}</span><span class="mu el" style="font-size: 12px; max-width: 100%">${esc(c.ind)}</span></button></th>
+  <td><div style="display: flex; align-items: center; gap: 8px"><span class="pd ${RCLS[c.r]}"></span><span style="font-weight: 500">${esc(c.call)}</span></div>${LADDER && c.single ? '<div class="mu" style="font-size: 11px; padding-left: 18px">one call, every hurdle</div>' : ""}${agentStrip(c)}<div class="mu" style="font-size: 12px; padding-left: 18px; white-space: nowrap">${esc(c.chg)}</div>${c.conv ? `<div class="mu" style="font-size: 11px; padding-left: 18px; white-space: nowrap">${esc(cap1(c.conv))} conviction</div>` : ""}<div class="el" title="${esc(c.why)}" style="font-size: 11px; color: #5B6475; padding-left: 18px; max-width: 100%">${esc(c.why)}</div></td>
   <td>${tape(c)}</td>
   <td class="num" style="text-align: right">${esc(c.price_s)}</td>
   <td class="num" style="text-align: right; font-weight: 500">${esc(c.ret_s)}</td>
@@ -72,14 +167,16 @@ function rowHTML(c){
   <td><div>${strip(c)}</div><div style="font-size: 12px">${esc(c.trend)}</div></td></tr>`;
 }
 function render(){
+  const counts = countsNow();
+  const comps = companiesNow();
   // distribution bar + call chips
   $("distbar").innerHTML = CALLS.map(call => {
     const r = rankOf(call);
-    return `<span class="${RCLS[r]}" style="flex: ${DATA.counts[call]} 1 0"></span>`;
+    return `<span class="${RCLS[r]}" style="flex: ${counts[call]} 1 0"></span>`;
   }).join("");
   $("callchips").innerHTML = CALLS.map(call => {
     const r = rankOf(call), on = state.calls.has(call);
-    return `<button class="chip${on ? " on" : ""}" data-call="${esc(call)}" aria-pressed="${on}"><span class="pd ${RCLS[r]}"></span><span>${esc(call)}</span><span class="num" style="opacity: 0.72">${fmtN(DATA.counts[call])}</span></button>`;
+    return `<button class="chip${on ? " on" : ""}" data-call="${esc(call)}" aria-pressed="${on}"><span class="pd ${RCLS[r]}"></span><span>${esc(call)}</span><span class="num" style="opacity: 0.72">${fmtN(counts[call])}</span></button>`;
   }).join("");
   $("chipMemo").className = "chip" + (state.memo ? " on" : "");
   $("chipMemo").setAttribute("aria-pressed", state.memo);
@@ -90,7 +187,7 @@ function render(){
   DATA.groups.forEach(g => {
     const sec = g.name;
     if (state.sector !== "All" && state.sector !== sec) return;
-    const all = DATA.companies.filter(c => c.sec === sec);
+    const all = comps.filter(c => c.sec === sec);
     const list = sorted(all.filter(pass));
     shown += list.length;
     // With any filter/search active, a group with no matching rows is
@@ -99,6 +196,7 @@ function render(){
     // groups are all omitted gets no heading either. With no filter
     // active every group renders as before.
     if (anyFilter && !list.length) return;
+    if (state.agent !== "all" && !all.length) return;
     const open = state.open[sec] !== undefined ? state.open[sec] :
       (anyFilter && list.length > 0);
     if (g.fam && g.fam !== lastFam){
@@ -128,7 +226,7 @@ function render(){
         html += `<p class="mu" style="margin: 0; padding: 16px; border-top: 1px solid #E8EBF0">Nothing in this ${GROUP_NOUN} matches the filters.</p>`;
       } else {
         html += `<div style="overflow-x: auto; border-top: 1px solid #E8EBF0"><table class="t" style="min-width: 860px"><thead><tr>
-        <th scope="col" style="width: 23%">Company</th><th scope="col" style="width: 15%">Call</th>
+        <th scope="col" style="width: 23%">Company</th><th scope="col" style="width: 15%">${LADDER ? "Call at " + state.hurdle + "%" : "Call"}</th>
         <th scope="col" style="width: 11%">History</th><th scope="col" style="width: 9%; text-align: right">Price</th>
         <th scope="col" style="width: 10%; text-align: right">Expected return</th><th scope="col" style="width: 9%; text-align: right">Buy below</th>
         <th scope="col" style="width: 12%; text-align: right">Key metric</th><th scope="col" style="width: 11%">Trend</th></tr></thead><tbody>`
@@ -142,7 +240,9 @@ function render(){
     html += `</section>`;
   });
   $("ledger").innerHTML = html;
-  $("shownCt").textContent = fmtN(shown) + " of " + fmtN(DATA.total) + " shown";
+  const total = state.agent === "all" ? DATA.total : comps.length;
+  $("shownCt").textContent = fmtN(shown) + " of " + fmtN(total) + " shown";
+  if ($("hdrTotal")) $("hdrTotal").textContent = fmtN(total);
   bindLedger();
 }
 function bindLedger(){
@@ -163,8 +263,39 @@ function bindLedger(){
   });
   document.querySelectorAll(".co").forEach(b => b.onclick = () => openPanel(b.getAttribute("data-t")));
 }
+function whoSaysWhat(c){
+  const vs = viewsOf(c);
+  if (!vs.length) return "";
+  const lines = vs.map(v => {
+    const nums = [v.ret != null ? "Expected return " + v.ret_s : (v.ret_reason ? "Return not computed: " + v.ret_reason : ""),
+                  v.bb != null ? "Buy below " + v.bb_s : "",
+                  v.metric_s && v.metric_s !== "—" ? v.metric_s : ""].filter(Boolean).join(" · ");
+    const assess = v.assess && v.assess.length
+      ? `<details style="margin-top: 6px"><summary style="cursor: pointer; font-size: 12px; color: #3340B8">How ${esc(v.aname)} assessed it (${v.assess.length})</summary>
+         <table class="t" style="margin-top: 6px"><tbody>${v.assess.map(a =>
+           `<tr><th scope="row" style="font-size: 12px; width: 34%">${esc(a.label)}</th><td style="font-size: 12px; width: 18%; font-weight: 600; color: ${POLC[a.pol] || "#111827"}">${esc(a.verdict)}</td><td style="font-size: 12px; color: #374151">${esc(a.evidence)}</td></tr>`).join("")}</tbody></table></details>`
+      : "";
+    const memo = v.memo && !c.memos ? `<a class="memocard" style="margin-top: 6px" href="${esc(v.memo.href)}"><span style="font-size: 12px; color: #3340B8; font-weight: 600">Investment memo · ${esc(v.memo.date)}</span><span style="color: #111827; font-weight: 500">${esc(v.memo.title)}</span></a>` : "";
+    return `<div style="border: 1px solid #E3E6EC; border-radius: 10px; padding: 10px 12px">
+      <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap"><span class="pd ${RCLS[v.r]}"></span><strong style="font-size: 13px">${esc(v.aname)}</strong><span style="font-weight: 600; font-size: 13px">${esc(v.call)}</span>${v.conv ? `<span class="mu" style="font-size: 12px">${esc(cap1(v.conv))} conviction</span>` : ""}<span class="mu" style="font-size: 12px; margin-left: auto">as of ${esc(v.asof)}</span></div>
+      <p style="margin: 6px 0 0; font-size: 13px; line-height: 1.5">${esc(v.why)}</p>
+      ${nums ? `<p class="mu" style="margin: 4px 0 0; font-size: 12px">${esc(nums)}</p>` : ""}
+      ${v.hist && v.hist.length > 1 ? `<div style="margin-top: 6px">${tape(v)}</div>` : ""}
+      ${LADDER ? `<div style="margin-top: 6px">${ladderTable(v)}</div>` : ""}
+      ${assess}${memo}</div>`;
+  }).join("");
+  return `<div style="display: flex; flex-direction: column; gap: 8px"><h3 style="font-size: 13px; font-weight: 600">Who says what</h3>${lines}</div>`;
+}
+// Every memo on the company, from every agent, newest first. Rows carry
+// `memos` only when there is more than one; a single memo keeps the card.
+function memoList(c){
+  if (!c.memos) return "";
+  const items = c.memos.map(m => `<a class="memocard" href="${esc(m.href)}"><span style="font-size: 12px; color: #3340B8; font-weight: 600">${esc(m.aname)} · ${esc(m.date)}${m.earlier ? ' <span class="mu" style="font-weight: 400">(earlier)</span>' : ""}${m.n > 1 ? ` <span class="mu" style="font-weight: 400">· covers ${m.n} companies</span>` : ""}</span><span style="color: #111827; font-weight: 500">${esc(m.title)}</span></a>`).join("");
+  return `<div style="display: flex; flex-direction: column; gap: 8px"><h3 style="font-size: 13px; font-weight: 600">Investment memos (${c.memos.length})</h3>${items}<a href="memos/index.html" style="font-size: 12px; color: #3340B8">All memos →</a></div>`;
+}
 function openPanel(t){
-  const c = byT[t]; if (!c) return;
+  const base = byT[t] ? atHurdle(byT[t]) : null; if (!base) return;
+  const c = asAgent(base) || base;
   state.sel = t;
   const histRows = c.hist.slice().reverse().map((h, i) => {
     const isCurrent = i === 0;
@@ -176,6 +307,9 @@ function openPanel(t){
   const whyNums = [c.ret != null ? "Expected return " + c.ret_s : "",
                    c.bb != null ? "Buy below " + c.bb_s : "",
                    c.metric_s !== "—" ? c.metric_s : ""].filter(Boolean).join(" · ");
+  const multiView = MULTI && state.agent === "all" && viewsOf(base).length;
+  const headLabel = multiView ? (viewsOf(base).length > 1 ? `Median of ${viewsOf(base).length} agents` : esc(viewsOf(base)[0].aname))
+                              : (c.name && viewsOf(base).length && state.agent !== "all" ? esc(AGENT_NAME[state.agent] || "") : "");
   $("panel").innerHTML = `
   <div style="display: flex; flex-direction: column; gap: 4px">
     <div style="display: flex; align-items: flex-start; gap: 10px">
@@ -187,16 +321,23 @@ function openPanel(t){
   <div style="display: flex; align-items: center; gap: 10px; padding: 12px 14px; background: #F7F8FA; border-radius: 10px">
     <span class="${RCLS[c.r]}" style="width: 14px; height: 14px; border-radius: 50%; flex: none"></span>
     <span style="font-weight: 600; font-size: 16px">${esc(c.call)}</span>
-    <span class="mu" style="font-size: 13px">${esc(c.chg)}${c.conv ? " · " + esc(cap1(c.conv)) + " conviction" : ""}</span>
+    <span class="mu" style="font-size: 13px">${esc(c.chg)}${c.conv ? " · " + esc(cap1(c.conv)) + " conviction" : ""}${headLabel ? " · " + headLabel : ""}</span>
   </div>
+  ${LADDER ? `<p class="mu" style="margin: 0; font-size: 12px">Calls at the ${esc(state.hurdle)}% hurdle — the yearly return required over three years. Change it with the Hurdle filter.</p>` : ""}
+  ${multiView ? whoSaysWhat(base) : ""}
+  ${LADDER && !multiView ? ladderTable(state.agent !== "all" ? viewFor(base, state.agent) : viewsOf(base)[0]) : ""}
+  ${memoList(base)}
   <div style="border: 1px solid #E3E6EC; border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 6px">
     <h3 style="font-size: 13px; font-weight: 600">Why this call</h3>
     <p style="margin: 0; font-size: 13.5px; line-height: 1.55; color: #1F2937">${esc(c.why)}</p>
     ${whyNums ? `<p class="mu" style="margin: 0; font-size: 12px">${esc(whyNums)}</p>` : ""}
+    ${c.ret_reason ? `<p class="mu" style="margin: 0; font-size: 12px">Expected return not computed: ${esc(c.ret_reason)}</p>` : ""}
   </div>
   <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #1F2937">${esc(c.para)}</p>
-  <p class="mu" style="margin: 0; font-size: 12px">From the Dec 9, 2026 sweep</p>
-  ${c.memo ? `<a class="memocard" href="${esc(c.memo.href)}"><span style="font-size: 12px; color: #3340B8; font-weight: 600">Investment memo · ${esc(c.memo.date)}</span><span style="color: #111827; font-weight: 500">${esc(c.memo.title)}</span><span style="font-size: 13px">Read the full memo</span></a>` : ""}
+  ${c.asof ? `<p class="mu" style="margin: 0; font-size: 12px">As of the ${esc(c.asof)} close</p>` : `<p class="mu" style="margin: 0; font-size: 12px">From the Dec 9, 2026 sweep</p>`}
+  ${!multiView && c.memo && !base.memos ? `<a class="memocard" href="${esc(c.memo.href)}"><span style="font-size: 12px; color: #3340B8; font-weight: 600">Investment memo · ${esc(c.memo.date)}</span><span style="color: #111827; font-weight: 500">${esc(c.memo.title)}</span><span style="font-size: 13px">Read the full memo</span></a>` : ""}
+  ${!multiView && c.assess && c.assess.length ? `<details><summary style="cursor: pointer; font-size: 13px; font-weight: 600">How the call was reached (${c.assess.length})</summary><table class="t" style="margin-top: 6px"><tbody>${c.assess.map(a =>
+      `<tr><th scope="row" style="font-size: 12px; width: 34%">${esc(a.label)}</th><td style="font-size: 12px; width: 18%; font-weight: 600; color: ${POLC[a.pol] || "#111827"}">${esc(a.verdict)}</td><td style="font-size: 12px; color: #374151">${esc(a.evidence)}</td></tr>`).join("")}</tbody></table></details>` : ""}
   <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 12px; padding: 4px 0">
     <div><div class="mu" style="font-size: 12px">Price</div><div class="num" style="font-weight: 500">${esc(c.price_s)}</div></div>
     <div><div class="mu" style="font-size: 12px">Buy below</div><div class="num" style="font-weight: 500">${esc(c.bb_s)}</div></div>
@@ -221,6 +362,24 @@ function closePanel(){
   $("backdrop").classList.remove("on");
   render();
 }
+function readHash(){
+  const m = /(?:^|[#&])agent=([a-z0-9]+)/.exec(location.hash || "");
+  const want = m ? m[1] : "all";
+  state.agent = (want === "all" || DATA.agents.some(a => a.id === want)) ? want : "all";
+  if ($("agentSel")) $("agentSel").value = state.agent;
+  if (LADDER){
+    const h = /(?:^|[#&])hurdle=(\d+)/.exec(location.hash || "");
+    const hv = h ? parseInt(h[1], 10) : DATA.hurdle_default;
+    state.hurdle = DATA.hurdles.indexOf(hv) >= 0 ? hv : DATA.hurdle_default;
+    if ($("hurdleSel")) $("hurdleSel").value = String(state.hurdle);
+  }
+}
+function writeHash(){
+  const parts = [];
+  if (state.agent !== "all") parts.push("agent=" + state.agent);
+  if (LADDER && state.hurdle !== DATA.hurdle_default) parts.push("hurdle=" + state.hurdle);
+  history.replaceState(null, "", parts.length ? "#" + parts.join("&") : location.pathname);
+}
 $("backdrop").onclick = closePanel;
 document.addEventListener("keydown", e => { if (e.key === "Escape") closePanel(); });
 $("q").addEventListener("input", e => { state.q = e.target.value.trim(); render(); });
@@ -240,6 +399,27 @@ if (DATA.families && DATA.families.length){
 $("sectorSel").addEventListener("change", e => { state.sector = e.target.value; render(); });
 $("convSel").addEventListener("change", e => { state.conv = e.target.value; render(); });
 $("sortSel").addEventListener("change", e => { state.sort = e.target.value; render(); });
+if ($("agentSel")){
+  $("agentSel").innerHTML = `<option value="all">All agents</option>` +
+    DATA.agents.map(a => `<option value="${esc(a.id)}">${esc(a.name)}</option>`).join("");
+  $("agentSel").addEventListener("change", e => {
+    state.agent = e.target.value;
+    writeHash();
+    state.open = {}; state.more = {};
+    render();
+  });
+}
+if ($("hurdleSel")){
+  $("hurdleSel").addEventListener("change", e => {
+    state.hurdle = parseInt(e.target.value, 10);
+    writeHash();
+    if (state.sel) openPanel(state.sel); else render();
+  });
+}
+if ($("agentSel") || $("hurdleSel")){
+  window.addEventListener("hashchange", () => { readHash(); render(); });
+  readHash();
+}
 $("hdrTotal").textContent = fmtN(DATA.total);
 $("ctMemo").textContent = DATA.n_memo;
 render();

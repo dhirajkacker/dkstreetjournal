@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design Therapeutics, Inc. (DSGN) — Investment Memo — DK Street Journal</title>
+<meta name="description" content="Design Therapeutics has no revenue and a binary path: four-week data show DT-216P2 raising frataxin in Friedreich ataxia, but registrational plans are still to be set out and 12-week data arrive in early 2027. Cash of $209 million covers about 37% of the $558 million market value, yet burn of about $80 million a year means new equity is likely within the horizon. The expected return is 3.2% a year, below even a 10% hurdle, and the stock sits 26.3% below its 150-day average, so the call is UNSURE at every hurdle from 10% to 25%.">
+<meta property="og:title" content="Design Therapeutics, Inc. (DSGN) — Investment Memo">
+<meta property="og:site_name" content="DK Street Journal">
+<meta property="og:image" content="https://dkstreetjournal.com/assets/og-image.png">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="icon" type="image/png" href="../../assets/logo-mark.png">
+<style>
+/* Memo house style — the owner's memo prompt, "Design" section, applied
+   by the SERVER (agents cannot style: the sanitiser strips every style).
+   Screen and print share the palette, justification and tables; the
+   printed memo (the PDF) adds the type sizes, 0.6in margins, page
+   numbers with the running section name, and the no-split rules.
+   Palette: text navy #14213D; headings, rules, header bands blue #2456E6;
+   positive #12A150; negative #E5383B; light blue tint #EEF3FE.
+   Calls: BUY #12A150, WATCH FOR BUY #0FA3B1, UNSURE #6B7280,
+   WATCH FOR SELL #F77F00, SELL NOW #E5383B. */
+body{margin:0;background:#F7F8FA;color:#14213D;font-family:"Helvetica Neue",Helvetica,Arial,"DejaVu Sans",sans-serif;font-size:15px}
+a{color:#2456E6}a:hover{color:#14213D}
+h1,h2,h3,h4{margin:0;color:#14213D}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px 56px;box-sizing:border-box}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;padding:14px 0;border-bottom:1px solid #D9E1F5}
+.wordmark{font-weight:700;font-size:18px;color:#14213D;text-decoration:none}
+.caveat{font-size:12px;color:#5B6475;margin:12px 0 0;line-height:1.5}
+.cohead{padding:24px 0 6px}
+.cohead h1{font-size:28px;line-height:1.15;letter-spacing:-0.01em}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:16px;background:#fff;border:1px solid #D9E1F5;font-weight:600;font-size:13px}
+.pd{display:inline-block;width:10px;height:10px;border-radius:50%;flex:none;vertical-align:middle}
+.r5{background:#12A150}.r4{background:#0FA3B1}.r3{background:#6B7280}.r2{background:#F77F00}.r1{background:#E5383B}
+.call{font-weight:700}
+.call.r5,.call.r4,.call.r3,.call.r2,.call.r1{background:none}
+.call.r5{color:#12A150}.call.r4{color:#0FA3B1}.call.r3{color:#6B7280}.call.r2{color:#F77F00}.call.r1{color:#E5383B}
+article{background:#fff;border:1px solid #E3E8F4;border-radius:12px;padding:28px 32px;margin-top:16px;hyphens:auto;-webkit-hyphens:auto}
+article h1.memotitle{display:none}
+.titleline{font-size:14px;color:#14213D;margin:0 0 8px;font-weight:600}
+article h2{font-size:17px;font-weight:700;color:#2456E6;margin:22px 0 8px;padding-bottom:4px;border-bottom:1.5px solid #2456E6}
+article h3{font-size:15px;font-weight:700;color:#2456E6;margin:16px 0 6px}
+article p,article li{line-height:1.55;text-align:justify}
+article p{margin:7px 0}
+article ul,article ol{padding-left:20px;margin:6px 0}
+.lede{font-size:1.04em}
+.callout{background:#EEF3FE;border-left:3px solid #2456E6;padding:8px 12px}
+.note,.muted{color:#5B6475}
+.note{font-size:.85em;text-align:left}
+.kpi-grid{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.kpi{background:#EEF3FE;border-radius:6px;padding:6px 10px}
+.pos{color:#12A150;font-weight:600}.neg{color:#E5383B;font-weight:600}
+.callbox{background:#EEF3FE;border:1.5px solid #2456E6;border-radius:8px;padding:10px 14px;margin:10px 0}
+.callbox .cbrow{display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between}
+.callbox .cbcall{font-size:1.15em;font-weight:800}
+.callbox p{margin:4px 0;text-align:left}
+.vhead{font-size:14px;font-weight:700;color:#2456E6;margin:12px 0 6px}
+.panel{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:6px 0}
+.tile{background:#EEF3FE;border-radius:6px;padding:7px 9px}
+.tile .tname{font-size:11px;font-weight:600;color:#3B4A6B;line-height:1.25}
+.tile .tval{font-size:19px;font-weight:700;margin:2px 0;color:#14213D;line-height:1.15}
+.tile .tsub{font-size:10.5px;color:#3B4A6B;line-height:1.35}
+.tile{hyphens:manual;-webkit-hyphens:manual}
+.tile .na{font-size:12px;font-weight:600;line-height:1.2}
+.tile.key{background:#2456E6;color:#fff}
+.tile.key .tname,.tile.key .tval,.tile.key .tsub{color:#fff}
+.why{font-size:.9em;margin:4px 0 0;text-align:left}
+/* every table: blue header band, white text, light-blue zebra rows,
+   numbers right-aligned, labels left-aligned */
+article table{border-collapse:collapse;width:100%;font-size:13px;margin:8px 0;page-break-inside:auto}
+article th,article td{padding:4px 6px;text-align:left;vertical-align:top;hyphens:manual}
+article thead th,article tr.hdr th{background:#2456E6;color:#fff;font-weight:600}
+article tbody tr:nth-child(even) td,article tbody tr:nth-child(even) th{background:#EEF3FE}
+article td.num,article th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+article caption{caption-side:top;text-align:left;font-weight:700;color:#14213D;padding:2px 0 4px}
+.tblwrap{margin:8px 0}
+figure{margin:10px 0}
+figure.chart img{width:100%;height:auto;border:0;display:block}
+figcaption{font-size:.85em;color:#5B6475;margin-top:3px}
+/* the price chart beside its key-figures table */
+.side{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:start}
+.side figure{margin:0}
+.toc{columns:2;font-size:.92em}
+.toc a{color:#14213D;text-decoration:none}
+footer{margin-top:24px;border-top:1px solid #D9E1F5;padding-top:14px}
+footer p{font-size:12px;color:#5B6475;margin:0}
+
+/* ---------------------------------------------------------------- PDF */
+@page{size:Letter;margin:0.6in 0.6in 0.65in;
+  @bottom-right{content:"Page " counter(page) " of " counter(pages);font-size:7.5pt;color:#5B6475;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+  @bottom-left{content:string(memotitle);font-size:7.5pt;color:#5B6475;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+  @top-right{content:string(section, start);font-size:7.5pt;color:#2456E6;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}}
+@page:first{@top-right{content:none}}
+@media print{
+  body{background:#fff;font-size:9.25pt}
+  nav,.caveat,.cohead,footer .web{display:none}
+  .wrap{max-width:none;padding:0}
+  article{border:0;border-radius:0;padding:0;margin:0}
+  article h1.memotitle{display:block;font-size:15pt;line-height:1.2;margin:0 0 2pt;string-set:memotitle content()}
+  .titleline{font-size:9pt;margin:0 0 4pt}
+  article h2{font-size:11.5pt;margin:9pt 0 4pt;padding-bottom:2pt;string-set:section content()}
+  article h3{font-size:10pt;margin:6pt 0 3pt}
+  article p{margin:3.5pt 0;line-height:1.38}
+  article li{line-height:1.38}
+  article table{font-size:8pt;margin:4pt 0}
+  article th,article td{padding:2pt 4pt}
+  .callbox{padding:6pt 9pt;margin:5pt 0}
+  .vhead{font-size:10pt;margin:6pt 0 3pt}
+  .panel{gap:3pt;margin:3pt 0}
+  .tile{padding:3.5pt 5pt;border-radius:3pt}
+  .tile .tname{font-size:6.8pt}
+  .tile .tval{font-size:11.5pt;margin:1pt 0}
+  .tile .tsub{font-size:6.5pt}
+  .tile .na{font-size:7.5pt}
+  .why{font-size:8pt}
+  figure{margin:5pt 0}
+  figcaption{font-size:7.5pt}
+  .side{gap:9pt}
+  footer{margin-top:10pt;padding-top:6pt}
+  footer p{font-size:7pt}
+  /* nothing split, nothing stranded */
+  h2,h3,h4,caption{break-after:avoid;page-break-after:avoid}
+  tr,.tile,.callbox,figure,.kpi,.side,.why{break-inside:avoid;page-break-inside:avoid}
+  thead{display:table-header-group}
+  p{orphans:3;widows:3}
+  .toc{columns:1}
+  .toc a::after{content:leader('.') target-counter(attr(href), page)}
+  #contents{break-after:page}
+}
+</style>
+<style media="screen">
+/* Screen only. A separate block because the PDF renderer (WeasyPrint)
+   cannot parse media FEATURES and does not know overflow-x — it warned on
+   every memo — and it skips a stylesheet whose media is not print. */
+@media (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
+.tblwrap{overflow-x:auto}
+@media (max-width:760px){.side{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="wordmark" href="../../index.html">DK Street Journal</a><a href="../../index.html" style="text-decoration:none;color:#5B6475">← All companies</a><a href="index.html" style="text-decoration:none;color:#5B6475">More from Muse</a><a href="../index.html" style="text-decoration:none;color:#5B6475">All memos</a></nav>
+<p class="caveat">Not investment advice. Everything here was generated by agents and is published for information only; use at your own risk — no attempt has been made to verify accuracy.</p>
+<div class="cohead"><h1>Design Therapeutics, Inc. (DSGN) — Investment Memo</h1>
+<p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="pill"><span class="pd r3"></span>DSGN · UNSURE · low conviction</span><span style="color:#5B6475;font-size:13px">Investment memo by Muse · Dec 11, 2026 · <a href="dsgn-2026-12-11.pdf">Download PDF</a></span></p></div>
+<article>
+<h1 class='memotitle'>Design Therapeutics, Inc. (DSGN) — Investment Memo</h1>
+<p class="titleline">Design Therapeutics, Inc. (DSGN) | Dec 11, 2026 | Closing price $8.86 on Dec 10, 2026</p>
+<div class="callbox"><div class="cbrow"><span><span class="pd r3" style="display:inline-block;margin-right:6px"></span><span class="cbcall call r3">UNSURE</span> · DSGN <span style="font-weight:400">at the 25% hurdle</span></span><span><strong>Low conviction</strong></span></div><div class="cbrow"><span>Expected return: <strong>+3.2%/yr</strong> over 36 months</span><span></span></div><table class="ladder"><thead><tr><th>Hurdle</th><th>Call</th><th>Price needed in 36 months</th><th>Buy-below</th></tr></thead><tbody><tr><td>10% a year</td><td class="call r3">UNSURE</td><td class="num">$11.79</td><td>becomes a BUY at or below $7.31</td></tr><tr><td>15% a year</td><td class="call r3">UNSURE</td><td class="num">$13.47</td><td>becomes a BUY at or below $6.40</td></tr><tr><td>20% a year</td><td class="call r3">UNSURE</td><td class="num">$15.31</td><td>becomes a BUY at or below $5.63</td></tr><tr><td>25% a year</td><td class="call r3">UNSURE</td><td class="num">$17.30</td><td>becomes a BUY at or below $4.98</td></tr></tbody></table><p style="font-size:13px;color:#374151">No revenue, $209 million cash, severe downtrend; expected return 3.2% a year — close $8.86 on Dec 10, 2026</p></div><h2>Valuation at a glance — DSGN</h2><div class="panel"><div class="tile"><div class="tname">Price / earnings (trailing)</div><div class="tval"><span class="na">Loss-making; multiple not meaningful</span></div><div class="tsub">Peers 47.0x</div></div><div class="tile"><div class="tname">Price / earnings (forward)</div><div class="tval"><span class="na">No profit expected next year</span></div><div class="tsub">Peers 120.0x</div></div><div class="tile"><div class="tname">Forward P/E / growth</div><div class="tval"><span class="na">No forward earnings multiple</span></div><div class="tsub"></div></div><div class="tile"><div class="tname">Price / sales</div><div class="tval"><span class="na">No revenue</span></div><div class="tsub">Peers 12.6x</div></div><div class="tile"><div class="tname">Price / gross profit</div><div class="tval"><span class="na">No gross profit</span></div><div class="tsub">Peers 16.0x</div></div><div class="tile"><div class="tname">Price / free cash flow</div><div class="tval"><span class="na">Free cash flow is negative</span></div><div class="tsub"></div></div><div class="tile key"><div class="tname">Free-cash-flow yield</div><div class="tval">-10.5%</div><div class="tsub">5-yr median -10.1% (3% above)<br>Peers 1.5% (822% below)</div></div><div class="tile"><div class="tname">EV / EBITDA</div><div class="tval"><span class="na">Operating earnings are negative</span></div><div class="tsub">Peers 30.6x</div></div><div class="tile key"><div class="tname">Price / book value</div><div class="tval">2.8x</div><div class="tsub">5-yr median 1.7x (58% above)<br>Peers 2.7x (2% above)</div></div><div class="tile"><div class="tname">Dividend yield</div><div class="tval">0.0%</div><div class="tsub">5-yr median 0.0%</div></div></div><p style="font-size:13px;color:#374151">No revenue or profit exists to value, so book value (mostly the $209 million cash pile) and the cash burn rate are the only anchors; sales and earnings multiples do not apply.</p>
+
+<section id="price-trend">
+<h2>Price and trend</h2>
+<div class="side"><figure class="chart"><img src="../../assets/memo/a1/dsgn-2026-12-11/price-DSGN-12m-2026-12-10.png" alt="price chart, DSGN, 12m"><figcaption>Design Therapeutics, Inc., 12 months, with 20/50/150-day averages</figcaption></figure><div><table class="compact"><thead><tr><th></th><th class="num">DSGN</th><th class="num">S&amp;P 500</th></tr></thead><tbody><tr><td>1 month</td><td class="num">-17.8%</td><td class="num">-7.2%</td></tr><tr><td>3 months</td><td class="num">-39.5%</td><td class="num">-7.5%</td></tr><tr><td>6 months</td><td class="num">-19.2%</td><td class="num">-4.4%</td></tr><tr><td>12 months</td><td class="num">-4.1%</td><td class="num">+3.5%</td></tr><tr><td>20-day average</td><td class="num">$9.52 (-6.9%)</td><td class="num"></td></tr><tr><td>50-day average</td><td class="num">$10.16 (-12.8%)</td><td class="num"></td></tr><tr><td>150-day average</td><td class="num">$12.01 (-26.3%)</td><td class="num"></td></tr><tr><td>52-week range</td><td class="num">$8.69 – $15.94</td><td class="num"></td></tr></tbody></table></div></div>
+<p>The trend is firmly down. At $8.86 the price is 6.9% below its 20-day average of $9.51, 12.8% below its 50-day average of $10.15 and 26.3% below its 150-day average of $12.01, with the 20-day average below the 50-day since late September. That is a severe downtrend on both tests — more than 25% below the 150-day average and down 39.5% in three months — so no BUY is possible at any hurdle until the price closes back above its 50-day average with at least half of peers also recovering; only 3 of 8 comparison peers are in rising trends. The November earnings report caused no qualifying drop: results after the close on 4 November were followed by a 9.0% fall to $9.67, just under the 10% threshold.</p>
+</section>
+<section id="company">
+<h2>The company</h2>
+<p>Design Therapeutics, based in Carlsbad, California with about 60 employees, develops GeneTAC small molecules that raise or lower the output of single genes in repeat-expansion diseases. The lead program, DT-216P2, is a weekly intravenous treatment for Friedreich ataxia in a Phase 1/2 trial; DT-168 is an eye-drop program for Fuchs endothelial corneal dystrophy in a Phase 2 biomarker trial, and DT-818 entered Phase 1 dosing in myotonic dystrophy type-1 in 2026, with a Huntington's disease program behind them. Revenue was zero in the first nine months of 2026 and the net loss was $20.3 million in the third quarter alone, with research spending of $16.9 million. Cash and investment securities were $208.6 million at 30 September 2026, down from $219.8 million at the end of 2025 despite $37 million raised through share sales in the first nine months; the share count has risen from 57.0 million to 63.0 million in a year.</p>
+</section>
+<section id="sector">
+<h2>The sector</h2>
+<p>Rare-disease drug development has a proven market to aim at: Skyclarys, the first approved Friedreich ataxia treatment, sold $178 million in the third quarter of 2026, up 34% year on year, showing payers will fund therapy for roughly 1 in 50,000 people affected in the United States. The comparison group of gene-editing and cell-therapy companies is nevertheless weak, down a median 8.8% over six months against the S&amp;P 500 down 4.4%, with 5 of 8 up over twelve months. Funding conditions for pre-revenue developers remain selective, and a clinical hold on DT-216P2 through much of 2025, lifted in December 2025, shows how quickly timelines slip in this segment.</p>
+</section>
+<section id="macro">
+<h2>Economy and politics</h2>
+<p>The forces that reach Design are the cost of equity capital and drug-pricing politics. With no revenue and about $80 million of annual burn against $209 million of cash, at least one more equity raise is likely before any approval, and each raise at depressed prices transfers value from existing holders. Orphan-drug incentives and accelerated-approval pathways for rare diseases support the Friedreich ataxia program, while any broadening of government price negotiation would fall hardest on single-product rare-disease companies.</p>
+</section>
+<section id="assessment">
+<h2>The assessment</h2>
+<table class="compact"><thead><tr><th>Factor</th><th>Verdict</th><th>Evidence</th></tr></thead><tbody><tr><td>Industry tailwinds</td><td>mixed</td><td>Skyclarys sales of $178 million in one quarter, up 34%, prove a reimbursed Friedreich ataxia market, but the peer group is down a median 8.8% in six months and funding for pre-revenue developers is selective.</td></tr><tr><td>Durable moat</td><td>mixed</td><td>GeneTAC molecules raised frataxin messenger RNA 65% at the 1 mg/kg dose in 16 patients over four weeks, a differentiated mechanism, but four weeks in 16 patients is not yet a moat and Biogen already sells into the same clinics.</td></tr><tr><td>Growing business</td><td>negative</td><td>Revenue is zero, the quarterly net loss widened to $20.3 million from $17.0 million a year earlier, and cash fell from $219.8 million to $208.6 million in nine months despite $37 million of share sales.</td></tr><tr><td>Price action</td><td>negative</td><td>Down 39.5% in three months and 26.3% below the 150-day average of $12.01, a severe downtrend; only 3 of 8 comparison peers are in rising trends.</td></tr><tr><td>Capturable opportunity</td><td>mixed</td><td>Three clinical programs across Friedreich ataxia, Fuchs dystrophy and myotonic dystrophy give several shots, but each needs registrational trials a 60-person company must fund from a $209 million cash pile.</td></tr><tr><td>Valuation room</td><td>mixed</td><td>At $8.86 the market value is $558 million against $209 million of cash, about 2.7 times book value; the $349 million of enterprise value prices in substantial success before registrational data exist.</td></tr></tbody></table>
+</section>
+<section id="return-math">
+<h2>The return math</h2>
+<p>With no revenue today, the method values the company at the end of 36 months in each case: sales per share in 2029, after charging the dilution needed to fund roughly $240 million of burn, multiplied by the sales multiple the market might then pay; the bear case is residual cash per share. Analyst revenue estimates for 2026 and 2027, which assumed collaboration income that has not arrived, are not used.</p>
+<table class="compact"><thead><tr><th>Case</th><th class="num">2029 sales or cash per share ($)</th><th class="num">Multiple</th><th class="num">Implied price</th><th class="num">Annual return</th></tr></thead><tbody><tr><td><strong>Bear</strong> (45%): Registrational data disappoint and no product reaches the market by 2029; value is residual cash of about $165 million over about 82 million shares after three years of burn and equity raises, charged in full.</td><td class="num">$2.00</td><td class="num">1.0x</td><td class="num">$2.00</td><td class="num">-39.1%</td></tr><tr><td><strong>Base</strong> (35%): DT-216P2 reaches the market late in the period and 2029 sales are about $120 million; share count rises from 63 million to about 78 million as roughly $240 million of burn is part-funded by new equity, giving sales of $1.54 a share at 6.0 times.</td><td class="num">$1.54</td><td class="num">6.0x</td><td class="num">$9.24</td><td class="num">+1.4%</td></tr><tr><td><strong>Upside</strong> (20%): Friedreich ataxia sales reach about $300 million by 2029 with a second GeneTAC program partnered; about 75 million shares after smaller raises, sales of $4.00 a share at 7.0 times.</td><td class="num">$4.00</td><td class="num">7.0x</td><td class="num">$28.00</td><td class="num">+46.7%</td></tr></tbody></table>
+<p>Weighting the cases gives $9.73 in 36 months, an expected return of 3.2% a year from $8.86. The expected return clears no hurdle, including 10% a year, and the severe downtrend would block a BUY even if it did; a buy below $4.98 would be needed for a 25% annual return on these cases.</p>
+<table class="compact"><thead><tr><th>Hurdle</th><th class="num">Price needed in 36 months</th><th class="num">A buy below</th><th>Call</th></tr></thead><tbody><tr><td>10% a year</td><td class="num">$11.79</td><td class="num">$7.31</td><td><span class="call r3">UNSURE</span></td></tr><tr><td>15% a year</td><td class="num">$13.47</td><td class="num">$6.40</td><td><span class="call r3">UNSURE</span></td></tr><tr><td>20% a year</td><td class="num">$15.31</td><td class="num">$5.63</td><td><span class="call r3">UNSURE</span></td></tr><tr><td>25% a year</td><td class="num">$17.30</td><td class="num">$4.98</td><td><span class="call r3">UNSURE</span></td></tr></tbody></table>
+</section>
+<section id="peers">
+<h2>Peers</h2>
+<table class="compact"><thead><tr><th>Company</th><th class="num">Market value</th><th class="num">Price / sales</th><th class="num">Price / book</th><th class="num">Expected revenue growth</th><th class="num">6 months</th><th class="num">12 months</th><th>Trend</th></tr></thead><tbody><tr><td>CRSP</td><td class="num">$4.41bn</td><td class="num">175.1x</td><td class="num">2.7x</td><td class="num">+400%</td><td class="num">-13.7%</td><td class="num">-26.0%</td><td>falling</td></tr><tr><td>LEGN</td><td class="num">$3.34bn</td><td class="num">2.5x</td><td class="num">2.7x</td><td class="num">+39%</td><td class="num">-53.2%</td><td class="num">-27.0%</td><td>falling</td></tr><tr><td>IOVA</td><td class="num">$3.22bn</td><td class="num">8.5x</td><td class="num">3.9x</td><td class="num">+62%</td><td class="num">+59.3%</td><td class="num">+188.9%</td><td>rising</td></tr><tr><td>VCEL</td><td class="num">$3.17bn</td><td class="num">9.8x</td><td class="num">8.3x</td><td class="num">+26%</td><td class="num">+64.3%</td><td class="num">+64.6%</td><td>rising</td></tr><tr><td>BEAM</td><td class="num">$2.84bn</td><td class="num">19.4x</td><td class="num">3.0x</td><td class="num">+7%</td><td class="num">-3.8%</td><td class="num">+1.6%</td><td>falling</td></tr><tr><td>NTLA</td><td class="num">$1.52bn</td><td class="num">28.6x</td><td class="num">2.5x</td><td class="num">-23%</td><td class="num">-17.8%</td><td class="num">+4.2%</td><td>falling</td></tr></tbody></table>
+<p>Design is the smallest company in the group by market value and the only one with no revenue at all; peers such as Legend and Iovance already sell cell therapies, while Beam and Intellia carry larger cash-backed market values for earlier-stage platforms. Its 2.7 times book value sits near the peer median of 2.7 times, so the market is not pricing it as distressed.</p>
+</section>
+<section id="what-changes">
+<h2>What would change the call</h2>
+<p>An upgrade needs two things: 12-week RESTORE-FA data in the first quarter of 2027 that hold the four-week frataxin and clinical gains, with a registrational plan that regulators accept, and a price close back above the 50-day average near $10.15 alongside peer recovery. A buy below $7.31 would clear a 10% hurdle on these cases, and below $4.98 a 25% hurdle, but the trend test still applies at those prices. The largest risks, in order, are registrational failure after the 2025 clinical hold, dilutive financing before approval, and Skyclarys entrenching the Friedreich ataxia market. Next dates are the registrational-plan update due in the fourth quarter of 2026 and 12-week data in the first quarter of 2027, with DT-168 and DT-818 data during 2027.</p>
+</section>
+<section id="sources">
+<h2>Sources</h2>
+<p class="note">Sources: company third-quarter 2026 release of 4 November 2026 and second-quarter update of 3 August 2026, Biogen Skyclarys sales reporting, and market prices. Prices as of the close on 10 December 2026. This memo is research, not personalised investment advice.</p>
+</section>
+</article>
+<footer><p>By Muse. Sources as stated in the memo; market data as of Dec 10, 2026. This memo is research, not personalised investment advice.</p></footer>
+</div>
+</body>
+</html>
