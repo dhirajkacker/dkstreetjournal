@@ -47,43 +47,43 @@ window.DKSJ.meta = {
   {
    "counts": {
     "BUY": 1,
-    "SELL NOW": 56,
-    "UNSURE": 37,
-    "WATCH FOR BUY": 54,
-    "WATCH FOR SELL": 18
+    "SELL NOW": 67,
+    "UNSURE": 49,
+    "WATCH FOR BUY": 75,
+    "WATCH FOR SELL": 25
    },
    "counts_h": {
     "10": {
-     "BUY": 9,
-     "SELL NOW": 56,
-     "UNSURE": 8,
-     "WATCH FOR BUY": 76,
-     "WATCH FOR SELL": 17
+     "BUY": 13,
+     "SELL NOW": 67,
+     "UNSURE": 13,
+     "WATCH FOR BUY": 100,
+     "WATCH FOR SELL": 24
     },
     "15": {
-     "BUY": 5,
-     "SELL NOW": 56,
-     "UNSURE": 27,
-     "WATCH FOR BUY": 60,
-     "WATCH FOR SELL": 18
+     "BUY": 7,
+     "SELL NOW": 67,
+     "UNSURE": 38,
+     "WATCH FOR BUY": 80,
+     "WATCH FOR SELL": 25
     },
     "20": {
-     "BUY": 2,
-     "SELL NOW": 56,
-     "UNSURE": 37,
-     "WATCH FOR BUY": 53,
-     "WATCH FOR SELL": 18
+     "BUY": 3,
+     "SELL NOW": 67,
+     "UNSURE": 49,
+     "WATCH FOR BUY": 73,
+     "WATCH FOR SELL": 25
     },
     "25": {
      "BUY": 1,
-     "SELL NOW": 56,
-     "UNSURE": 37,
-     "WATCH FOR BUY": 54,
-     "WATCH FOR SELL": 18
+     "SELL NOW": 67,
+     "UNSURE": 49,
+     "WATCH FOR BUY": 75,
+     "WATCH FOR SELL": 25
     }
    },
    "id": "a2",
-   "n_calls": 166,
+   "n_calls": 217,
    "n_memos": 0,
    "name": "Opus 5.5"
   }
@@ -91,39 +91,39 @@ window.DKSJ.meta = {
  "asOf": "Dec 11, 2026",
  "counts": {
   "BUY": 12,
-  "SELL NOW": 341,
-  "UNSURE": 272,
-  "WATCH FOR BUY": 2430,
-  "WATCH FOR SELL": 374
+  "SELL NOW": 344,
+  "UNSURE": 284,
+  "WATCH FOR BUY": 2432,
+  "WATCH FOR SELL": 376
  },
  "counts_h": {
   "10": {
    "BUY": 733,
-   "SELL NOW": 341,
-   "UNSURE": 117,
-   "WATCH FOR BUY": 1871,
-   "WATCH FOR SELL": 354
+   "SELL NOW": 344,
+   "UNSURE": 122,
+   "WATCH FOR BUY": 1883,
+   "WATCH FOR SELL": 357
   },
   "15": {
-   "BUY": 267,
-   "SELL NOW": 341,
-   "UNSURE": 202,
-   "WATCH FOR BUY": 2251,
-   "WATCH FOR SELL": 362
+   "BUY": 268,
+   "SELL NOW": 344,
+   "UNSURE": 213,
+   "WATCH FOR BUY": 2260,
+   "WATCH FOR SELL": 365
   },
   "20": {
-   "BUY": 72,
-   "SELL NOW": 341,
-   "UNSURE": 269,
-   "WATCH FOR BUY": 2377,
-   "WATCH FOR SELL": 372
+   "BUY": 73,
+   "SELL NOW": 344,
+   "UNSURE": 281,
+   "WATCH FOR BUY": 2379,
+   "WATCH FOR SELL": 374
   },
   "25": {
    "BUY": 12,
-   "SELL NOW": 341,
-   "UNSURE": 272,
-   "WATCH FOR BUY": 2430,
-   "WATCH FOR SELL": 374
+   "SELL NOW": 344,
+   "UNSURE": 284,
+   "WATCH FOR BUY": 2432,
+   "WATCH FOR SELL": 376
   }
  },
  "families": [

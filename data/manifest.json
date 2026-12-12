@@ -2,16 +2,16 @@
  "asOf": "Dec 11, 2026",
  "files": {
   "data/meta.js": {
-   "bytes": 39127,
-   "sha256": "3823caccbae111f1fe26b47a18c8af2c7e315df7d64599430a180a9d2b97f70f"
+   "bytes": 39130,
+   "sha256": "fd19a0fa2d43e13daa10520115d9b74a39a4ea1be2a22a24351d40c7f93f528d"
   },
   "data/sectors/aerospace-defence-space.js": {
-   "bytes": 464048,
-   "sha256": "b387b6419733ad05c0b9b1f56d8c5d80f07d50930efd49b70cb3d1f8a870bd97"
+   "bytes": 464199,
+   "sha256": "e7a174cc9423894996d1b4d574c8792fdd618afb1d2fa7aaf0b0c4ba350aba8e"
   },
   "data/sectors/banks-lending-consumer-credit.js": {
-   "bytes": 1983165,
-   "sha256": "61a7b7036d25625a0f27fd8cbcb617e0793990856bcef77aefab5150ba70fffe"
+   "bytes": 2020383,
+   "sha256": "5d57f0b04abce1287b71b0d9fa9fa54e0157070e8a984de8e6c095cb26f175a9"
   },
   "data/sectors/biotech-pharmaceuticals.js": {
    "bytes": 1275509,
@@ -27,7 +27,7 @@
   },
   "data/sectors/funds-etfs-preferreds-crypto.js": {
    "bytes": 1221514,
-   "sha256": "7e0de5d480c91c12d6a8c3b83e0bf3ad4a8eb7766e88e91a2292cd9c40cdfb46"
+   "sha256": "bf010fda8655fe8df052034f7f880c790b69051d1164136e13df1aa9cb80b1df"
   },
   "data/sectors/healthcare-services-devices-tools.js": {
    "bytes": 1099963,
@@ -42,8 +42,8 @@
    "sha256": "762fb9b0f465e696e8bdd3df82bdd238e16486b5e3692b17f1c50d45103a4e4a"
   },
   "data/sectors/media-entertainment-consumer-services.js": {
-   "bytes": 541772,
-   "sha256": "5db4c1f2b3c472f17e0d854a6b5e0be762073b0ab46ffd7783b1091d5ec397cd"
+   "bytes": 544325,
+   "sha256": "8add19d06c6037d3191139e467ceec52b89c3b0e3ff039fe6d6121a7ffacaac2"
   },
   "data/sectors/mining-metals-chemicals-agriculture.js": {
    "bytes": 1009454,
@@ -66,12 +66,12 @@
    "sha256": "5c9f8dfb43768147226a7e8e5905cca3ef5018aba1bbfc457dc347f18b4a5a0f"
   },
   "data/sectors/semiconductors-hardware-data-centres.js": {
-   "bytes": 1563241,
-   "sha256": "a2baf9b75a0d4c4ad8c689c2f3845df5176f26cd81a0d5d2e8586f7096bf7fe6"
+   "bytes": 1588375,
+   "sha256": "90254fcf4731983e51676f22d30e59d3342bf40206723d32fde468f7864058fa"
   },
   "data/sectors/software-internet-cybersecurity.js": {
-   "bytes": 1687920,
-   "sha256": "642b0f0fd406f3ff39c85325fed83d402b4ad657b2e4fb2a9c9869fb074e02ba"
+   "bytes": 1844824,
+   "sha256": "2b2a6acdad97d4716a41bc254ad216156b32a2027f447a1d3e5092a1f623e8a8"
   },
   "data/sectors/transport-logistics-autos.js": {
    "bytes": 847087,
