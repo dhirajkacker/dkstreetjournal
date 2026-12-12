@@ -47,43 +47,43 @@ window.DKSJ.meta = {
   {
    "counts": {
     "BUY": 1,
-    "SELL NOW": 34,
+    "SELL NOW": 38,
     "UNSURE": 27,
-    "WATCH FOR BUY": 29,
-    "WATCH FOR SELL": 11
+    "WATCH FOR BUY": 36,
+    "WATCH FOR SELL": 12
    },
    "counts_h": {
     "10": {
      "BUY": 8,
-     "SELL NOW": 34,
+     "SELL NOW": 38,
      "UNSURE": 4,
-     "WATCH FOR BUY": 46,
-     "WATCH FOR SELL": 10
+     "WATCH FOR BUY": 53,
+     "WATCH FOR SELL": 11
     },
     "15": {
      "BUY": 4,
-     "SELL NOW": 34,
+     "SELL NOW": 38,
      "UNSURE": 19,
-     "WATCH FOR BUY": 34,
-     "WATCH FOR SELL": 11
+     "WATCH FOR BUY": 41,
+     "WATCH FOR SELL": 12
     },
     "20": {
      "BUY": 2,
-     "SELL NOW": 34,
+     "SELL NOW": 38,
      "UNSURE": 27,
-     "WATCH FOR BUY": 28,
-     "WATCH FOR SELL": 11
+     "WATCH FOR BUY": 35,
+     "WATCH FOR SELL": 12
     },
     "25": {
      "BUY": 1,
-     "SELL NOW": 34,
+     "SELL NOW": 38,
      "UNSURE": 27,
-     "WATCH FOR BUY": 29,
-     "WATCH FOR SELL": 11
+     "WATCH FOR BUY": 36,
+     "WATCH FOR SELL": 12
     }
    },
    "id": "a2",
-   "n_calls": 102,
+   "n_calls": 114,
    "n_memos": 0,
    "name": "Opus 5.5"
   }
@@ -91,39 +91,39 @@ window.DKSJ.meta = {
  "asOf": "Dec 11, 2026",
  "counts": {
   "BUY": 12,
-  "SELL NOW": 331,
+  "SELL NOW": 333,
   "UNSURE": 263,
   "WATCH FOR BUY": 2425,
-  "WATCH FOR SELL": 370
+  "WATCH FOR SELL": 371
  },
  "counts_h": {
   "10": {
    "BUY": 733,
-   "SELL NOW": 331,
+   "SELL NOW": 333,
    "UNSURE": 113,
    "WATCH FOR BUY": 1863,
-   "WATCH FOR SELL": 350
+   "WATCH FOR SELL": 351
   },
   "15": {
    "BUY": 267,
-   "SELL NOW": 331,
+   "SELL NOW": 333,
    "UNSURE": 195,
    "WATCH FOR BUY": 2246,
-   "WATCH FOR SELL": 358
+   "WATCH FOR SELL": 359
   },
   "20": {
    "BUY": 72,
-   "SELL NOW": 331,
+   "SELL NOW": 333,
    "UNSURE": 260,
    "WATCH FOR BUY": 2372,
-   "WATCH FOR SELL": 368
+   "WATCH FOR SELL": 369
   },
   "25": {
    "BUY": 12,
-   "SELL NOW": 331,
+   "SELL NOW": 333,
    "UNSURE": 263,
    "WATCH FOR BUY": 2425,
-   "WATCH FOR SELL": 370
+   "WATCH FOR SELL": 371
   }
  },
  "families": [
