@@ -2,8 +2,8 @@
  "asOf": "Dec 11, 2026",
  "files": {
   "data/meta.js": {
-   "bytes": 39126,
-   "sha256": "6c371b9fa0e39e144ac111f4bac6b5b0b668546a1dc6ab011d59d1c4d05a68ee"
+   "bytes": 39127,
+   "sha256": "7bf50ee4bbf35c2df846609acf420cd252a954be45998105fdfc5420091a3df3"
   },
   "data/sectors/aerospace-defence-space.js": {
    "bytes": 464048,
@@ -66,8 +66,8 @@
    "sha256": "5c9f8dfb43768147226a7e8e5905cca3ef5018aba1bbfc457dc347f18b4a5a0f"
   },
   "data/sectors/semiconductors-hardware-data-centres.js": {
-   "bytes": 1293603,
-   "sha256": "f7b7967f308f2b5c59ee1a37eae593c8f32ca888d7e42ad73b6e8d7917ff5666"
+   "bytes": 1339792,
+   "sha256": "c6caaaae2d940c3fea5abdc68c3b53d79031adbb83968e1af77be1934b80d54a"
   },
   "data/sectors/software-internet-cybersecurity.js": {
    "bytes": 1663288,
