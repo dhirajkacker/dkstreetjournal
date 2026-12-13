@@ -2,8 +2,8 @@
  "asOf": "Dec 12, 2026",
  "files": {
   "data/meta.js": {
-   "bytes": 11576,
-   "sha256": "d5ed9442c207a5262616e15338f1a54eb33622525390ecb274936338a774fe74"
+   "bytes": 11867,
+   "sha256": "abd3e9be4d549fbb7b76b69b3564eeca73bbe21a68c2110f9d2716669a54e73e"
   },
   "data/sectors/aerospace-defence-space.js": {
    "bytes": 232602,
@@ -46,8 +46,8 @@
    "sha256": "c9413d5dc5ec34a79944fc0ab834e139d6c25a19214906b224e3f51ce2aedc84"
   },
   "data/sectors/oil-gas-energy-services.js": {
-   "bytes": 57566,
-   "sha256": "ff67f70a51ba46d3826d0e9ca1172d25361911ad90957a5fddff37f44bc16b78"
+   "bytes": 155235,
+   "sha256": "742cdbc8312d991c99e9b23d360776cbaf9ca152a14a7d0528e4509fc696b4c3"
   },
   "data/sectors/power-utilities-nuclear-renewables.js": {
    "bytes": 61390,

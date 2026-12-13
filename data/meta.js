@@ -4,44 +4,44 @@ window.DKSJ.meta = {
   {
    "counts": {
     "BUY": 3,
-    "SELL NOW": 46,
+    "SELL NOW": 48,
     "UNSURE": 23,
-    "WATCH FOR BUY": 51,
-    "WATCH FOR SELL": 14
+    "WATCH FOR BUY": 61,
+    "WATCH FOR SELL": 17
    },
    "counts_h": {
     "10": {
-     "BUY": 8,
-     "SELL NOW": 46,
+     "BUY": 10,
+     "SELL NOW": 48,
      "UNSURE": 23,
-     "WATCH FOR BUY": 46,
-     "WATCH FOR SELL": 14
+     "WATCH FOR BUY": 54,
+     "WATCH FOR SELL": 17
     },
     "15": {
      "BUY": 6,
-     "SELL NOW": 46,
+     "SELL NOW": 48,
      "UNSURE": 23,
-     "WATCH FOR BUY": 48,
-     "WATCH FOR SELL": 14
+     "WATCH FOR BUY": 58,
+     "WATCH FOR SELL": 17
     },
     "20": {
      "BUY": 5,
-     "SELL NOW": 46,
+     "SELL NOW": 48,
      "UNSURE": 23,
-     "WATCH FOR BUY": 49,
-     "WATCH FOR SELL": 14
+     "WATCH FOR BUY": 59,
+     "WATCH FOR SELL": 17
     },
     "25": {
      "BUY": 3,
-     "SELL NOW": 46,
+     "SELL NOW": 48,
      "UNSURE": 23,
-     "WATCH FOR BUY": 51,
-     "WATCH FOR SELL": 14
+     "WATCH FOR BUY": 61,
+     "WATCH FOR SELL": 17
     }
    },
    "id": "a4",
-   "n_calls": 137,
-   "n_memos": 137,
+   "n_calls": 152,
+   "n_memos": 152,
    "name": "Claude Duet"
   },
   {
@@ -91,39 +91,39 @@ window.DKSJ.meta = {
  "asOf": "Dec 12, 2026",
  "counts": {
   "BUY": 6,
-  "SELL NOW": 50,
+  "SELL NOW": 52,
   "UNSURE": 23,
-  "WATCH FOR BUY": 56,
-  "WATCH FOR SELL": 18
+  "WATCH FOR BUY": 66,
+  "WATCH FOR SELL": 21
  },
  "counts_h": {
   "10": {
-   "BUY": 15,
-   "SELL NOW": 50,
+   "BUY": 17,
+   "SELL NOW": 52,
    "UNSURE": 23,
-   "WATCH FOR BUY": 52,
-   "WATCH FOR SELL": 18
+   "WATCH FOR BUY": 60,
+   "WATCH FOR SELL": 21
   },
   "15": {
    "BUY": 12,
-   "SELL NOW": 50,
+   "SELL NOW": 52,
    "UNSURE": 23,
-   "WATCH FOR BUY": 54,
-   "WATCH FOR SELL": 18
+   "WATCH FOR BUY": 64,
+   "WATCH FOR SELL": 21
   },
   "20": {
    "BUY": 9,
-   "SELL NOW": 50,
+   "SELL NOW": 52,
    "UNSURE": 23,
-   "WATCH FOR BUY": 54,
-   "WATCH FOR SELL": 18
+   "WATCH FOR BUY": 64,
+   "WATCH FOR SELL": 21
   },
   "25": {
    "BUY": 6,
-   "SELL NOW": 50,
+   "SELL NOW": 52,
    "UNSURE": 23,
-   "WATCH FOR BUY": 56,
-   "WATCH FOR SELL": 18
+   "WATCH FOR BUY": 66,
+   "WATCH FOR SELL": 21
   }
  },
  "families": [
@@ -138,6 +138,11 @@ window.DKSJ.meta = {
    "slug": "aerospace-defence-space"
   },
   {
+   "count": 24,
+   "name": "Oil, Gas & Energy Services",
+   "slug": "oil-gas-energy-services"
+  },
+  {
    "count": 13,
    "name": "Semiconductors, Hardware & Data Centres",
    "slug": "semiconductors-hardware-data-centres"
@@ -146,11 +151,6 @@ window.DKSJ.meta = {
    "count": 10,
    "name": "Funds, ETFs, Preferreds & Crypto",
    "slug": "funds-etfs-preferreds-crypto"
-  },
-  {
-   "count": 9,
-   "name": "Oil, Gas & Energy Services",
-   "slug": "oil-gas-energy-services"
   },
   {
    "count": 6,
@@ -311,6 +311,31 @@ window.DKSJ.meta = {
    "name": "Unmanned, Autonomous & eVTOL Systems"
   },
   {
+   "count": 12,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "Diversified Midstream"
+  },
+  {
+   "count": 7,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "Appalachian gas E&P"
+  },
+  {
+   "count": 3,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "Gulf Coast gas E&P"
+  },
+  {
+   "count": 1,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "Crude & NGL Logistics"
+  },
+  {
+   "count": 1,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "Permian E&P"
+  },
+  {
    "count": 6,
    "fam": "Semiconductors, Hardware & Data Centres",
    "name": "Processors & Accelerators"
@@ -349,16 +374,6 @@ window.DKSJ.meta = {
    "count": 1,
    "fam": "Funds, ETFs, Preferreds & Crypto",
    "name": "Nuclear & Uranium ETFs"
-  },
-  {
-   "count": 7,
-   "fam": "Oil, Gas & Energy Services",
-   "name": "Appalachian gas E&P"
-  },
-  {
-   "count": 2,
-   "fam": "Oil, Gas & Energy Services",
-   "name": "Gulf Coast gas E&P"
   },
   {
    "count": 5,
@@ -453,10 +468,10 @@ window.DKSJ.meta = {
   20,
   25
  ],
- "n_categories": 47,
+ "n_categories": 50,
  "n_changed": 0,
- "n_memo": 137,
- "n_memo_pages": 176,
+ "n_memo": 152,
+ "n_memo_pages": 191,
  "net_down": 0,
  "net_up": 0,
  "sectors": [
@@ -471,6 +486,11 @@ window.DKSJ.meta = {
    "slug": "aerospace-defence-space"
   },
   {
+   "count": 24,
+   "name": "Oil, Gas & Energy Services",
+   "slug": "oil-gas-energy-services"
+  },
+  {
    "count": 13,
    "name": "Semiconductors, Hardware & Data Centres",
    "slug": "semiconductors-hardware-data-centres"
@@ -479,11 +499,6 @@ window.DKSJ.meta = {
    "count": 10,
    "name": "Funds, ETFs, Preferreds & Crypto",
    "slug": "funds-etfs-preferreds-crypto"
-  },
-  {
-   "count": 9,
-   "name": "Oil, Gas & Energy Services",
-   "slug": "oil-gas-energy-services"
   },
   {
    "count": 6,
@@ -541,5 +556,5 @@ window.DKSJ.meta = {
    "slug": "transport-logistics-autos"
   }
  ],
- "total": 137
+ "total": 152
 };
