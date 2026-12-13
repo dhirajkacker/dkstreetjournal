@@ -3,45 +3,45 @@ window.DKSJ.meta = {
  "agents": [
   {
    "counts": {
-    "BUY": 2,
-    "SELL NOW": 43,
-    "UNSURE": 18,
-    "WATCH FOR BUY": 44,
-    "WATCH FOR SELL": 13
+    "BUY": 3,
+    "SELL NOW": 46,
+    "UNSURE": 23,
+    "WATCH FOR BUY": 51,
+    "WATCH FOR SELL": 14
    },
    "counts_h": {
     "10": {
-     "BUY": 7,
-     "SELL NOW": 43,
-     "UNSURE": 18,
-     "WATCH FOR BUY": 39,
-     "WATCH FOR SELL": 13
+     "BUY": 8,
+     "SELL NOW": 46,
+     "UNSURE": 23,
+     "WATCH FOR BUY": 46,
+     "WATCH FOR SELL": 14
     },
     "15": {
-     "BUY": 5,
-     "SELL NOW": 43,
-     "UNSURE": 18,
-     "WATCH FOR BUY": 41,
-     "WATCH FOR SELL": 13
+     "BUY": 6,
+     "SELL NOW": 46,
+     "UNSURE": 23,
+     "WATCH FOR BUY": 48,
+     "WATCH FOR SELL": 14
     },
     "20": {
-     "BUY": 4,
-     "SELL NOW": 43,
-     "UNSURE": 18,
-     "WATCH FOR BUY": 42,
-     "WATCH FOR SELL": 13
+     "BUY": 5,
+     "SELL NOW": 46,
+     "UNSURE": 23,
+     "WATCH FOR BUY": 49,
+     "WATCH FOR SELL": 14
     },
     "25": {
-     "BUY": 2,
-     "SELL NOW": 43,
-     "UNSURE": 18,
-     "WATCH FOR BUY": 44,
-     "WATCH FOR SELL": 13
+     "BUY": 3,
+     "SELL NOW": 46,
+     "UNSURE": 23,
+     "WATCH FOR BUY": 51,
+     "WATCH FOR SELL": 14
     }
    },
    "id": "a4",
-   "n_calls": 120,
-   "n_memos": 120,
+   "n_calls": 137,
+   "n_memos": 137,
    "name": "Claude Duet"
   },
   {
@@ -90,50 +90,50 @@ window.DKSJ.meta = {
  ],
  "asOf": "Dec 12, 2026",
  "counts": {
-  "BUY": 5,
-  "SELL NOW": 49,
-  "UNSURE": 18,
-  "WATCH FOR BUY": 49,
-  "WATCH FOR SELL": 17
+  "BUY": 6,
+  "SELL NOW": 50,
+  "UNSURE": 23,
+  "WATCH FOR BUY": 56,
+  "WATCH FOR SELL": 18
  },
  "counts_h": {
   "10": {
-   "BUY": 14,
-   "SELL NOW": 49,
-   "UNSURE": 18,
-   "WATCH FOR BUY": 45,
-   "WATCH FOR SELL": 17
+   "BUY": 15,
+   "SELL NOW": 50,
+   "UNSURE": 23,
+   "WATCH FOR BUY": 52,
+   "WATCH FOR SELL": 18
   },
   "15": {
-   "BUY": 11,
-   "SELL NOW": 49,
-   "UNSURE": 18,
-   "WATCH FOR BUY": 47,
-   "WATCH FOR SELL": 17
+   "BUY": 12,
+   "SELL NOW": 50,
+   "UNSURE": 23,
+   "WATCH FOR BUY": 54,
+   "WATCH FOR SELL": 18
   },
   "20": {
-   "BUY": 8,
-   "SELL NOW": 49,
-   "UNSURE": 18,
-   "WATCH FOR BUY": 47,
-   "WATCH FOR SELL": 17
+   "BUY": 9,
+   "SELL NOW": 50,
+   "UNSURE": 23,
+   "WATCH FOR BUY": 54,
+   "WATCH FOR SELL": 18
   },
   "25": {
-   "BUY": 5,
-   "SELL NOW": 49,
-   "UNSURE": 18,
-   "WATCH FOR BUY": 49,
-   "WATCH FOR SELL": 17
+   "BUY": 6,
+   "SELL NOW": 50,
+   "UNSURE": 23,
+   "WATCH FOR BUY": 56,
+   "WATCH FOR SELL": 18
   }
  },
  "families": [
   {
-   "count": 48,
+   "count": 49,
    "name": "Software, Internet & Cybersecurity",
    "slug": "software-internet-cybersecurity"
   },
   {
-   "count": 29,
+   "count": 31,
    "name": "Aerospace, Defence & Space",
    "slug": "aerospace-defence-space"
   },
@@ -143,9 +143,14 @@ window.DKSJ.meta = {
    "slug": "semiconductors-hardware-data-centres"
   },
   {
-   "count": 7,
+   "count": 10,
    "name": "Funds, ETFs, Preferreds & Crypto",
    "slug": "funds-etfs-preferreds-crypto"
+  },
+  {
+   "count": 9,
+   "name": "Oil, Gas & Energy Services",
+   "slug": "oil-gas-energy-services"
   },
   {
    "count": 6,
@@ -233,17 +238,17 @@ window.DKSJ.meta = {
   {
    "count": 3,
    "fam": "Software, Internet & Cybersecurity",
+   "name": "Data Platforms"
+  },
+  {
+   "count": 3,
+   "fam": "Software, Internet & Cybersecurity",
    "name": "Dev Platforms/APIs"
   },
   {
    "count": 2,
    "fam": "Software, Internet & Cybersecurity",
    "name": "Cloud Infrastructure & Application Software"
-  },
-  {
-   "count": 2,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Data Platforms"
   },
   {
    "count": 2,
@@ -276,7 +281,7 @@ window.DKSJ.meta = {
    "name": "Social & Community Platforms"
   },
   {
-   "count": 21,
+   "count": 23,
    "fam": "Aerospace, Defence & Space",
    "name": "Space, Satellites & Launch"
   },
@@ -331,19 +336,29 @@ window.DKSJ.meta = {
    "name": "Semiconductor Equipment & Materials"
   },
   {
+   "count": 5,
+   "fam": "Funds, ETFs, Preferreds & Crypto",
+   "name": "ETFs \u2014 Broad, Thematic & Commodity"
+  },
+  {
    "count": 4,
    "fam": "Funds, ETFs, Preferreds & Crypto",
    "name": "Crypto & Digital Assets"
   },
   {
-   "count": 2,
-   "fam": "Funds, ETFs, Preferreds & Crypto",
-   "name": "ETFs \u2014 Broad, Thematic & Commodity"
-  },
-  {
    "count": 1,
    "fam": "Funds, ETFs, Preferreds & Crypto",
    "name": "Nuclear & Uranium ETFs"
+  },
+  {
+   "count": 7,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "Appalachian gas E&P"
+  },
+  {
+   "count": 2,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "Gulf Coast gas E&P"
   },
   {
    "count": 5,
@@ -438,20 +453,20 @@ window.DKSJ.meta = {
   20,
   25
  ],
- "n_categories": 45,
+ "n_categories": 47,
  "n_changed": 0,
- "n_memo": 120,
- "n_memo_pages": 159,
+ "n_memo": 137,
+ "n_memo_pages": 176,
  "net_down": 0,
  "net_up": 0,
  "sectors": [
   {
-   "count": 48,
+   "count": 49,
    "name": "Software, Internet & Cybersecurity",
    "slug": "software-internet-cybersecurity"
   },
   {
-   "count": 29,
+   "count": 31,
    "name": "Aerospace, Defence & Space",
    "slug": "aerospace-defence-space"
   },
@@ -461,9 +476,14 @@ window.DKSJ.meta = {
    "slug": "semiconductors-hardware-data-centres"
   },
   {
-   "count": 7,
+   "count": 10,
    "name": "Funds, ETFs, Preferreds & Crypto",
    "slug": "funds-etfs-preferreds-crypto"
+  },
+  {
+   "count": 9,
+   "name": "Oil, Gas & Energy Services",
+   "slug": "oil-gas-energy-services"
   },
   {
    "count": 6,
@@ -521,5 +541,5 @@ window.DKSJ.meta = {
    "slug": "transport-logistics-autos"
   }
  ],
- "total": 122
+ "total": 137
 };
