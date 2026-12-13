@@ -4,44 +4,44 @@ window.DKSJ.meta = {
   {
    "counts": {
     "BUY": 2,
-    "SELL NOW": 23,
-    "UNSURE": 9,
-    "WATCH FOR BUY": 17,
-    "WATCH FOR SELL": 3
+    "SELL NOW": 29,
+    "UNSURE": 10,
+    "WATCH FOR BUY": 25,
+    "WATCH FOR SELL": 5
    },
    "counts_h": {
     "10": {
-     "BUY": 6,
-     "SELL NOW": 23,
-     "UNSURE": 9,
-     "WATCH FOR BUY": 13,
-     "WATCH FOR SELL": 3
+     "BUY": 7,
+     "SELL NOW": 29,
+     "UNSURE": 10,
+     "WATCH FOR BUY": 20,
+     "WATCH FOR SELL": 5
     },
     "15": {
-     "BUY": 4,
-     "SELL NOW": 23,
-     "UNSURE": 9,
-     "WATCH FOR BUY": 15,
-     "WATCH FOR SELL": 3
+     "BUY": 5,
+     "SELL NOW": 29,
+     "UNSURE": 10,
+     "WATCH FOR BUY": 22,
+     "WATCH FOR SELL": 5
     },
     "20": {
      "BUY": 4,
-     "SELL NOW": 23,
-     "UNSURE": 9,
-     "WATCH FOR BUY": 15,
-     "WATCH FOR SELL": 3
+     "SELL NOW": 29,
+     "UNSURE": 10,
+     "WATCH FOR BUY": 23,
+     "WATCH FOR SELL": 5
     },
     "25": {
      "BUY": 2,
-     "SELL NOW": 23,
-     "UNSURE": 9,
-     "WATCH FOR BUY": 17,
-     "WATCH FOR SELL": 3
+     "SELL NOW": 29,
+     "UNSURE": 10,
+     "WATCH FOR BUY": 25,
+     "WATCH FOR SELL": 5
     }
    },
    "id": "a4",
-   "n_calls": 54,
-   "n_memos": 54,
+   "n_calls": 71,
+   "n_memos": 71,
    "name": "Claude Duet"
   },
   {
@@ -91,44 +91,44 @@ window.DKSJ.meta = {
  "asOf": "Dec 12, 2026",
  "counts": {
   "BUY": 5,
-  "SELL NOW": 42,
-  "UNSURE": 10,
-  "WATCH FOR BUY": 37,
-  "WATCH FOR SELL": 10
+  "SELL NOW": 44,
+  "UNSURE": 11,
+  "WATCH FOR BUY": 39,
+  "WATCH FOR SELL": 11
  },
  "counts_h": {
   "10": {
-   "BUY": 13,
-   "SELL NOW": 42,
-   "UNSURE": 10,
-   "WATCH FOR BUY": 32,
-   "WATCH FOR SELL": 10
+   "BUY": 14,
+   "SELL NOW": 44,
+   "UNSURE": 11,
+   "WATCH FOR BUY": 34,
+   "WATCH FOR SELL": 11
   },
   "15": {
-   "BUY": 10,
-   "SELL NOW": 42,
-   "UNSURE": 10,
-   "WATCH FOR BUY": 35,
-   "WATCH FOR SELL": 10
+   "BUY": 11,
+   "SELL NOW": 44,
+   "UNSURE": 11,
+   "WATCH FOR BUY": 37,
+   "WATCH FOR SELL": 11
   },
   "20": {
    "BUY": 8,
-   "SELL NOW": 42,
-   "UNSURE": 10,
-   "WATCH FOR BUY": 35,
-   "WATCH FOR SELL": 10
+   "SELL NOW": 44,
+   "UNSURE": 11,
+   "WATCH FOR BUY": 37,
+   "WATCH FOR SELL": 11
   },
   "25": {
    "BUY": 5,
-   "SELL NOW": 42,
-   "UNSURE": 10,
-   "WATCH FOR BUY": 37,
-   "WATCH FOR SELL": 10
+   "SELL NOW": 44,
+   "UNSURE": 11,
+   "WATCH FOR BUY": 39,
+   "WATCH FOR SELL": 11
   }
  },
  "families": [
   {
-   "count": 44,
+   "count": 46,
    "name": "Software, Internet & Cybersecurity",
    "slug": "software-internet-cybersecurity"
   },
@@ -206,7 +206,7 @@ window.DKSJ.meta = {
    "name": "DevTools/Design"
   },
   {
-   "count": 7,
+   "count": 9,
    "fam": "Software, Internet & Cybersecurity",
    "name": "Front-Office SaaS"
   },
@@ -415,13 +415,13 @@ window.DKSJ.meta = {
  ],
  "n_categories": 41,
  "n_changed": 0,
- "n_memo": 58,
- "n_memo_pages": 93,
+ "n_memo": 71,
+ "n_memo_pages": 110,
  "net_down": 0,
  "net_up": 0,
  "sectors": [
   {
-   "count": 44,
+   "count": 46,
    "name": "Software, Internet & Cybersecurity",
    "slug": "software-internet-cybersecurity"
   },
@@ -491,5 +491,5 @@ window.DKSJ.meta = {
    "slug": "transport-logistics-autos"
   }
  ],
- "total": 95
+ "total": 97
 };
