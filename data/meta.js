@@ -4,173 +4,173 @@ window.DKSJ.meta = {
   {
    "counts": {
     "BUY": 4,
-    "SELL NOW": 50,
-    "UNSURE": 28,
-    "WATCH FOR BUY": 84,
-    "WATCH FOR SELL": 26
+    "SELL NOW": 59,
+    "UNSURE": 29,
+    "WATCH FOR BUY": 88,
+    "WATCH FOR SELL": 27
    },
    "counts_h": {
     "10": {
      "BUY": 16,
-     "SELL NOW": 50,
-     "UNSURE": 28,
-     "WATCH FOR BUY": 72,
-     "WATCH FOR SELL": 26
+     "SELL NOW": 59,
+     "UNSURE": 29,
+     "WATCH FOR BUY": 76,
+     "WATCH FOR SELL": 27
     },
     "15": {
      "BUY": 9,
-     "SELL NOW": 50,
-     "UNSURE": 28,
-     "WATCH FOR BUY": 79,
-     "WATCH FOR SELL": 26
+     "SELL NOW": 59,
+     "UNSURE": 29,
+     "WATCH FOR BUY": 83,
+     "WATCH FOR SELL": 27
     },
     "20": {
      "BUY": 6,
-     "SELL NOW": 50,
-     "UNSURE": 28,
-     "WATCH FOR BUY": 82,
-     "WATCH FOR SELL": 26
+     "SELL NOW": 59,
+     "UNSURE": 29,
+     "WATCH FOR BUY": 86,
+     "WATCH FOR SELL": 27
     },
     "25": {
      "BUY": 4,
-     "SELL NOW": 50,
-     "UNSURE": 28,
-     "WATCH FOR BUY": 84,
-     "WATCH FOR SELL": 26
+     "SELL NOW": 59,
+     "UNSURE": 29,
+     "WATCH FOR BUY": 88,
+     "WATCH FOR SELL": 27
     }
    },
    "id": "a4",
-   "n_calls": 192,
-   "n_memos": 192,
+   "n_calls": 207,
+   "n_memos": 207,
    "name": "Claude Duet"
   },
   {
    "counts": {
-    "BUY": 5,
-    "SELL NOW": 38,
-    "UNSURE": 7,
-    "WATCH FOR BUY": 33,
-    "WATCH FOR SELL": 10
+    "BUY": 9,
+    "SELL NOW": 65,
+    "UNSURE": 15,
+    "WATCH FOR BUY": 117,
+    "WATCH FOR SELL": 33
    },
    "counts_h": {
     "10": {
-     "BUY": 13,
-     "SELL NOW": 38,
-     "UNSURE": 7,
-     "WATCH FOR BUY": 25,
-     "WATCH FOR SELL": 10
+     "BUY": 34,
+     "SELL NOW": 65,
+     "UNSURE": 15,
+     "WATCH FOR BUY": 92,
+     "WATCH FOR SELL": 33
     },
     "15": {
-     "BUY": 10,
-     "SELL NOW": 38,
-     "UNSURE": 7,
-     "WATCH FOR BUY": 28,
-     "WATCH FOR SELL": 10
+     "BUY": 21,
+     "SELL NOW": 65,
+     "UNSURE": 15,
+     "WATCH FOR BUY": 105,
+     "WATCH FOR SELL": 33
     },
     "20": {
-     "BUY": 8,
-     "SELL NOW": 38,
-     "UNSURE": 7,
-     "WATCH FOR BUY": 30,
-     "WATCH FOR SELL": 10
+     "BUY": 13,
+     "SELL NOW": 65,
+     "UNSURE": 15,
+     "WATCH FOR BUY": 113,
+     "WATCH FOR SELL": 33
     },
     "25": {
-     "BUY": 5,
-     "SELL NOW": 38,
-     "UNSURE": 7,
-     "WATCH FOR BUY": 33,
-     "WATCH FOR SELL": 10
+     "BUY": 9,
+     "SELL NOW": 65,
+     "UNSURE": 15,
+     "WATCH FOR BUY": 117,
+     "WATCH FOR SELL": 33
     }
    },
    "id": "a5",
-   "n_calls": 93,
-   "n_memos": 39,
+   "n_calls": 239,
+   "n_memos": 43,
    "name": "Perplexity Computer"
   }
  ],
  "asOf": "Dec 12, 2026",
  "counts": {
-  "BUY": 7,
-  "SELL NOW": 54,
-  "UNSURE": 28,
-  "WATCH FOR BUY": 89,
-  "WATCH FOR SELL": 30
+  "BUY": 9,
+  "SELL NOW": 77,
+  "UNSURE": 32,
+  "WATCH FOR BUY": 130,
+  "WATCH FOR SELL": 43
  },
  "counts_h": {
   "10": {
-   "BUY": 23,
-   "SELL NOW": 54,
-   "UNSURE": 28,
-   "WATCH FOR BUY": 78,
-   "WATCH FOR SELL": 30
+   "BUY": 38,
+   "SELL NOW": 77,
+   "UNSURE": 32,
+   "WATCH FOR BUY": 113,
+   "WATCH FOR SELL": 43
   },
   "15": {
-   "BUY": 15,
-   "SELL NOW": 54,
-   "UNSURE": 28,
-   "WATCH FOR BUY": 85,
-   "WATCH FOR SELL": 30
+   "BUY": 22,
+   "SELL NOW": 77,
+   "UNSURE": 32,
+   "WATCH FOR BUY": 122,
+   "WATCH FOR SELL": 43
   },
   "20": {
-   "BUY": 10,
-   "SELL NOW": 54,
-   "UNSURE": 28,
-   "WATCH FOR BUY": 87,
-   "WATCH FOR SELL": 30
+   "BUY": 13,
+   "SELL NOW": 77,
+   "UNSURE": 32,
+   "WATCH FOR BUY": 127,
+   "WATCH FOR SELL": 43
   },
   "25": {
-   "BUY": 7,
-   "SELL NOW": 54,
-   "UNSURE": 28,
-   "WATCH FOR BUY": 89,
-   "WATCH FOR SELL": 30
+   "BUY": 9,
+   "SELL NOW": 77,
+   "UNSURE": 32,
+   "WATCH FOR BUY": 130,
+   "WATCH FOR SELL": 43
   }
  },
  "families": [
+  {
+   "count": 62,
+   "name": "Oil, Gas & Energy Services",
+   "slug": "oil-gas-energy-services"
+  },
   {
    "count": 49,
    "name": "Software, Internet & Cybersecurity",
    "slug": "software-internet-cybersecurity"
   },
   {
-   "count": 37,
-   "name": "Oil, Gas & Energy Services",
-   "slug": "oil-gas-energy-services"
-  },
-  {
-   "count": 31,
-   "name": "Aerospace, Defence & Space",
-   "slug": "aerospace-defence-space"
-  },
-  {
-   "count": 29,
+   "count": 35,
    "name": "Power, Utilities, Nuclear & Renewables",
    "slug": "power-utilities-nuclear-renewables"
   },
   {
-   "count": 13,
+   "count": 33,
+   "name": "Aerospace, Defence & Space",
+   "slug": "aerospace-defence-space"
+  },
+  {
+   "count": 20,
+   "name": "Industrials, Machinery & Construction",
+   "slug": "industrials-machinery-construction"
+  },
+  {
+   "count": 15,
    "name": "Semiconductors, Hardware & Data Centres",
    "slug": "semiconductors-hardware-data-centres"
   },
   {
-   "count": 10,
+   "count": 11,
    "name": "Funds, ETFs, Preferreds & Crypto",
    "slug": "funds-etfs-preferreds-crypto"
   },
   {
-   "count": 6,
-   "name": "Industrials, Machinery & Construction",
-   "slug": "industrials-machinery-construction"
+   "count": 9,
+   "name": "Mining, Metals, Chemicals & Agriculture",
+   "slug": "mining-metals-chemicals-agriculture"
   },
   {
    "count": 5,
    "name": "Media, Entertainment & Consumer Services",
    "slug": "media-entertainment-consumer-services"
-  },
-  {
-   "count": 3,
-   "name": "Mining, Metals, Chemicals & Agriculture",
-   "slug": "mining-metals-chemicals-agriculture"
   },
   {
    "count": 2,
@@ -210,6 +210,71 @@ window.DKSJ.meta = {
  ],
  "grouping": "categories-v2",
  "groups": [
+  {
+   "count": 15,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "Diversified Midstream"
+  },
+  {
+   "count": 11,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "Oilfield Services, Equipment & Logistics"
+  },
+  {
+   "count": 9,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "LNG & Gas Carriers"
+  },
+  {
+   "count": 7,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "Appalachian gas E&P"
+  },
+  {
+   "count": 4,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "Drilling & Offshore Services"
+  },
+  {
+   "count": 4,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "Integrated OFS"
+  },
+  {
+   "count": 3,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "Gulf Coast gas E&P"
+  },
+  {
+   "count": 2,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "Drilling & completion equipment"
+  },
+  {
+   "count": 2,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "Mineral & Royalty Interests"
+  },
+  {
+   "count": 2,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "Oilfield Water, Chemicals & Proppants"
+  },
+  {
+   "count": 1,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "Crude & NGL Logistics"
+  },
+  {
+   "count": 1,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "International E&P"
+  },
+  {
+   "count": 1,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "Permian E&P"
+  },
   {
    "count": 12,
    "fam": "Software, Internet & Cybersecurity",
@@ -281,39 +346,54 @@ window.DKSJ.meta = {
    "name": "Social & Community Platforms"
   },
   {
-   "count": 15,
-   "fam": "Oil, Gas & Energy Services",
-   "name": "Diversified Midstream"
+   "count": 8,
+   "fam": "Power, Utilities, Nuclear & Renewables",
+   "name": "Gas Distribution, LDCs & Propane"
   },
   {
-   "count": 9,
-   "fam": "Oil, Gas & Energy Services",
-   "name": "LNG & Gas Carriers"
+   "count": 6,
+   "fam": "Power, Utilities, Nuclear & Renewables",
+   "name": "Nuclear \u2014 Reactors, Enrichment & Fuel"
   },
   {
-   "count": 7,
-   "fam": "Oil, Gas & Energy Services",
-   "name": "Appalachian gas E&P"
+   "count": 4,
+   "fam": "Power, Utilities, Nuclear & Renewables",
+   "name": "Diversified Multi-State Utilities"
+  },
+  {
+   "count": 4,
+   "fam": "Power, Utilities, Nuclear & Renewables",
+   "name": "Merchant Power"
   },
   {
    "count": 3,
-   "fam": "Oil, Gas & Energy Services",
-   "name": "Gulf Coast gas E&P"
+   "fam": "Power, Utilities, Nuclear & Renewables",
+   "name": "Hydrogen, Biofuels, Fuel Cells & Distributed Power"
+  },
+  {
+   "count": 3,
+   "fam": "Power, Utilities, Nuclear & Renewables",
+   "name": "Regulated Utilities"
+  },
+  {
+   "count": 2,
+   "fam": "Power, Utilities, Nuclear & Renewables",
+   "name": "Grid Equipment, Software & Power Distribution"
+  },
+  {
+   "count": 2,
+   "fam": "Power, Utilities, Nuclear & Renewables",
+   "name": "Regulated Utilities \u2014 Regional Groups"
+  },
+  {
+   "count": 2,
+   "fam": "Power, Utilities, Nuclear & Renewables",
+   "name": "Uranium Miners"
   },
   {
    "count": 1,
-   "fam": "Oil, Gas & Energy Services",
-   "name": "Crude & NGL Logistics"
-  },
-  {
-   "count": 1,
-   "fam": "Oil, Gas & Energy Services",
-   "name": "International E&P"
-  },
-  {
-   "count": 1,
-   "fam": "Oil, Gas & Energy Services",
-   "name": "Permian E&P"
+   "fam": "Power, Utilities, Nuclear & Renewables",
+   "name": "Utilities \u2014 West & Mountain"
   },
   {
    "count": 23,
@@ -326,9 +406,14 @@ window.DKSJ.meta = {
    "name": "Defence IT & Mission Services"
   },
   {
-   "count": 1,
+   "count": 2,
    "fam": "Aerospace, Defence & Space",
    "name": "Aerospace & Defence \u2014 Aircraft, Engines & Specialist"
+  },
+  {
+   "count": 1,
+   "fam": "Aerospace, Defence & Space",
+   "name": "Aerospace Components & Propulsion"
   },
   {
    "count": 1,
@@ -346,84 +431,34 @@ window.DKSJ.meta = {
    "name": "Unmanned, Autonomous & eVTOL Systems"
   },
   {
-   "count": 8,
-   "fam": "Power, Utilities, Nuclear & Renewables",
-   "name": "Gas Distribution, LDCs & Propane"
-  },
-  {
-   "count": 6,
-   "fam": "Power, Utilities, Nuclear & Renewables",
-   "name": "Nuclear \u2014 Reactors, Enrichment & Fuel"
-  },
-  {
    "count": 4,
-   "fam": "Power, Utilities, Nuclear & Renewables",
-   "name": "Merchant Power"
+   "fam": "Industrials, Machinery & Construction",
+   "name": "EPC"
   },
   {
    "count": 3,
-   "fam": "Power, Utilities, Nuclear & Renewables",
-   "name": "Diversified Multi-State Utilities"
-  },
-  {
-   "count": 3,
-   "fam": "Power, Utilities, Nuclear & Renewables",
-   "name": "Regulated Utilities"
+   "fam": "Industrials, Machinery & Construction",
+   "name": "Engineering, Construction & Infrastructure Services"
   },
   {
    "count": 2,
-   "fam": "Power, Utilities, Nuclear & Renewables",
-   "name": "Hydrogen, Biofuels, Fuel Cells & Distributed Power"
+   "fam": "Industrials, Machinery & Construction",
+   "name": "Diversified Industrial Components"
   },
   {
    "count": 2,
-   "fam": "Power, Utilities, Nuclear & Renewables",
-   "name": "Regulated Utilities \u2014 Regional Groups"
+   "fam": "Industrials, Machinery & Construction",
+   "name": "Industrial Automation & Motion Control"
+  },
+  {
+   "count": 2,
+   "fam": "Industrials, Machinery & Construction",
+   "name": "Industrial Components, Bearings & Motion"
   },
   {
    "count": 1,
-   "fam": "Power, Utilities, Nuclear & Renewables",
-   "name": "Uranium Miners"
-  },
-  {
-   "count": 6,
-   "fam": "Semiconductors, Hardware & Data Centres",
-   "name": "Processors & Accelerators"
-  },
-  {
-   "count": 4,
-   "fam": "Semiconductors, Hardware & Data Centres",
-   "name": "Hyperscalers & Mega-Cap Platforms"
-  },
-  {
-   "count": 1,
-   "fam": "Semiconductors, Hardware & Data Centres",
-   "name": "AI Interconnect, Optical & Networking Chips"
-  },
-  {
-   "count": 1,
-   "fam": "Semiconductors, Hardware & Data Centres",
-   "name": "Analog & Power Semiconductors"
-  },
-  {
-   "count": 1,
-   "fam": "Semiconductors, Hardware & Data Centres",
-   "name": "Semiconductor Equipment & Materials"
-  },
-  {
-   "count": 5,
-   "fam": "Funds, ETFs, Preferreds & Crypto",
-   "name": "ETFs \u2014 Broad, Thematic & Commodity"
-  },
-  {
-   "count": 4,
-   "fam": "Funds, ETFs, Preferreds & Crypto",
-   "name": "Crypto & Digital Assets"
-  },
-  {
-   "count": 1,
-   "fam": "Funds, ETFs, Preferreds & Crypto",
-   "name": "Nuclear & Uranium ETFs"
+   "fam": "Industrials, Machinery & Construction",
+   "name": "Automation, Electrical & Electronic Components"
   },
   {
    "count": 1,
@@ -448,12 +483,77 @@ window.DKSJ.meta = {
   {
    "count": 1,
    "fam": "Industrials, Machinery & Construction",
-   "name": "Industrial Components, Bearings & Motion"
+   "name": "Power Generation, Engines & Propulsion"
   },
   {
    "count": 1,
    "fam": "Industrials, Machinery & Construction",
-   "name": "Power Generation, Engines & Propulsion"
+   "name": "Pumps, Valves & Filtration"
+  },
+  {
+   "count": 6,
+   "fam": "Semiconductors, Hardware & Data Centres",
+   "name": "Processors & Accelerators"
+  },
+  {
+   "count": 5,
+   "fam": "Semiconductors, Hardware & Data Centres",
+   "name": "Hyperscalers & Mega-Cap Platforms"
+  },
+  {
+   "count": 1,
+   "fam": "Semiconductors, Hardware & Data Centres",
+   "name": "AI Interconnect, Optical & Networking Chips"
+  },
+  {
+   "count": 1,
+   "fam": "Semiconductors, Hardware & Data Centres",
+   "name": "Analog & Power Semiconductors"
+  },
+  {
+   "count": 1,
+   "fam": "Semiconductors, Hardware & Data Centres",
+   "name": "Semiconductor Equipment & Materials"
+  },
+  {
+   "count": 1,
+   "fam": "Semiconductors, Hardware & Data Centres",
+   "name": "Sensors & Specialized"
+  },
+  {
+   "count": 5,
+   "fam": "Funds, ETFs, Preferreds & Crypto",
+   "name": "ETFs \u2014 Broad, Thematic & Commodity"
+  },
+  {
+   "count": 4,
+   "fam": "Funds, ETFs, Preferreds & Crypto",
+   "name": "Crypto & Digital Assets"
+  },
+  {
+   "count": 1,
+   "fam": "Funds, ETFs, Preferreds & Crypto",
+   "name": "Bitcoin Miners"
+  },
+  {
+   "count": 1,
+   "fam": "Funds, ETFs, Preferreds & Crypto",
+   "name": "Nuclear & Uranium ETFs"
+  },
+  {
+   "count": 5,
+   "fam": "Mining, Metals, Chemicals & Agriculture",
+   "name": "Industrial Gases, Petrochemicals & Commodity Chemicals"
+  },
+  {
+   "count": 2,
+   "fam": "Mining, Metals, Chemicals & Agriculture",
+   "name": "Diversified & Polymetallic Miners"
+  },
+  {
+   "count": 2,
+   "fam": "Mining, Metals, Chemicals & Agriculture",
+   "name": "Fertilisers, Crop Inputs & Seed"
   },
   {
    "count": 3,
@@ -469,16 +569,6 @@ window.DKSJ.meta = {
    "count": 1,
    "fam": "Media, Entertainment & Consumer Services",
    "name": "Streaming & Content"
-  },
-  {
-   "count": 2,
-   "fam": "Mining, Metals, Chemicals & Agriculture",
-   "name": "Diversified & Polymetallic Miners"
-  },
-  {
-   "count": 1,
-   "fam": "Mining, Metals, Chemicals & Agriculture",
-   "name": "Industrial Gases, Petrochemicals & Commodity Chemicals"
   },
   {
    "count": 1,
@@ -528,57 +618,57 @@ window.DKSJ.meta = {
   20,
   25
  ],
- "n_categories": 62,
+ "n_categories": 80,
  "n_changed": 0,
- "n_memo": 192,
- "n_memo_pages": 231,
+ "n_memo": 207,
+ "n_memo_pages": 250,
  "net_down": 0,
  "net_up": 0,
  "sectors": [
+  {
+   "count": 62,
+   "name": "Oil, Gas & Energy Services",
+   "slug": "oil-gas-energy-services"
+  },
   {
    "count": 49,
    "name": "Software, Internet & Cybersecurity",
    "slug": "software-internet-cybersecurity"
   },
   {
-   "count": 37,
-   "name": "Oil, Gas & Energy Services",
-   "slug": "oil-gas-energy-services"
-  },
-  {
-   "count": 31,
-   "name": "Aerospace, Defence & Space",
-   "slug": "aerospace-defence-space"
-  },
-  {
-   "count": 29,
+   "count": 35,
    "name": "Power, Utilities, Nuclear & Renewables",
    "slug": "power-utilities-nuclear-renewables"
   },
   {
-   "count": 13,
+   "count": 33,
+   "name": "Aerospace, Defence & Space",
+   "slug": "aerospace-defence-space"
+  },
+  {
+   "count": 20,
+   "name": "Industrials, Machinery & Construction",
+   "slug": "industrials-machinery-construction"
+  },
+  {
+   "count": 15,
    "name": "Semiconductors, Hardware & Data Centres",
    "slug": "semiconductors-hardware-data-centres"
   },
   {
-   "count": 10,
+   "count": 11,
    "name": "Funds, ETFs, Preferreds & Crypto",
    "slug": "funds-etfs-preferreds-crypto"
   },
   {
-   "count": 6,
-   "name": "Industrials, Machinery & Construction",
-   "slug": "industrials-machinery-construction"
+   "count": 9,
+   "name": "Mining, Metals, Chemicals & Agriculture",
+   "slug": "mining-metals-chemicals-agriculture"
   },
   {
    "count": 5,
    "name": "Media, Entertainment & Consumer Services",
    "slug": "media-entertainment-consumer-services"
-  },
-  {
-   "count": 3,
-   "name": "Mining, Metals, Chemicals & Agriculture",
-   "slug": "mining-metals-chemicals-agriculture"
   },
   {
    "count": 2,
@@ -616,5 +706,5 @@ window.DKSJ.meta = {
    "slug": "transport-logistics-autos"
   }
  ],
- "total": 192
+ "total": 248
 };
