@@ -3,7 +3,7 @@
  "files": {
   "data/meta.js": {
    "bytes": 30680,
-   "sha256": "02e082e33ff8558520c4d7f25804bfede4eca52a3bd784b0ef00a8c57dd3fcc4"
+   "sha256": "65b7310b0b72496ec3cc475ee17c4b8b7ccdae54b0690e25409d6222dc3feb25"
   },
   "data/sectors/aerospace-defence-space.js": {
    "bytes": 476879,
@@ -34,8 +34,8 @@
    "sha256": "f39ec038d7e9b21f01abd62dcf55078386af6e83fe6d25dbaa424feff739ae87"
   },
   "data/sectors/industrials-machinery-construction.js": {
-   "bytes": 877927,
-   "sha256": "35388a12114e564b89d58456982d7c7642c48d6f9bbf3f75d60513c421bf8854"
+   "bytes": 890246,
+   "sha256": "1ad102333829678c03cf0cff644bcde7e94f2e2dff6eff98bb66a14a6a25a74c"
   },
   "data/sectors/insurance.js": {
    "bytes": 32840,
@@ -46,12 +46,12 @@
    "sha256": "ba8d0ee185114f57636aaac5fd39f380cdbabbe4fa927583277a1b1d51303054"
   },
   "data/sectors/mining-metals-chemicals-agriculture.js": {
-   "bytes": 391481,
-   "sha256": "00c2cde9a2423d64654192434640c5411597aeaec6e19dd6fde6640ab7fc1dea"
+   "bytes": 432234,
+   "sha256": "e354e14f5e4ca3e3a6fd8209dfc3cb7f765a29c58f50e07a5ef96e46faf4ada7"
   },
   "data/sectors/oil-gas-energy-services.js": {
-   "bytes": 922142,
-   "sha256": "7c5c72a0b7c2e69d7976bc19f439e0dfbb987cdc132bd8fd2b94f0d384e42931"
+   "bytes": 923587,
+   "sha256": "d7070f4b36fc68312e21f07c19f674a63087ed0f4954440959fc8a46465ef2fd"
   },
   "data/sectors/power-utilities-nuclear-renewables.js": {
    "bytes": 933024,
@@ -66,12 +66,12 @@
    "sha256": "a138f857dd1a946f2fd504221ef4e07e4d0f167c9b9df14dab3f8ae359d9341f"
   },
   "data/sectors/semiconductors-hardware-data-centres.js": {
-   "bytes": 1212309,
-   "sha256": "a08d0a05ae65f62ec97a6cdb313e014e31084f107ad0c5b2657b1df4c87fc920"
+   "bytes": 1213618,
+   "sha256": "04f3b81d2f11b7265fb9a539fcddc17c464d50e8142a6438d9df441074e228b0"
   },
   "data/sectors/software-internet-cybersecurity.js": {
-   "bytes": 1055100,
-   "sha256": "d300b69ac75ba0eb6aa75e5e69b58bd20ea695c87dded6dab35bf0e82cdd01ae"
+   "bytes": 1058343,
+   "sha256": "3d24b7fb3ab1c531046534a865900b600a64285fd2fe61e1f6f2f76071c1f789"
   },
   "data/sectors/transport-logistics-autos.js": {
    "bytes": 116160,
