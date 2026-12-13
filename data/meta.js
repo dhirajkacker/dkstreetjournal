@@ -4,44 +4,44 @@ window.DKSJ.meta = {
   {
    "counts": {
     "BUY": 4,
-    "SELL NOW": 48,
+    "SELL NOW": 50,
     "UNSURE": 28,
-    "WATCH FOR BUY": 77,
-    "WATCH FOR SELL": 25
+    "WATCH FOR BUY": 84,
+    "WATCH FOR SELL": 26
    },
    "counts_h": {
     "10": {
      "BUY": 16,
-     "SELL NOW": 48,
+     "SELL NOW": 50,
      "UNSURE": 28,
-     "WATCH FOR BUY": 65,
-     "WATCH FOR SELL": 25
+     "WATCH FOR BUY": 72,
+     "WATCH FOR SELL": 26
     },
     "15": {
      "BUY": 9,
-     "SELL NOW": 48,
+     "SELL NOW": 50,
      "UNSURE": 28,
-     "WATCH FOR BUY": 72,
-     "WATCH FOR SELL": 25
+     "WATCH FOR BUY": 79,
+     "WATCH FOR SELL": 26
     },
     "20": {
      "BUY": 6,
-     "SELL NOW": 48,
+     "SELL NOW": 50,
      "UNSURE": 28,
-     "WATCH FOR BUY": 75,
-     "WATCH FOR SELL": 25
+     "WATCH FOR BUY": 82,
+     "WATCH FOR SELL": 26
     },
     "25": {
      "BUY": 4,
-     "SELL NOW": 48,
+     "SELL NOW": 50,
      "UNSURE": 28,
-     "WATCH FOR BUY": 77,
-     "WATCH FOR SELL": 25
+     "WATCH FOR BUY": 84,
+     "WATCH FOR SELL": 26
     }
    },
    "id": "a4",
-   "n_calls": 182,
-   "n_memos": 182,
+   "n_calls": 192,
+   "n_memos": 192,
    "name": "Claude Duet"
   },
   {
@@ -91,39 +91,39 @@ window.DKSJ.meta = {
  "asOf": "Dec 12, 2026",
  "counts": {
   "BUY": 7,
-  "SELL NOW": 52,
+  "SELL NOW": 54,
   "UNSURE": 28,
-  "WATCH FOR BUY": 82,
-  "WATCH FOR SELL": 29
+  "WATCH FOR BUY": 89,
+  "WATCH FOR SELL": 30
  },
  "counts_h": {
   "10": {
    "BUY": 23,
-   "SELL NOW": 52,
+   "SELL NOW": 54,
    "UNSURE": 28,
-   "WATCH FOR BUY": 71,
-   "WATCH FOR SELL": 29
+   "WATCH FOR BUY": 78,
+   "WATCH FOR SELL": 30
   },
   "15": {
    "BUY": 15,
-   "SELL NOW": 52,
+   "SELL NOW": 54,
    "UNSURE": 28,
-   "WATCH FOR BUY": 78,
-   "WATCH FOR SELL": 29
+   "WATCH FOR BUY": 85,
+   "WATCH FOR SELL": 30
   },
   "20": {
    "BUY": 10,
-   "SELL NOW": 52,
+   "SELL NOW": 54,
    "UNSURE": 28,
-   "WATCH FOR BUY": 80,
-   "WATCH FOR SELL": 29
+   "WATCH FOR BUY": 87,
+   "WATCH FOR SELL": 30
   },
   "25": {
    "BUY": 7,
-   "SELL NOW": 52,
+   "SELL NOW": 54,
    "UNSURE": 28,
-   "WATCH FOR BUY": 82,
-   "WATCH FOR SELL": 29
+   "WATCH FOR BUY": 89,
+   "WATCH FOR SELL": 30
   }
  },
  "families": [
@@ -143,7 +143,7 @@ window.DKSJ.meta = {
    "slug": "aerospace-defence-space"
   },
   {
-   "count": 23,
+   "count": 29,
    "name": "Power, Utilities, Nuclear & Renewables",
    "slug": "power-utilities-nuclear-renewables"
   },
@@ -156,6 +156,11 @@ window.DKSJ.meta = {
    "count": 10,
    "name": "Funds, ETFs, Preferreds & Crypto",
    "slug": "funds-etfs-preferreds-crypto"
+  },
+  {
+   "count": 6,
+   "name": "Industrials, Machinery & Construction",
+   "slug": "industrials-machinery-construction"
   },
   {
    "count": 5,
@@ -171,11 +176,6 @@ window.DKSJ.meta = {
    "count": 2,
    "name": "Capital Markets, Asset Management & Advisory",
    "slug": "capital-markets-asset-management-advisory"
-  },
-  {
-   "count": 2,
-   "name": "Industrials, Machinery & Construction",
-   "slug": "industrials-machinery-construction"
   },
   {
    "count": 2,
@@ -346,12 +346,12 @@ window.DKSJ.meta = {
    "name": "Unmanned, Autonomous & eVTOL Systems"
   },
   {
-   "count": 5,
+   "count": 8,
    "fam": "Power, Utilities, Nuclear & Renewables",
    "name": "Gas Distribution, LDCs & Propane"
   },
   {
-   "count": 5,
+   "count": 6,
    "fam": "Power, Utilities, Nuclear & Renewables",
    "name": "Nuclear \u2014 Reactors, Enrichment & Fuel"
   },
@@ -369,6 +369,11 @@ window.DKSJ.meta = {
    "count": 3,
    "fam": "Power, Utilities, Nuclear & Renewables",
    "name": "Regulated Utilities"
+  },
+  {
+   "count": 2,
+   "fam": "Power, Utilities, Nuclear & Renewables",
+   "name": "Hydrogen, Biofuels, Fuel Cells & Distributed Power"
   },
   {
    "count": 2,
@@ -421,6 +426,36 @@ window.DKSJ.meta = {
    "name": "Nuclear & Uranium ETFs"
   },
   {
+   "count": 1,
+   "fam": "Industrials, Machinery & Construction",
+   "name": "Building Products, Components & Envelope"
+  },
+  {
+   "count": 1,
+   "fam": "Industrials, Machinery & Construction",
+   "name": "Construction, Agricultural & Heavy Equipment"
+  },
+  {
+   "count": 1,
+   "fam": "Industrials, Machinery & Construction",
+   "name": "Diversified Conglomerates & Holding Companies"
+  },
+  {
+   "count": 1,
+   "fam": "Industrials, Machinery & Construction",
+   "name": "Electrical Equipment, Cables & Grid Components"
+  },
+  {
+   "count": 1,
+   "fam": "Industrials, Machinery & Construction",
+   "name": "Industrial Components, Bearings & Motion"
+  },
+  {
+   "count": 1,
+   "fam": "Industrials, Machinery & Construction",
+   "name": "Power Generation, Engines & Propulsion"
+  },
+  {
    "count": 3,
    "fam": "Media, Entertainment & Consumer Services",
    "name": "Marketing/Adtech"
@@ -454,16 +489,6 @@ window.DKSJ.meta = {
    "count": 1,
    "fam": "Capital Markets, Asset Management & Advisory",
    "name": "Professional Information & Advisory"
-  },
-  {
-   "count": 1,
-   "fam": "Industrials, Machinery & Construction",
-   "name": "Building Products, Components & Envelope"
-  },
-  {
-   "count": 1,
-   "fam": "Industrials, Machinery & Construction",
-   "name": "Industrial Components, Bearings & Motion"
   },
   {
    "count": 2,
@@ -503,10 +528,10 @@ window.DKSJ.meta = {
   20,
   25
  ],
- "n_categories": 57,
+ "n_categories": 62,
  "n_changed": 0,
- "n_memo": 182,
- "n_memo_pages": 221,
+ "n_memo": 192,
+ "n_memo_pages": 231,
  "net_down": 0,
  "net_up": 0,
  "sectors": [
@@ -526,7 +551,7 @@ window.DKSJ.meta = {
    "slug": "aerospace-defence-space"
   },
   {
-   "count": 23,
+   "count": 29,
    "name": "Power, Utilities, Nuclear & Renewables",
    "slug": "power-utilities-nuclear-renewables"
   },
@@ -539,6 +564,11 @@ window.DKSJ.meta = {
    "count": 10,
    "name": "Funds, ETFs, Preferreds & Crypto",
    "slug": "funds-etfs-preferreds-crypto"
+  },
+  {
+   "count": 6,
+   "name": "Industrials, Machinery & Construction",
+   "slug": "industrials-machinery-construction"
   },
   {
    "count": 5,
@@ -554,11 +584,6 @@ window.DKSJ.meta = {
    "count": 2,
    "name": "Capital Markets, Asset Management & Advisory",
    "slug": "capital-markets-asset-management-advisory"
-  },
-  {
-   "count": 2,
-   "name": "Industrials, Machinery & Construction",
-   "slug": "industrials-machinery-construction"
   },
   {
    "count": 2,
@@ -591,5 +616,5 @@ window.DKSJ.meta = {
    "slug": "transport-logistics-autos"
   }
  ],
- "total": 182
+ "total": 192
 };
