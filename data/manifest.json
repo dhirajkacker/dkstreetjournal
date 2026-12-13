@@ -2,8 +2,8 @@
  "asOf": "Dec 12, 2026",
  "files": {
   "data/meta.js": {
-   "bytes": 10447,
-   "sha256": "02025b2895db06130a774d714afbef6a7ae2023ed7ae4dc8ffe3df539b698a77"
+   "bytes": 10450,
+   "sha256": "b89a419fdc8e1b4a0676529da5e59a490fc97cddec92154623094c5b74c5750d"
   },
   "data/sectors/aerospace-defence-space.js": {
    "bytes": 59463,
@@ -50,12 +50,12 @@
    "sha256": "a7fcf5f98fc65f236ba9fcbdf9d4ba250b0db0224f0c0b721cfc5eb5c44c6095"
   },
   "data/sectors/semiconductors-hardware-data-centres.js": {
-   "bytes": 119041,
-   "sha256": "cc6f48d0ad9100587670b5c2ee0783a9f6d199dfc3b4f2dd2445a3a1cb276a2d"
+   "bytes": 122392,
+   "sha256": "2eec97f10bfd66a6e54e24ccbfdfbc594bc054528ee55225fe4084c027a1ee7f"
   },
   "data/sectors/software-internet-cybersecurity.js": {
-   "bytes": 270091,
-   "sha256": "62ee253517d9600e6a3a740541b61ac0caf68a490155de344ec74024102ada42"
+   "bytes": 339492,
+   "sha256": "42cbd18ee64d9d875e962c90e245d738b89c8fb444f34f5c56560df166a359a8"
   },
   "data/sectors/transport-logistics-autos.js": {
    "bytes": 9984,

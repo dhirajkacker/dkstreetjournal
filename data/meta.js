@@ -3,45 +3,45 @@ window.DKSJ.meta = {
  "agents": [
   {
    "counts": {
-    "BUY": 1,
-    "SELL NOW": 15,
-    "UNSURE": 8,
-    "WATCH FOR BUY": 10,
-    "WATCH FOR SELL": 2
+    "BUY": 2,
+    "SELL NOW": 23,
+    "UNSURE": 9,
+    "WATCH FOR BUY": 17,
+    "WATCH FOR SELL": 3
    },
    "counts_h": {
     "10": {
-     "BUY": 4,
-     "SELL NOW": 15,
-     "UNSURE": 8,
-     "WATCH FOR BUY": 7,
-     "WATCH FOR SELL": 2
+     "BUY": 6,
+     "SELL NOW": 23,
+     "UNSURE": 9,
+     "WATCH FOR BUY": 13,
+     "WATCH FOR SELL": 3
     },
     "15": {
-     "BUY": 2,
-     "SELL NOW": 15,
-     "UNSURE": 8,
-     "WATCH FOR BUY": 9,
-     "WATCH FOR SELL": 2
+     "BUY": 4,
+     "SELL NOW": 23,
+     "UNSURE": 9,
+     "WATCH FOR BUY": 15,
+     "WATCH FOR SELL": 3
     },
     "20": {
-     "BUY": 2,
-     "SELL NOW": 15,
-     "UNSURE": 8,
-     "WATCH FOR BUY": 9,
-     "WATCH FOR SELL": 2
+     "BUY": 4,
+     "SELL NOW": 23,
+     "UNSURE": 9,
+     "WATCH FOR BUY": 15,
+     "WATCH FOR SELL": 3
     },
     "25": {
-     "BUY": 1,
-     "SELL NOW": 15,
-     "UNSURE": 8,
-     "WATCH FOR BUY": 10,
-     "WATCH FOR SELL": 2
+     "BUY": 2,
+     "SELL NOW": 23,
+     "UNSURE": 9,
+     "WATCH FOR BUY": 17,
+     "WATCH FOR SELL": 3
     }
    },
    "id": "a4",
-   "n_calls": 36,
-   "n_memos": 36,
+   "n_calls": 54,
+   "n_memos": 54,
    "name": "Claude Duet"
   },
   {
@@ -93,7 +93,7 @@ window.DKSJ.meta = {
   "BUY": 5,
   "SELL NOW": 42,
   "UNSURE": 10,
-  "WATCH FOR BUY": 34,
+  "WATCH FOR BUY": 37,
   "WATCH FOR SELL": 10
  },
  "counts_h": {
@@ -101,28 +101,28 @@ window.DKSJ.meta = {
    "BUY": 13,
    "SELL NOW": 42,
    "UNSURE": 10,
-   "WATCH FOR BUY": 27,
+   "WATCH FOR BUY": 32,
    "WATCH FOR SELL": 10
   },
   "15": {
    "BUY": 10,
    "SELL NOW": 42,
    "UNSURE": 10,
-   "WATCH FOR BUY": 31,
+   "WATCH FOR BUY": 35,
    "WATCH FOR SELL": 10
   },
   "20": {
    "BUY": 8,
    "SELL NOW": 42,
    "UNSURE": 10,
-   "WATCH FOR BUY": 33,
+   "WATCH FOR BUY": 35,
    "WATCH FOR SELL": 10
   },
   "25": {
    "BUY": 5,
    "SELL NOW": 42,
    "UNSURE": 10,
-   "WATCH FOR BUY": 34,
+   "WATCH FOR BUY": 37,
    "WATCH FOR SELL": 10
   }
  },
@@ -415,8 +415,8 @@ window.DKSJ.meta = {
  ],
  "n_categories": 41,
  "n_changed": 0,
- "n_memo": 53,
- "n_memo_pages": 75,
+ "n_memo": 58,
+ "n_memo_pages": 93,
  "net_down": 0,
  "net_up": 0,
  "sectors": [
