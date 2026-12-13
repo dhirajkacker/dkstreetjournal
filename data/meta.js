@@ -4,44 +4,44 @@ window.DKSJ.meta = {
   {
    "counts": {
     "BUY": 2,
-    "SELL NOW": 29,
-    "UNSURE": 10,
-    "WATCH FOR BUY": 25,
-    "WATCH FOR SELL": 5
+    "SELL NOW": 36,
+    "UNSURE": 11,
+    "WATCH FOR BUY": 32,
+    "WATCH FOR SELL": 6
    },
    "counts_h": {
     "10": {
      "BUY": 7,
-     "SELL NOW": 29,
-     "UNSURE": 10,
-     "WATCH FOR BUY": 20,
-     "WATCH FOR SELL": 5
+     "SELL NOW": 36,
+     "UNSURE": 11,
+     "WATCH FOR BUY": 27,
+     "WATCH FOR SELL": 6
     },
     "15": {
      "BUY": 5,
-     "SELL NOW": 29,
-     "UNSURE": 10,
-     "WATCH FOR BUY": 22,
-     "WATCH FOR SELL": 5
+     "SELL NOW": 36,
+     "UNSURE": 11,
+     "WATCH FOR BUY": 29,
+     "WATCH FOR SELL": 6
     },
     "20": {
      "BUY": 4,
-     "SELL NOW": 29,
-     "UNSURE": 10,
-     "WATCH FOR BUY": 23,
-     "WATCH FOR SELL": 5
+     "SELL NOW": 36,
+     "UNSURE": 11,
+     "WATCH FOR BUY": 30,
+     "WATCH FOR SELL": 6
     },
     "25": {
      "BUY": 2,
-     "SELL NOW": 29,
-     "UNSURE": 10,
-     "WATCH FOR BUY": 25,
-     "WATCH FOR SELL": 5
+     "SELL NOW": 36,
+     "UNSURE": 11,
+     "WATCH FOR BUY": 32,
+     "WATCH FOR SELL": 6
     }
    },
    "id": "a4",
-   "n_calls": 71,
-   "n_memos": 71,
+   "n_calls": 87,
+   "n_memos": 87,
    "name": "Claude Duet"
   },
   {
@@ -91,44 +91,44 @@ window.DKSJ.meta = {
  "asOf": "Dec 12, 2026",
  "counts": {
   "BUY": 5,
-  "SELL NOW": 44,
-  "UNSURE": 11,
-  "WATCH FOR BUY": 39,
+  "SELL NOW": 46,
+  "UNSURE": 12,
+  "WATCH FOR BUY": 41,
   "WATCH FOR SELL": 11
  },
  "counts_h": {
   "10": {
    "BUY": 14,
-   "SELL NOW": 44,
-   "UNSURE": 11,
-   "WATCH FOR BUY": 34,
+   "SELL NOW": 46,
+   "UNSURE": 12,
+   "WATCH FOR BUY": 36,
    "WATCH FOR SELL": 11
   },
   "15": {
    "BUY": 11,
-   "SELL NOW": 44,
-   "UNSURE": 11,
-   "WATCH FOR BUY": 37,
+   "SELL NOW": 46,
+   "UNSURE": 12,
+   "WATCH FOR BUY": 39,
    "WATCH FOR SELL": 11
   },
   "20": {
    "BUY": 8,
-   "SELL NOW": 44,
-   "UNSURE": 11,
-   "WATCH FOR BUY": 37,
+   "SELL NOW": 46,
+   "UNSURE": 12,
+   "WATCH FOR BUY": 39,
    "WATCH FOR SELL": 11
   },
   "25": {
    "BUY": 5,
-   "SELL NOW": 44,
-   "UNSURE": 11,
-   "WATCH FOR BUY": 39,
+   "SELL NOW": 46,
+   "UNSURE": 12,
+   "WATCH FOR BUY": 41,
    "WATCH FOR SELL": 11
   }
  },
  "families": [
   {
-   "count": 46,
+   "count": 48,
    "name": "Software, Internet & Cybersecurity",
    "slug": "software-internet-cybersecurity"
   },
@@ -171,6 +171,11 @@ window.DKSJ.meta = {
    "count": 2,
    "name": "Industrials, Machinery & Construction",
    "slug": "industrials-machinery-construction"
+  },
+  {
+   "count": 2,
+   "name": "Real Estate & Telecom Infrastructure",
+   "slug": "real-estate-telecom-infrastructure"
   },
   {
    "count": 1,
@@ -226,14 +231,19 @@ window.DKSJ.meta = {
    "name": "Cybersecurity"
   },
   {
-   "count": 2,
+   "count": 3,
    "fam": "Software, Internet & Cybersecurity",
-   "name": "Data Platforms"
+   "name": "Dev Platforms/APIs"
   },
   {
    "count": 2,
    "fam": "Software, Internet & Cybersecurity",
-   "name": "Dev Platforms/APIs"
+   "name": "Cloud Infrastructure & Application Software"
+  },
+  {
+   "count": 2,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Data Platforms"
   },
   {
    "count": 2,
@@ -244,11 +254,6 @@ window.DKSJ.meta = {
    "count": 2,
    "fam": "Software, Internet & Cybersecurity",
    "name": "Vertical SaaS"
-  },
-  {
-   "count": 1,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Cloud Infrastructure & Application Software"
   },
   {
    "count": 1,
@@ -381,6 +386,11 @@ window.DKSJ.meta = {
    "name": "Industrial Components, Bearings & Motion"
   },
   {
+   "count": 2,
+   "fam": "Real Estate & Telecom Infrastructure",
+   "name": "Real Estate Services & Brokerage"
+  },
+  {
    "count": 1,
    "fam": "Banks, Lending & Consumer Credit",
    "name": "Specialty Finance"
@@ -413,15 +423,15 @@ window.DKSJ.meta = {
   20,
   25
  ],
- "n_categories": 41,
+ "n_categories": 42,
  "n_changed": 0,
- "n_memo": 71,
- "n_memo_pages": 110,
+ "n_memo": 87,
+ "n_memo_pages": 126,
  "net_down": 0,
  "net_up": 0,
  "sectors": [
   {
-   "count": 46,
+   "count": 48,
    "name": "Software, Internet & Cybersecurity",
    "slug": "software-internet-cybersecurity"
   },
@@ -466,6 +476,11 @@ window.DKSJ.meta = {
    "slug": "industrials-machinery-construction"
   },
   {
+   "count": 2,
+   "name": "Real Estate & Telecom Infrastructure",
+   "slug": "real-estate-telecom-infrastructure"
+  },
+  {
    "count": 1,
    "name": "Banks, Lending & Consumer Credit",
    "slug": "banks-lending-consumer-credit"
@@ -491,5 +506,5 @@ window.DKSJ.meta = {
    "slug": "transport-logistics-autos"
   }
  ],
- "total": 97
+ "total": 101
 };
