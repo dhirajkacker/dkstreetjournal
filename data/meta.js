@@ -3,45 +3,45 @@ window.DKSJ.meta = {
  "agents": [
   {
    "counts": {
-    "BUY": 3,
+    "BUY": 4,
     "SELL NOW": 48,
-    "UNSURE": 23,
-    "WATCH FOR BUY": 61,
-    "WATCH FOR SELL": 17
+    "UNSURE": 27,
+    "WATCH FOR BUY": 67,
+    "WATCH FOR SELL": 21
    },
    "counts_h": {
     "10": {
-     "BUY": 10,
+     "BUY": 14,
      "SELL NOW": 48,
-     "UNSURE": 23,
-     "WATCH FOR BUY": 54,
-     "WATCH FOR SELL": 17
+     "UNSURE": 27,
+     "WATCH FOR BUY": 57,
+     "WATCH FOR SELL": 21
     },
     "15": {
-     "BUY": 6,
+     "BUY": 8,
      "SELL NOW": 48,
-     "UNSURE": 23,
-     "WATCH FOR BUY": 58,
-     "WATCH FOR SELL": 17
+     "UNSURE": 27,
+     "WATCH FOR BUY": 63,
+     "WATCH FOR SELL": 21
     },
     "20": {
-     "BUY": 5,
+     "BUY": 6,
      "SELL NOW": 48,
-     "UNSURE": 23,
-     "WATCH FOR BUY": 59,
-     "WATCH FOR SELL": 17
+     "UNSURE": 27,
+     "WATCH FOR BUY": 65,
+     "WATCH FOR SELL": 21
     },
     "25": {
-     "BUY": 3,
+     "BUY": 4,
      "SELL NOW": 48,
-     "UNSURE": 23,
-     "WATCH FOR BUY": 61,
-     "WATCH FOR SELL": 17
+     "UNSURE": 27,
+     "WATCH FOR BUY": 67,
+     "WATCH FOR SELL": 21
     }
    },
    "id": "a4",
-   "n_calls": 152,
-   "n_memos": 152,
+   "n_calls": 167,
+   "n_memos": 167,
    "name": "Claude Duet"
   },
   {
@@ -90,40 +90,40 @@ window.DKSJ.meta = {
  ],
  "asOf": "Dec 12, 2026",
  "counts": {
-  "BUY": 6,
+  "BUY": 7,
   "SELL NOW": 52,
-  "UNSURE": 23,
-  "WATCH FOR BUY": 66,
-  "WATCH FOR SELL": 21
+  "UNSURE": 27,
+  "WATCH FOR BUY": 72,
+  "WATCH FOR SELL": 25
  },
  "counts_h": {
   "10": {
-   "BUY": 17,
+   "BUY": 21,
    "SELL NOW": 52,
-   "UNSURE": 23,
-   "WATCH FOR BUY": 60,
-   "WATCH FOR SELL": 21
+   "UNSURE": 27,
+   "WATCH FOR BUY": 63,
+   "WATCH FOR SELL": 25
   },
   "15": {
-   "BUY": 12,
+   "BUY": 14,
    "SELL NOW": 52,
-   "UNSURE": 23,
-   "WATCH FOR BUY": 64,
-   "WATCH FOR SELL": 21
+   "UNSURE": 27,
+   "WATCH FOR BUY": 69,
+   "WATCH FOR SELL": 25
   },
   "20": {
-   "BUY": 9,
+   "BUY": 10,
    "SELL NOW": 52,
-   "UNSURE": 23,
-   "WATCH FOR BUY": 64,
-   "WATCH FOR SELL": 21
+   "UNSURE": 27,
+   "WATCH FOR BUY": 70,
+   "WATCH FOR SELL": 25
   },
   "25": {
-   "BUY": 6,
+   "BUY": 7,
    "SELL NOW": 52,
-   "UNSURE": 23,
-   "WATCH FOR BUY": 66,
-   "WATCH FOR SELL": 21
+   "UNSURE": 27,
+   "WATCH FOR BUY": 72,
+   "WATCH FOR SELL": 25
   }
  },
  "families": [
@@ -133,14 +133,14 @@ window.DKSJ.meta = {
    "slug": "software-internet-cybersecurity"
   },
   {
+   "count": 36,
+   "name": "Oil, Gas & Energy Services",
+   "slug": "oil-gas-energy-services"
+  },
+  {
    "count": 31,
    "name": "Aerospace, Defence & Space",
    "slug": "aerospace-defence-space"
-  },
-  {
-   "count": 24,
-   "name": "Oil, Gas & Energy Services",
-   "slug": "oil-gas-energy-services"
   },
   {
    "count": 13,
@@ -153,7 +153,7 @@ window.DKSJ.meta = {
    "slug": "funds-etfs-preferreds-crypto"
   },
   {
-   "count": 6,
+   "count": 9,
    "name": "Power, Utilities, Nuclear & Renewables",
    "slug": "power-utilities-nuclear-renewables"
   },
@@ -281,6 +281,41 @@ window.DKSJ.meta = {
    "name": "Social & Community Platforms"
   },
   {
+   "count": 14,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "Diversified Midstream"
+  },
+  {
+   "count": 9,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "LNG & Gas Carriers"
+  },
+  {
+   "count": 7,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "Appalachian gas E&P"
+  },
+  {
+   "count": 3,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "Gulf Coast gas E&P"
+  },
+  {
+   "count": 1,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "Crude & NGL Logistics"
+  },
+  {
+   "count": 1,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "International E&P"
+  },
+  {
+   "count": 1,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "Permian E&P"
+  },
+  {
    "count": 23,
    "fam": "Aerospace, Defence & Space",
    "name": "Space, Satellites & Launch"
@@ -309,31 +344,6 @@ window.DKSJ.meta = {
    "count": 1,
    "fam": "Aerospace, Defence & Space",
    "name": "Unmanned, Autonomous & eVTOL Systems"
-  },
-  {
-   "count": 12,
-   "fam": "Oil, Gas & Energy Services",
-   "name": "Diversified Midstream"
-  },
-  {
-   "count": 7,
-   "fam": "Oil, Gas & Energy Services",
-   "name": "Appalachian gas E&P"
-  },
-  {
-   "count": 3,
-   "fam": "Oil, Gas & Energy Services",
-   "name": "Gulf Coast gas E&P"
-  },
-  {
-   "count": 1,
-   "fam": "Oil, Gas & Energy Services",
-   "name": "Crude & NGL Logistics"
-  },
-  {
-   "count": 1,
-   "fam": "Oil, Gas & Energy Services",
-   "name": "Permian E&P"
   },
   {
    "count": 6,
@@ -379,6 +389,11 @@ window.DKSJ.meta = {
    "count": 5,
    "fam": "Power, Utilities, Nuclear & Renewables",
    "name": "Nuclear \u2014 Reactors, Enrichment & Fuel"
+  },
+  {
+   "count": 3,
+   "fam": "Power, Utilities, Nuclear & Renewables",
+   "name": "Merchant Power"
   },
   {
    "count": 1,
@@ -468,10 +483,10 @@ window.DKSJ.meta = {
   20,
   25
  ],
- "n_categories": 50,
+ "n_categories": 53,
  "n_changed": 0,
- "n_memo": 152,
- "n_memo_pages": 191,
+ "n_memo": 167,
+ "n_memo_pages": 206,
  "net_down": 0,
  "net_up": 0,
  "sectors": [
@@ -481,14 +496,14 @@ window.DKSJ.meta = {
    "slug": "software-internet-cybersecurity"
   },
   {
+   "count": 36,
+   "name": "Oil, Gas & Energy Services",
+   "slug": "oil-gas-energy-services"
+  },
+  {
    "count": 31,
    "name": "Aerospace, Defence & Space",
    "slug": "aerospace-defence-space"
-  },
-  {
-   "count": 24,
-   "name": "Oil, Gas & Energy Services",
-   "slug": "oil-gas-energy-services"
   },
   {
    "count": 13,
@@ -501,7 +516,7 @@ window.DKSJ.meta = {
    "slug": "funds-etfs-preferreds-crypto"
   },
   {
-   "count": 6,
+   "count": 9,
    "name": "Power, Utilities, Nuclear & Renewables",
    "slug": "power-utilities-nuclear-renewables"
   },
@@ -556,5 +571,5 @@ window.DKSJ.meta = {
    "slug": "transport-logistics-autos"
   }
  ],
- "total": 152
+ "total": 167
 };
