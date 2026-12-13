@@ -4,44 +4,44 @@ window.DKSJ.meta = {
   {
    "counts": {
     "BUY": 2,
-    "SELL NOW": 41,
-    "UNSURE": 14,
-    "WATCH FOR BUY": 36,
-    "WATCH FOR SELL": 10
+    "SELL NOW": 43,
+    "UNSURE": 18,
+    "WATCH FOR BUY": 44,
+    "WATCH FOR SELL": 13
    },
    "counts_h": {
     "10": {
      "BUY": 7,
-     "SELL NOW": 41,
-     "UNSURE": 14,
-     "WATCH FOR BUY": 31,
-     "WATCH FOR SELL": 10
+     "SELL NOW": 43,
+     "UNSURE": 18,
+     "WATCH FOR BUY": 39,
+     "WATCH FOR SELL": 13
     },
     "15": {
      "BUY": 5,
-     "SELL NOW": 41,
-     "UNSURE": 14,
-     "WATCH FOR BUY": 33,
-     "WATCH FOR SELL": 10
+     "SELL NOW": 43,
+     "UNSURE": 18,
+     "WATCH FOR BUY": 41,
+     "WATCH FOR SELL": 13
     },
     "20": {
      "BUY": 4,
-     "SELL NOW": 41,
-     "UNSURE": 14,
-     "WATCH FOR BUY": 34,
-     "WATCH FOR SELL": 10
+     "SELL NOW": 43,
+     "UNSURE": 18,
+     "WATCH FOR BUY": 42,
+     "WATCH FOR SELL": 13
     },
     "25": {
      "BUY": 2,
-     "SELL NOW": 41,
-     "UNSURE": 14,
-     "WATCH FOR BUY": 36,
-     "WATCH FOR SELL": 10
+     "SELL NOW": 43,
+     "UNSURE": 18,
+     "WATCH FOR BUY": 44,
+     "WATCH FOR SELL": 13
     }
    },
    "id": "a4",
-   "n_calls": 103,
-   "n_memos": 103,
+   "n_calls": 120,
+   "n_memos": 120,
    "name": "Claude Duet"
   },
   {
@@ -91,39 +91,39 @@ window.DKSJ.meta = {
  "asOf": "Dec 12, 2026",
  "counts": {
   "BUY": 5,
-  "SELL NOW": 48,
-  "UNSURE": 14,
-  "WATCH FOR BUY": 43,
-  "WATCH FOR SELL": 14
+  "SELL NOW": 49,
+  "UNSURE": 18,
+  "WATCH FOR BUY": 49,
+  "WATCH FOR SELL": 17
  },
  "counts_h": {
   "10": {
    "BUY": 14,
-   "SELL NOW": 48,
-   "UNSURE": 14,
-   "WATCH FOR BUY": 38,
-   "WATCH FOR SELL": 14
+   "SELL NOW": 49,
+   "UNSURE": 18,
+   "WATCH FOR BUY": 45,
+   "WATCH FOR SELL": 17
   },
   "15": {
    "BUY": 11,
-   "SELL NOW": 48,
-   "UNSURE": 14,
-   "WATCH FOR BUY": 41,
-   "WATCH FOR SELL": 14
+   "SELL NOW": 49,
+   "UNSURE": 18,
+   "WATCH FOR BUY": 47,
+   "WATCH FOR SELL": 17
   },
   "20": {
    "BUY": 8,
-   "SELL NOW": 48,
-   "UNSURE": 14,
-   "WATCH FOR BUY": 41,
-   "WATCH FOR SELL": 14
+   "SELL NOW": 49,
+   "UNSURE": 18,
+   "WATCH FOR BUY": 47,
+   "WATCH FOR SELL": 17
   },
   "25": {
    "BUY": 5,
-   "SELL NOW": 48,
-   "UNSURE": 14,
-   "WATCH FOR BUY": 43,
-   "WATCH FOR SELL": 14
+   "SELL NOW": 49,
+   "UNSURE": 18,
+   "WATCH FOR BUY": 49,
+   "WATCH FOR SELL": 17
   }
  },
  "families": [
@@ -133,12 +133,12 @@ window.DKSJ.meta = {
    "slug": "software-internet-cybersecurity"
   },
   {
-   "count": 17,
+   "count": 29,
    "name": "Aerospace, Defence & Space",
    "slug": "aerospace-defence-space"
   },
   {
-   "count": 12,
+   "count": 13,
    "name": "Semiconductors, Hardware & Data Centres",
    "slug": "semiconductors-hardware-data-centres"
   },
@@ -276,19 +276,19 @@ window.DKSJ.meta = {
    "name": "Social & Community Platforms"
   },
   {
-   "count": 13,
+   "count": 21,
    "fam": "Aerospace, Defence & Space",
    "name": "Space, Satellites & Launch"
+  },
+  {
+   "count": 4,
+   "fam": "Aerospace, Defence & Space",
+   "name": "Defence IT & Mission Services"
   },
   {
    "count": 1,
    "fam": "Aerospace, Defence & Space",
    "name": "Aerospace & Defence \u2014 Aircraft, Engines & Specialist"
-  },
-  {
-   "count": 1,
-   "fam": "Aerospace, Defence & Space",
-   "name": "Defence IT & Mission Services"
   },
   {
    "count": 1,
@@ -299,6 +299,11 @@ window.DKSJ.meta = {
    "count": 1,
    "fam": "Aerospace, Defence & Space",
    "name": "Integrated Defense Contractors"
+  },
+  {
+   "count": 1,
+   "fam": "Aerospace, Defence & Space",
+   "name": "Unmanned, Autonomous & eVTOL Systems"
   },
   {
    "count": 6,
@@ -314,6 +319,11 @@ window.DKSJ.meta = {
    "count": 1,
    "fam": "Semiconductors, Hardware & Data Centres",
    "name": "AI Interconnect, Optical & Networking Chips"
+  },
+  {
+   "count": 1,
+   "fam": "Semiconductors, Hardware & Data Centres",
+   "name": "Analog & Power Semiconductors"
   },
   {
    "count": 1,
@@ -428,10 +438,10 @@ window.DKSJ.meta = {
   20,
   25
  ],
- "n_categories": 43,
+ "n_categories": 45,
  "n_changed": 0,
- "n_memo": 103,
- "n_memo_pages": 142,
+ "n_memo": 120,
+ "n_memo_pages": 159,
  "net_down": 0,
  "net_up": 0,
  "sectors": [
@@ -441,12 +451,12 @@ window.DKSJ.meta = {
    "slug": "software-internet-cybersecurity"
   },
   {
-   "count": 17,
+   "count": 29,
    "name": "Aerospace, Defence & Space",
    "slug": "aerospace-defence-space"
   },
   {
-   "count": 12,
+   "count": 13,
    "name": "Semiconductors, Hardware & Data Centres",
    "slug": "semiconductors-hardware-data-centres"
   },
@@ -511,5 +521,5 @@ window.DKSJ.meta = {
    "slug": "transport-logistics-autos"
   }
  ],
- "total": 109
+ "total": 122
 };
