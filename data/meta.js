@@ -5,43 +5,43 @@ window.DKSJ.meta = {
    "counts": {
     "BUY": 4,
     "SELL NOW": 48,
-    "UNSURE": 27,
-    "WATCH FOR BUY": 67,
-    "WATCH FOR SELL": 21
+    "UNSURE": 28,
+    "WATCH FOR BUY": 77,
+    "WATCH FOR SELL": 25
    },
    "counts_h": {
     "10": {
-     "BUY": 14,
+     "BUY": 16,
      "SELL NOW": 48,
-     "UNSURE": 27,
-     "WATCH FOR BUY": 57,
-     "WATCH FOR SELL": 21
+     "UNSURE": 28,
+     "WATCH FOR BUY": 65,
+     "WATCH FOR SELL": 25
     },
     "15": {
-     "BUY": 8,
+     "BUY": 9,
      "SELL NOW": 48,
-     "UNSURE": 27,
-     "WATCH FOR BUY": 63,
-     "WATCH FOR SELL": 21
+     "UNSURE": 28,
+     "WATCH FOR BUY": 72,
+     "WATCH FOR SELL": 25
     },
     "20": {
      "BUY": 6,
      "SELL NOW": 48,
-     "UNSURE": 27,
-     "WATCH FOR BUY": 65,
-     "WATCH FOR SELL": 21
+     "UNSURE": 28,
+     "WATCH FOR BUY": 75,
+     "WATCH FOR SELL": 25
     },
     "25": {
      "BUY": 4,
      "SELL NOW": 48,
-     "UNSURE": 27,
-     "WATCH FOR BUY": 67,
-     "WATCH FOR SELL": 21
+     "UNSURE": 28,
+     "WATCH FOR BUY": 77,
+     "WATCH FOR SELL": 25
     }
    },
    "id": "a4",
-   "n_calls": 167,
-   "n_memos": 167,
+   "n_calls": 182,
+   "n_memos": 182,
    "name": "Claude Duet"
   },
   {
@@ -92,38 +92,38 @@ window.DKSJ.meta = {
  "counts": {
   "BUY": 7,
   "SELL NOW": 52,
-  "UNSURE": 27,
-  "WATCH FOR BUY": 72,
-  "WATCH FOR SELL": 25
+  "UNSURE": 28,
+  "WATCH FOR BUY": 82,
+  "WATCH FOR SELL": 29
  },
  "counts_h": {
   "10": {
-   "BUY": 21,
+   "BUY": 23,
    "SELL NOW": 52,
-   "UNSURE": 27,
-   "WATCH FOR BUY": 63,
-   "WATCH FOR SELL": 25
+   "UNSURE": 28,
+   "WATCH FOR BUY": 71,
+   "WATCH FOR SELL": 29
   },
   "15": {
-   "BUY": 14,
+   "BUY": 15,
    "SELL NOW": 52,
-   "UNSURE": 27,
-   "WATCH FOR BUY": 69,
-   "WATCH FOR SELL": 25
+   "UNSURE": 28,
+   "WATCH FOR BUY": 78,
+   "WATCH FOR SELL": 29
   },
   "20": {
    "BUY": 10,
    "SELL NOW": 52,
-   "UNSURE": 27,
-   "WATCH FOR BUY": 70,
-   "WATCH FOR SELL": 25
+   "UNSURE": 28,
+   "WATCH FOR BUY": 80,
+   "WATCH FOR SELL": 29
   },
   "25": {
    "BUY": 7,
    "SELL NOW": 52,
-   "UNSURE": 27,
-   "WATCH FOR BUY": 72,
-   "WATCH FOR SELL": 25
+   "UNSURE": 28,
+   "WATCH FOR BUY": 82,
+   "WATCH FOR SELL": 29
   }
  },
  "families": [
@@ -133,7 +133,7 @@ window.DKSJ.meta = {
    "slug": "software-internet-cybersecurity"
   },
   {
-   "count": 36,
+   "count": 37,
    "name": "Oil, Gas & Energy Services",
    "slug": "oil-gas-energy-services"
   },
@@ -141,6 +141,11 @@ window.DKSJ.meta = {
    "count": 31,
    "name": "Aerospace, Defence & Space",
    "slug": "aerospace-defence-space"
+  },
+  {
+   "count": 23,
+   "name": "Power, Utilities, Nuclear & Renewables",
+   "slug": "power-utilities-nuclear-renewables"
   },
   {
    "count": 13,
@@ -151,11 +156,6 @@ window.DKSJ.meta = {
    "count": 10,
    "name": "Funds, ETFs, Preferreds & Crypto",
    "slug": "funds-etfs-preferreds-crypto"
-  },
-  {
-   "count": 9,
-   "name": "Power, Utilities, Nuclear & Renewables",
-   "slug": "power-utilities-nuclear-renewables"
   },
   {
    "count": 5,
@@ -281,7 +281,7 @@ window.DKSJ.meta = {
    "name": "Social & Community Platforms"
   },
   {
-   "count": 14,
+   "count": 15,
    "fam": "Oil, Gas & Energy Services",
    "name": "Diversified Midstream"
   },
@@ -346,6 +346,41 @@ window.DKSJ.meta = {
    "name": "Unmanned, Autonomous & eVTOL Systems"
   },
   {
+   "count": 5,
+   "fam": "Power, Utilities, Nuclear & Renewables",
+   "name": "Gas Distribution, LDCs & Propane"
+  },
+  {
+   "count": 5,
+   "fam": "Power, Utilities, Nuclear & Renewables",
+   "name": "Nuclear \u2014 Reactors, Enrichment & Fuel"
+  },
+  {
+   "count": 4,
+   "fam": "Power, Utilities, Nuclear & Renewables",
+   "name": "Merchant Power"
+  },
+  {
+   "count": 3,
+   "fam": "Power, Utilities, Nuclear & Renewables",
+   "name": "Diversified Multi-State Utilities"
+  },
+  {
+   "count": 3,
+   "fam": "Power, Utilities, Nuclear & Renewables",
+   "name": "Regulated Utilities"
+  },
+  {
+   "count": 2,
+   "fam": "Power, Utilities, Nuclear & Renewables",
+   "name": "Regulated Utilities \u2014 Regional Groups"
+  },
+  {
+   "count": 1,
+   "fam": "Power, Utilities, Nuclear & Renewables",
+   "name": "Uranium Miners"
+  },
+  {
    "count": 6,
    "fam": "Semiconductors, Hardware & Data Centres",
    "name": "Processors & Accelerators"
@@ -384,21 +419,6 @@ window.DKSJ.meta = {
    "count": 1,
    "fam": "Funds, ETFs, Preferreds & Crypto",
    "name": "Nuclear & Uranium ETFs"
-  },
-  {
-   "count": 5,
-   "fam": "Power, Utilities, Nuclear & Renewables",
-   "name": "Nuclear \u2014 Reactors, Enrichment & Fuel"
-  },
-  {
-   "count": 3,
-   "fam": "Power, Utilities, Nuclear & Renewables",
-   "name": "Merchant Power"
-  },
-  {
-   "count": 1,
-   "fam": "Power, Utilities, Nuclear & Renewables",
-   "name": "Uranium Miners"
   },
   {
    "count": 3,
@@ -483,10 +503,10 @@ window.DKSJ.meta = {
   20,
   25
  ],
- "n_categories": 53,
+ "n_categories": 57,
  "n_changed": 0,
- "n_memo": 167,
- "n_memo_pages": 206,
+ "n_memo": 182,
+ "n_memo_pages": 221,
  "net_down": 0,
  "net_up": 0,
  "sectors": [
@@ -496,7 +516,7 @@ window.DKSJ.meta = {
    "slug": "software-internet-cybersecurity"
   },
   {
-   "count": 36,
+   "count": 37,
    "name": "Oil, Gas & Energy Services",
    "slug": "oil-gas-energy-services"
   },
@@ -504,6 +524,11 @@ window.DKSJ.meta = {
    "count": 31,
    "name": "Aerospace, Defence & Space",
    "slug": "aerospace-defence-space"
+  },
+  {
+   "count": 23,
+   "name": "Power, Utilities, Nuclear & Renewables",
+   "slug": "power-utilities-nuclear-renewables"
   },
   {
    "count": 13,
@@ -514,11 +539,6 @@ window.DKSJ.meta = {
    "count": 10,
    "name": "Funds, ETFs, Preferreds & Crypto",
    "slug": "funds-etfs-preferreds-crypto"
-  },
-  {
-   "count": 9,
-   "name": "Power, Utilities, Nuclear & Renewables",
-   "slug": "power-utilities-nuclear-renewables"
   },
   {
    "count": 5,
@@ -571,5 +591,5 @@ window.DKSJ.meta = {
    "slug": "transport-logistics-autos"
   }
  ],
- "total": 167
+ "total": 182
 };
