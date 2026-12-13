@@ -4,44 +4,44 @@ window.DKSJ.meta = {
   {
    "counts": {
     "BUY": 2,
-    "SELL NOW": 36,
-    "UNSURE": 11,
-    "WATCH FOR BUY": 32,
-    "WATCH FOR SELL": 6
+    "SELL NOW": 41,
+    "UNSURE": 14,
+    "WATCH FOR BUY": 36,
+    "WATCH FOR SELL": 10
    },
    "counts_h": {
     "10": {
      "BUY": 7,
-     "SELL NOW": 36,
-     "UNSURE": 11,
-     "WATCH FOR BUY": 27,
-     "WATCH FOR SELL": 6
+     "SELL NOW": 41,
+     "UNSURE": 14,
+     "WATCH FOR BUY": 31,
+     "WATCH FOR SELL": 10
     },
     "15": {
      "BUY": 5,
-     "SELL NOW": 36,
-     "UNSURE": 11,
-     "WATCH FOR BUY": 29,
-     "WATCH FOR SELL": 6
+     "SELL NOW": 41,
+     "UNSURE": 14,
+     "WATCH FOR BUY": 33,
+     "WATCH FOR SELL": 10
     },
     "20": {
      "BUY": 4,
-     "SELL NOW": 36,
-     "UNSURE": 11,
-     "WATCH FOR BUY": 30,
-     "WATCH FOR SELL": 6
+     "SELL NOW": 41,
+     "UNSURE": 14,
+     "WATCH FOR BUY": 34,
+     "WATCH FOR SELL": 10
     },
     "25": {
      "BUY": 2,
-     "SELL NOW": 36,
-     "UNSURE": 11,
-     "WATCH FOR BUY": 32,
-     "WATCH FOR SELL": 6
+     "SELL NOW": 41,
+     "UNSURE": 14,
+     "WATCH FOR BUY": 36,
+     "WATCH FOR SELL": 10
     }
    },
    "id": "a4",
-   "n_calls": 87,
-   "n_memos": 87,
+   "n_calls": 103,
+   "n_memos": 103,
    "name": "Claude Duet"
   },
   {
@@ -91,39 +91,39 @@ window.DKSJ.meta = {
  "asOf": "Dec 12, 2026",
  "counts": {
   "BUY": 5,
-  "SELL NOW": 46,
-  "UNSURE": 12,
-  "WATCH FOR BUY": 41,
-  "WATCH FOR SELL": 11
+  "SELL NOW": 48,
+  "UNSURE": 14,
+  "WATCH FOR BUY": 43,
+  "WATCH FOR SELL": 14
  },
  "counts_h": {
   "10": {
    "BUY": 14,
-   "SELL NOW": 46,
-   "UNSURE": 12,
-   "WATCH FOR BUY": 36,
-   "WATCH FOR SELL": 11
+   "SELL NOW": 48,
+   "UNSURE": 14,
+   "WATCH FOR BUY": 38,
+   "WATCH FOR SELL": 14
   },
   "15": {
    "BUY": 11,
-   "SELL NOW": 46,
-   "UNSURE": 12,
-   "WATCH FOR BUY": 39,
-   "WATCH FOR SELL": 11
+   "SELL NOW": 48,
+   "UNSURE": 14,
+   "WATCH FOR BUY": 41,
+   "WATCH FOR SELL": 14
   },
   "20": {
    "BUY": 8,
-   "SELL NOW": 46,
-   "UNSURE": 12,
-   "WATCH FOR BUY": 39,
-   "WATCH FOR SELL": 11
+   "SELL NOW": 48,
+   "UNSURE": 14,
+   "WATCH FOR BUY": 41,
+   "WATCH FOR SELL": 14
   },
   "25": {
    "BUY": 5,
-   "SELL NOW": 46,
-   "UNSURE": 12,
-   "WATCH FOR BUY": 41,
-   "WATCH FOR SELL": 11
+   "SELL NOW": 48,
+   "UNSURE": 14,
+   "WATCH FOR BUY": 43,
+   "WATCH FOR SELL": 14
   }
  },
  "families": [
@@ -133,14 +133,14 @@ window.DKSJ.meta = {
    "slug": "software-internet-cybersecurity"
   },
   {
+   "count": 17,
+   "name": "Aerospace, Defence & Space",
+   "slug": "aerospace-defence-space"
+  },
+  {
    "count": 12,
    "name": "Semiconductors, Hardware & Data Centres",
    "slug": "semiconductors-hardware-data-centres"
-  },
-  {
-   "count": 10,
-   "name": "Aerospace, Defence & Space",
-   "slug": "aerospace-defence-space"
   },
   {
    "count": 7,
@@ -153,7 +153,7 @@ window.DKSJ.meta = {
    "slug": "power-utilities-nuclear-renewables"
   },
   {
-   "count": 4,
+   "count": 5,
    "name": "Media, Entertainment & Consumer Services",
    "slug": "media-entertainment-consumer-services"
   },
@@ -276,27 +276,7 @@ window.DKSJ.meta = {
    "name": "Social & Community Platforms"
   },
   {
-   "count": 6,
-   "fam": "Semiconductors, Hardware & Data Centres",
-   "name": "Processors & Accelerators"
-  },
-  {
-   "count": 4,
-   "fam": "Semiconductors, Hardware & Data Centres",
-   "name": "Hyperscalers & Mega-Cap Platforms"
-  },
-  {
-   "count": 1,
-   "fam": "Semiconductors, Hardware & Data Centres",
-   "name": "AI Interconnect, Optical & Networking Chips"
-  },
-  {
-   "count": 1,
-   "fam": "Semiconductors, Hardware & Data Centres",
-   "name": "Semiconductor Equipment & Materials"
-  },
-  {
-   "count": 6,
+   "count": 13,
    "fam": "Aerospace, Defence & Space",
    "name": "Space, Satellites & Launch"
   },
@@ -319,6 +299,26 @@ window.DKSJ.meta = {
    "count": 1,
    "fam": "Aerospace, Defence & Space",
    "name": "Integrated Defense Contractors"
+  },
+  {
+   "count": 6,
+   "fam": "Semiconductors, Hardware & Data Centres",
+   "name": "Processors & Accelerators"
+  },
+  {
+   "count": 4,
+   "fam": "Semiconductors, Hardware & Data Centres",
+   "name": "Hyperscalers & Mega-Cap Platforms"
+  },
+  {
+   "count": 1,
+   "fam": "Semiconductors, Hardware & Data Centres",
+   "name": "AI Interconnect, Optical & Networking Chips"
+  },
+  {
+   "count": 1,
+   "fam": "Semiconductors, Hardware & Data Centres",
+   "name": "Semiconductor Equipment & Materials"
   },
   {
    "count": 4,
@@ -354,6 +354,11 @@ window.DKSJ.meta = {
    "count": 1,
    "fam": "Media, Entertainment & Consumer Services",
    "name": "Education & Training Services"
+  },
+  {
+   "count": 1,
+   "fam": "Media, Entertainment & Consumer Services",
+   "name": "Streaming & Content"
   },
   {
    "count": 2,
@@ -423,10 +428,10 @@ window.DKSJ.meta = {
   20,
   25
  ],
- "n_categories": 42,
+ "n_categories": 43,
  "n_changed": 0,
- "n_memo": 87,
- "n_memo_pages": 126,
+ "n_memo": 103,
+ "n_memo_pages": 142,
  "net_down": 0,
  "net_up": 0,
  "sectors": [
@@ -436,14 +441,14 @@ window.DKSJ.meta = {
    "slug": "software-internet-cybersecurity"
   },
   {
+   "count": 17,
+   "name": "Aerospace, Defence & Space",
+   "slug": "aerospace-defence-space"
+  },
+  {
    "count": 12,
    "name": "Semiconductors, Hardware & Data Centres",
    "slug": "semiconductors-hardware-data-centres"
-  },
-  {
-   "count": 10,
-   "name": "Aerospace, Defence & Space",
-   "slug": "aerospace-defence-space"
   },
   {
    "count": 7,
@@ -456,7 +461,7 @@ window.DKSJ.meta = {
    "slug": "power-utilities-nuclear-renewables"
   },
   {
-   "count": 4,
+   "count": 5,
    "name": "Media, Entertainment & Consumer Services",
    "slug": "media-entertainment-consumer-services"
   },
@@ -506,5 +511,5 @@ window.DKSJ.meta = {
    "slug": "transport-logistics-autos"
   }
  ],
- "total": 101
+ "total": 109
 };
