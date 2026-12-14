@@ -41,7 +41,7 @@ window.DKSJ.meta = {
    },
    "id": "a1",
    "n_calls": 3184,
-   "n_memos": 23,
+   "n_memos": 35,
    "name": "Muse"
   },
   {
@@ -84,7 +84,7 @@ window.DKSJ.meta = {
    },
    "id": "a4",
    "n_calls": 3187,
-   "n_memos": 17,
+   "n_memos": 29,
    "name": "Claude Duet"
   },
   {
@@ -133,44 +133,44 @@ window.DKSJ.meta = {
   {
    "counts": {
     "BUY": 1,
-    "SELL NOW": 1,
-    "UNSURE": 0,
-    "WATCH FOR BUY": 42,
-    "WATCH FOR SELL": 1
+    "SELL NOW": 6,
+    "UNSURE": 1,
+    "WATCH FOR BUY": 44,
+    "WATCH FOR SELL": 2
    },
    "counts_h": {
     "10": {
      "BUY": 1,
-     "SELL NOW": 1,
-     "UNSURE": 0,
-     "WATCH FOR BUY": 42,
-     "WATCH FOR SELL": 1
+     "SELL NOW": 6,
+     "UNSURE": 1,
+     "WATCH FOR BUY": 44,
+     "WATCH FOR SELL": 2
     },
     "15": {
      "BUY": 1,
-     "SELL NOW": 1,
-     "UNSURE": 0,
-     "WATCH FOR BUY": 42,
-     "WATCH FOR SELL": 1
+     "SELL NOW": 6,
+     "UNSURE": 1,
+     "WATCH FOR BUY": 44,
+     "WATCH FOR SELL": 2
     },
     "20": {
      "BUY": 1,
-     "SELL NOW": 1,
-     "UNSURE": 0,
-     "WATCH FOR BUY": 42,
-     "WATCH FOR SELL": 1
+     "SELL NOW": 6,
+     "UNSURE": 1,
+     "WATCH FOR BUY": 44,
+     "WATCH FOR SELL": 2
     },
     "25": {
      "BUY": 1,
-     "SELL NOW": 1,
-     "UNSURE": 0,
-     "WATCH FOR BUY": 42,
-     "WATCH FOR SELL": 1
+     "SELL NOW": 6,
+     "UNSURE": 1,
+     "WATCH FOR BUY": 44,
+     "WATCH FOR SELL": 2
     }
    },
    "id": "a9",
-   "n_calls": 45,
-   "n_memos": 45,
+   "n_calls": 54,
+   "n_memos": 54,
    "name": "Grok"
   }
  ],
@@ -1711,8 +1711,8 @@ window.DKSJ.meta = {
  ],
  "n_categories": 279,
  "n_changed": 6,
- "n_memo": 66,
- "n_memo_pages": 89,
+ "n_memo": 72,
+ "n_memo_pages": 122,
  "net_down": 0,
  "net_up": 0,
  "sectors": [

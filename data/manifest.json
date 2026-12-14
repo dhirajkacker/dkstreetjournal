@@ -2,8 +2,8 @@
  "asOf": "Dec 13, 2026",
  "files": {
   "data/meta.js": {
-   "bytes": 40618,
-   "sha256": "c5eb994585734d60fc0cb8c467a91b5331e671de68d7fa18b332fd8e19b3d5de"
+   "bytes": 40619,
+   "sha256": "83441e354cb392bf32fc3da19cecd0fbfa7b86a40f2a1cf4e5f6707aa0810b32"
   },
   "data/sectors/aerospace-defence-space.js": {
    "bytes": 562028,
@@ -26,8 +26,8 @@
    "sha256": "a89b766a2a260fa082073da2cb1dc8aa09236e9faf8e9221ba9020632be9ce47"
   },
   "data/sectors/funds-etfs-preferreds-crypto.js": {
-   "bytes": 980328,
-   "sha256": "b711ed45df51ae2ad27e7b1134ab4d55e93a0df8cdc7d442b349cfc69c936d3c"
+   "bytes": 989037,
+   "sha256": "4d946a00111c806060a45d9bb3f2a014e85edf11057da29cfddf5ee3bebb0781"
   },
   "data/sectors/healthcare-services-devices-tools.js": {
    "bytes": 1263713,
@@ -54,8 +54,8 @@
    "sha256": "894e005b6eae233227b8e96c04bac0799c5dfef00db143d80dddfef58fbf123f"
   },
   "data/sectors/power-utilities-nuclear-renewables.js": {
-   "bytes": 1240954,
-   "sha256": "0c8e526d2dfad7cd0a7e2caf724f0cc3ea4ab6bef768d0aa859bed98fa583a95"
+   "bytes": 1245548,
+   "sha256": "efede0691f454197ea87554e9f76644abebc7e72ba8024931042558ee8098bfe"
   },
   "data/sectors/real-estate-telecom-infrastructure.js": {
    "bytes": 1111634,
@@ -70,8 +70,8 @@
    "sha256": "5b121496b91631ea71207f5410d8bdd826b742389862cabe37b76520cd59b062"
   },
   "data/sectors/software-internet-cybersecurity.js": {
-   "bytes": 1888825,
-   "sha256": "4f4205d4e9d8bcf64a92983b8d62c15a88a246993da6e0481f3e3a52d26ca37d"
+   "bytes": 1916428,
+   "sha256": "f3cd5f0076191179db7b770826c520186b1309bb8c713a7cb30df13f174cfb4f"
   },
   "data/sectors/transport-logistics-autos.js": {
    "bytes": 948823,
