@@ -23,7 +23,9 @@ const MULTI = DATA.agents.length > 1;
 const AGENT_NAME = {}; DATA.agents.forEach(a => AGENT_NAME[a.id] = a.name);
 const state = { calls: new Set(), changed: false, memo: false, sector: "All",
                 conv: "All", sort: "ret", q: "", open: {}, more: {}, sel: null,
-                agent: "all", hurdle: DATA.hurdle_default };
+                agents: new Set(), band: "any", hurdle: DATA.hurdle_default,
+                mode: "cat", gated: false, held: false,
+                starred: false, onlyTrend: false, minCap: 0, limit: 100 };
 const GROUP_NOUN = (DATA.families && DATA.families.length) ? "category" : "sector";
 
 const $ = id => document.getElementById(id);
@@ -39,11 +41,33 @@ const cap1 = s => s ? s.charAt(0).toUpperCase() + s.slice(1) : "";
 // matches when ANY agent holds that call.
 function viewsOf(c){ return c.views || []; }
 function viewFor(c, agent){ return viewsOf(c).find(v => v.agent === agent) || null; }
+// The reader may pick any set of agents (none picked = all agents). The
+// row is then re-stated from the picked agents' views alone: their median
+// call (an even split goes to the more recent view, as the server's
+// `headline`), and a call filter matches when ANY picked agent holds it.
+// One agent picked is exactly the old single-agent ledger.
+function allAgents(){ return state.agents.size === 0; }
+function oneAgent(){ return state.agents.size === 1 ? Array.from(state.agents)[0] : null; }
+function medianView(vs){
+  const ranks = vs.map(v => v.r).sort((a, b) => a - b), n = ranks.length;
+  const when = v => Date.parse(v.asof) || 0;
+  let target;
+  if (n % 2) target = ranks[(n - 1) / 2];
+  else {
+    const lo = ranks[n / 2 - 1], hi = ranks[n / 2];
+    target = lo === hi ? lo : vs.filter(v => v.r === lo || v.r === hi)
+      .reduce((a, b) => when(b) > when(a) ? b : a).r;
+  }
+  const pick = vs.filter(v => v.r === target);
+  return pick.reduce((a, b) => when(b) > when(a) ? b : a);
+}
 function asAgent(c){
-  if (state.agent === "all") return c;
-  const v = viewFor(c, state.agent);
-  if (!v) return null;
-  return Object.assign({}, c, v, {views: c.views});
+  if (allAgents()) return c;
+  const vs = viewsOf(c).filter(v => state.agents.has(v.agent));
+  if (!vs.length) return null;
+  const head = medianView(vs), ranks = vs.map(v => v.r);
+  return Object.assign({}, c, head, {views: vs, hz: c.hz,
+    cons: {n: vs.length, split: Math.max.apply(null, ranks) - Math.min.apply(null, ranks) >= 2}});
 }
 // ---- the hurdle ladder ------------------------------------------------
 // When an agent sends its call at each hurdle (10/15/20/25% a year), rows
@@ -83,15 +107,18 @@ function atHurdle(c){
 }
 function companiesNow(){
   const base = LADDER ? DATA.companies.map(atHurdle) : DATA.companies;
-  if (state.agent === "all") return base;
+  if (allAgents()) return base;
   return base.map(asAgent).filter(Boolean);
 }
 function countsNow(){
   const h = LADDER ? String(state.hurdle) : null;
-  if (state.agent === "all") return h && DATA.counts_h && DATA.counts_h[h] ? DATA.counts_h[h] : DATA.counts;
-  const a = DATA.agents.find(x => x.id === state.agent);
-  if (!a) return DATA.counts;
-  return h && a.counts_h && a.counts_h[h] ? a.counts_h[h] : a.counts;
+  if (allAgents()) return h && DATA.counts_h && DATA.counts_h[h] ? DATA.counts_h[h] : DATA.counts;
+  const one = oneAgent(), a = one && DATA.agents.find(x => x.id === one);
+  if (a) return h && a.counts_h && a.counts_h[h] ? a.counts_h[h] : a.counts;
+  // Several agents: a company counts under every call one of them holds.
+  const out = {}; CALLS.forEach(k => out[k] = 0);
+  companiesNow().forEach(c => new Set(callsOf(c)).forEach(k => out[k]++));
+  return out;
 }
 function ladderTable(v){
   // One agent's call at every hurdle, the reader's hurdle highlighted.
@@ -104,13 +131,30 @@ function ladderTable(v){
   return `<table class="t"><thead><tr><th scope="col" style="font-size: 12px">Hurdle</th><th scope="col" style="font-size: 12px">Call</th><th scope="col" style="font-size: 12px; text-align: right">Buy below</th></tr></thead><tbody>${rows}</tbody></table>`;
 }
 function callsOf(c){
-  if (state.agent === "all" && viewsOf(c).length) return viewsOf(c).map(v => v.call);
+  if (oneAgent() === null && viewsOf(c).length) return viewsOf(c).map(v => v.call);
   return [c.call];
+}
+// Expected-return bands (owner, 2026-12-14): "20% to 25%" means 20% or more
+// and under 25%, so neighbouring bands never share a company.
+const BANDS = [["any", "Any return"], ["clears", "Clears the hurdle"],
+  ["25-", "25% or more"], ["20-25", "20% to 25%"], ["15-20", "15% to 20%"],
+  ["10-15", "10% to 15%"], ["0-10", "0% to 10%"], ["-0", "Negative"],
+  ["none", "Not computed"]];
+function inBand(c){
+  const b = state.band, r = c.ret;
+  if (b === "any") return true;
+  if (b === "none") return r == null;
+  if (r == null) return false;
+  if (b === "clears") return r >= (LADDER ? state.hurdle : 25);
+  if (b === "-0") return r < 0;
+  const [lo, hi] = b.split("-");
+  return r >= parseFloat(lo) && (hi === "" || r < parseFloat(hi));
 }
 
 function pass(c){
   if (state.calls.size && !callsOf(c).some(call => state.calls.has(call))) return false;
   if (state.changed && !c.changed) return false;
+  if (!inBand(c)) return false;
   if (state.memo && !(c.memo || c.memos || viewsOf(c).some(v => v.memo))) return false;
   if (state.conv !== "All" && c.conv !== state.conv) return false;
   if (state.q){
@@ -145,7 +189,7 @@ function strip(c, big){
 }
 function agentStrip(c){
   // All-agents view only: one dot per covering agent, in call colour.
-  if (!MULTI || state.agent !== "all") return "";
+  if (!MULTI || oneAgent() !== null) return "";
   const vs = viewsOf(c);
   if (!vs.length) return "";
   const dots = vs.map(v => `<span class="pd ${RCLS[v.r]}" title="${esc(v.aname)} · ${esc(v.call)}"></span>`).join("");
@@ -191,6 +235,8 @@ function render(){
   }).join("");
   $("chipMemo").className = "chip" + (state.memo ? " on" : "");
   $("chipMemo").setAttribute("aria-pressed", state.memo);
+  syncModeBar();
+  if (state.mode === "ret"){ renderByReturn(comps); bindLedger(); return; }
 
   let shown = 0, html = "", lastFam = null;
   const anyFilter = state.calls.size > 0 || state.changed || state.memo ||
@@ -207,7 +253,7 @@ function render(){
     // groups are all omitted gets no heading either. With no filter
     // active every group renders as before.
     if (anyFilter && !list.length) return;
-    if (state.agent !== "all" && !all.length) return;
+    if (!allAgents() && !all.length) return;
     const open = state.open[sec] !== undefined ? state.open[sec] :
       (anyFilter && list.length > 0);
     if (g.fam && g.fam !== lastFam){
@@ -251,10 +297,183 @@ function render(){
     html += `</section>`;
   });
   $("ledger").innerHTML = html;
-  const total = state.agent === "all" ? DATA.total : comps.length;
+  const total = allAgents() ? DATA.total : comps.length;
   $("shownCt").textContent = fmtN(shown) + " of " + fmtN(total) + " shown";
   if ($("hdrTotal")) $("hdrTotal").textContent = fmtN(total);
   bindLedger();
+}
+// ---- the expected-return view (owner, 2026-12-14) ---------------------
+// Every company in one list, highest expected return first, with its
+// family and category beside the name and the trend on the right, so a
+// strong return the downtrend gate is holding back is found at a glance.
+// The category view above is untouched; `#view=return` opens this one.
+// A star keeps a company on the reader's shortlist (this browser only).
+const SL_KEY = "dksj-shortlist";
+function loadShortlist(){
+  try { return new Set(JSON.parse(localStorage.getItem(SL_KEY) || "[]")); }
+  catch (e) { return new Set(); }
+}
+const shortlist = loadShortlist();
+function saveShortlist(){
+  try { localStorage.setItem(SL_KEY, JSON.stringify(Array.from(shortlist).sort())); } catch (e) {}
+}
+function hurdleNow(){ return LADDER ? state.hurdle : 25; }
+function clearsHurdle(c){ return c.ret != null && c.ret >= hurdleNow(); }
+// Held back by trend: the return clears the hurdle, the call is WATCH FOR
+// BUY and the downtrend gate is on. "BUY once the trend turns" is the
+// engine's own, stricter list (`held`): the factors already pass, so the
+// gate is the only thing between the call and a BUY at this hurdle.
+function heldByTrend(c){ return !!c.gate && clearsHurdle(c) && c.call === "WATCH FOR BUY"; }
+function onlyTrend(c){ return heldByTrend(c) && !!c.held && c.held.indexOf(hurdleNow()) >= 0; }
+function capOf(c){
+  const m = c.val && c.val.cap_s ? /([\d.,]+)\s*([TBM]?)$/.exec(c.val.cap_s) : null;
+  if (!m) return null;
+  return parseFloat(m[1].replace(/,/g, "")) * ({T: 1e12, B: 1e9, M: 1e6}[m[2]] || 1);
+}
+function capOK(c){
+  if (!state.minCap) return true;
+  const v = capOf(c);
+  return v != null && v >= state.minCap;
+}
+function passReturn(c){
+  if (!pass(c)) return false;
+  if (state.sector !== "All" && c.sec !== state.sector) return false;
+  if (state.gated && !c.gate) return false;
+  if (state.held && !heldByTrend(c)) return false;
+  if (state.onlyTrend && !onlyTrend(c)) return false;
+  if (!capOK(c)) return false;
+  if (state.starred && !shortlist.has(c.t)) return false;
+  return true;
+}
+function gateCell(c){
+  const bits = [];
+  if (c.gate){
+    const sev = c.gate === "severe";
+    bits.push(`<span title="The downtrend gate holds any BUY until the trend turns" style="display: inline-flex; align-items: center; gap: 4px; font-size: 11px; font-weight: 600; white-space: nowrap; padding: 2px 7px; border-radius: 10px; color: ${sev ? "#fff" : "#9B2C1F"}; background: ${sev ? "#BF3A2B" : "#FDECE9"}; border: 1px solid #BF3A2B">${sev ? "Severe" : "Firm"} downtrend</span>`);
+  }
+  if (onlyTrend(c)) bits.push(`<span style="font-size: 11px; font-weight: 600; color: #0B6E4F">BUY once the trend turns</span>`);
+  else if (heldByTrend(c)) bits.push(`<span style="font-size: 11px; font-weight: 500; color: #0B6E4F">Clears ${hurdleNow()}%, held by the trend</span>`);
+  return bits.join("");
+}
+function retRowHTML(c, i){
+  const on = shortlist.has(c.t);
+  const where = [c.fam, c.sec].filter(Boolean).join(" › ");
+  return `<tr class="${state.sel === c.t ? "sel" : ""}"${onlyTrend(c) ? ' style="background: #EAF6EF"' : heldByTrend(c) ? ' style="background: #F5FAF7"' : ""}>
+  <td class="num mu" style="text-align: right; font-size: 12px">${i + 1}</td>
+  <td style="text-align: center"><button class="star" data-star="${esc(c.t)}" aria-pressed="${on}" aria-label="${on ? "Remove " + esc(c.t) + " from" : "Add " + esc(c.t) + " to"} your shortlist" title="${on ? "On your shortlist" : "Add to your shortlist"}" style="background: none; border: 0; cursor: pointer; font-size: 17px; line-height: 1; padding: 8px 4px; color: ${on ? "#C5974B" : "#C3C8D2"}">${on ? "★" : "☆"}</button></td>
+  <th scope="row"><button class="co" data-t="${esc(c.t)}" style="display: flex; flex-direction: column; gap: 2px; width: 100%; min-height: 44px; padding: 0; background: none; border: 0; cursor: pointer; text-align: left"><span class="el" style="max-width: 100%"><strong style="font-weight: 600">${esc(c.t)}</strong> ${esc(c.name)}</span><span class="mu el" style="font-size: 11.5px; max-width: 100%" title="${esc(where + " · " + c.ind)}">${esc(where)}</span>${c.ind && c.ind !== c.sec ? `<span class="mu el" style="font-size: 11px; max-width: 100%">${esc(c.ind)}</span>` : ""}</button></th>
+  <td class="num" style="text-align: right; font-weight: 600; font-size: 15px">${esc(c.ret_s)}</td>
+  <td><div style="display: flex; align-items: center; gap: 8px"><span class="pd ${RCLS[c.r]}"></span><span style="font-weight: 500">${esc(c.call)}</span></div>${agentStrip(c)}${c.conv ? `<div class="mu" style="font-size: 11px; padding-left: 18px">${esc(cap1(c.conv))} conviction</div>` : ""}</td>
+  <td class="num" style="text-align: right">${priceCell(c)}</td>
+  <td class="num" style="text-align: right">${esc(c.bb_s)}</td>
+  <td class="num" style="text-align: right; font-size: 12.5px">${esc(c.metric_s)}</td>
+  <td class="num" style="text-align: right; font-size: 12.5px; white-space: nowrap">${esc(c.c6_s)}<div class="mu" style="font-size: 11.5px">${esc(c.c1_s)}</div></td>
+  <td>${tape(c)}</td>
+  <td><div>${strip(c)}</div><div style="font-size: 12px; font-weight: 500">${esc(c.trend)}</div><div style="display: flex; flex-direction: column; align-items: flex-start; gap: 3px; margin-top: 3px">${gateCell(c)}</div></td></tr>`;
+}
+function returnList(comps){
+  const list = comps.filter(passReturn);
+  if (state.sort === "ret") list.sort((a, b) => (b.ret == null ? -1e9 : b.ret) - (a.ret == null ? -1e9 : a.ret) || (a.t < b.t ? -1 : 1));
+  else return sorted(list);
+  return list;
+}
+function renderByReturn(comps){
+  const list = returnList(comps);
+  const h = hurdleNow();
+  const base = comps.filter(passReturnBase);
+  const nHeld = base.filter(heldByTrend).length, nOnly = base.filter(onlyTrend).length;
+  const caps = [[0, "Any size"], [3e8, "$300M or more"], [1e9, "$1B or more"], [1e10, "$10B or more"], [5e10, "$50B or more"]];
+  const head = `<div class="sectcard" style="padding: 12px 16px; display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center">
+    <button class="chip rchip${state.gated ? " on" : ""}" data-rf="gated" aria-pressed="${state.gated}"><span class="pd" style="background: #BF3A2B"></span>In a downtrend</button>
+    <button class="chip rchip${state.held ? " on" : ""}" data-rf="held" aria-pressed="${state.held}" title="Return at or above the ${h}% hurdle, not a BUY, and the downtrend gate is on"><span class="pd r4"></span>Held back by trend <span class="num" style="opacity: 0.72">${fmtN(nHeld)}</span></button>
+    <button class="chip rchip${state.onlyTrend ? " on" : ""}" data-rf="onlyTrend" aria-pressed="${state.onlyTrend}" title="The factors already pass: only the downtrend stands between this call and a BUY at ${h}%"><span class="pd r5"></span>BUY once the trend turns <span class="num" style="opacity: 0.72">${fmtN(nOnly)}</span></button>
+    <label style="display: flex; align-items: center; gap: 8px"><span class="mu" style="font-size: 13px">Market cap</span><select id="capSel" style="height: 44px; padding: 0 10px; border: 1px solid #D5DAE3; border-radius: 10px; background: #fff">${caps.map(([v, l]) => `<option value="${v}"${v === state.minCap ? " selected" : ""}>${l}</option>`).join("")}</select></label>
+    <button class="chip rchip${state.starred ? " on" : ""}" data-rf="starred" aria-pressed="${state.starred}"><span style="color: #C5974B">★</span>My shortlist <span class="num" style="opacity: 0.72">${fmtN(shortlist.size)}</span></button>
+    <span style="flex: 1 1 auto"></span>
+    <button class="chip" id="slCopy" title="Copy the tickers on your shortlist">Copy shortlist tickers</button>
+    <button class="chip" id="csvBtn" title="Download every row shown, as a spreadsheet">Download CSV (${fmtN(list.length)})</button>
+    <p class="mu" style="margin: 0; flex-basis: 100%; font-size: 12px; line-height: 1.5">Every company, highest expected return first. Calls are at the ${h}% hurdle${LADDER ? " (change it with the Hurdle filter)" : ""}. A green row clears the hurdle and is a WATCH FOR BUY because the stock is in a downtrend. "BUY once the trend turns" means its factors already pass, so the trend is the only thing holding it back. The shortlist is kept in this browser only.</p>
+  </div>`;
+  const shown = list.slice(0, state.limit);
+  let body = "";
+  if (!list.length) body = `<p class="mu" style="margin: 0; padding: 16px">Nothing matches the filters.</p>`;
+  else body = `<div style="overflow-x: auto"><table class="t" style="min-width: 1180px"><thead><tr>
+    <th scope="col" style="width: 3%; text-align: right">#</th><th scope="col" style="width: 3%"><span class="mu" aria-label="Shortlist">★</span></th>
+    <th scope="col" style="width: 20%">Company · category</th><th scope="col" style="width: 8%; text-align: right">Expected return</th>
+    <th scope="col" style="width: 13%">${LADDER ? "Call at " + h + "%" : "Call"}</th><th scope="col" style="width: 9%; text-align: right">Price</th>
+    <th scope="col" style="width: 7%; text-align: right">Buy below</th><th scope="col" style="width: 9%; text-align: right">Key metric</th>
+    <th scope="col" style="width: 6%; text-align: right">6m / 12m</th><th scope="col" style="width: 7%">History</th>
+    <th scope="col" style="width: 15%">Trend</th></tr></thead><tbody>`
+    + shown.map(retRowHTML).join("") + `</tbody></table></div>`
+    + (list.length > shown.length ? `<button class="morebtn" id="retMore">Show more (${fmtN(Math.min(list.length, state.limit + 200))} of ${fmtN(list.length)})</button>` : "");
+  $("ledger").innerHTML = head + `<section class="sectcard">${body}</section>`;
+  const total = allAgents() ? DATA.total : comps.length;
+  $("shownCt").textContent = fmtN(list.length) + " of " + fmtN(total) + " shown";
+  if ($("hdrTotal")) $("hdrTotal").textContent = fmtN(total);
+  document.querySelectorAll(".rchip").forEach(b => b.onclick = () => {
+    const k = b.getAttribute("data-rf"); state[k] = !state[k]; state.limit = 100; render();
+  });
+  $("capSel").onchange = e => { state.minCap = parseFloat(e.target.value) || 0; state.limit = 100; render(); };
+  if ($("retMore")) $("retMore").onclick = () => { state.limit += 200; render(); };
+  $("csvBtn").onclick = () => downloadCSV(list);
+  $("slCopy").onclick = () => {
+    const txt = Array.from(shortlist).sort().join(", ");
+    const done = () => { $("slCopy").textContent = shortlist.size ? "Copied " + shortlist.size + " tickers" : "Shortlist is empty"; };
+    if (navigator.clipboard && shortlist.size) navigator.clipboard.writeText(txt).then(done, () => window.prompt("Your shortlist", txt));
+    else done();
+  };
+}
+function passReturnBase(c){
+  // The filters other than the trend chips, so the "held back" count says
+  // how many the chip would show.
+  return pass(c) && (state.sector === "All" || c.sec === state.sector) &&
+         (!state.starred || shortlist.has(c.t)) && capOK(c);
+}
+function csvCell(x){
+  const s = String(x == null ? "" : x);
+  return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+}
+function downloadCSV(list){
+  const h = hurdleNow();
+  const cols = ["Ticker", "Company", "Family", "Category", "Peer group", "Expected return %",
+                "Call at " + h + "%", "Conviction", "Price", "Market cap", "Price at the call",
+                "Buy below", "Key metric", "6m change", "12m change", "Trend",
+                "Downtrend gate", "Held back by trend", "BUY once the trend turns", "On my shortlist"];
+  const rows = list.map(c => [c.t, c.name, c.fam, c.sec, c.ind,
+    c.ret == null ? "" : c.ret, c.call, c.conv, c.val ? c.val.price_s : c.price_s,
+    c.val ? c.val.cap_s : "", c.price_s, c.bb_s, c.metric_s, c.c6_s, c.c1_s, c.trend,
+    c.gate || "", heldByTrend(c) ? "yes" : "", onlyTrend(c) ? "yes" : "", shortlist.has(c.t) ? "yes" : ""]);
+  const text = [cols].concat(rows).map(r => r.map(csvCell).join(",")).join("\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([text], {type: "text/csv"}));
+  a.download = "dkstreetjournal-by-return-" + h + "pct.csv";
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+function syncModeBar(){
+  document.querySelectorAll("#modeBar button").forEach(b => {
+    const on = b.getAttribute("data-mode") === state.mode;
+    b.setAttribute("aria-pressed", on);
+    b.style.background = on ? "#111827" : "#fff";
+    b.style.color = on ? "#fff" : "#111827";
+  });
+}
+function mountModeBar(){
+  const bar = document.createElement("div");
+  bar.id = "modeBar";
+  bar.setAttribute("role", "group");
+  bar.setAttribute("aria-label", "View");
+  bar.style.cssText = "display: inline-flex; border: 1px solid #D5DAE3; border-radius: 10px; overflow: hidden";
+  bar.innerHTML = [["cat", "By category"], ["ret", "By expected return"]].map(([m, l]) =>
+    `<button data-mode="${m}" style="min-height: 44px; padding: 0 14px; border: 0; cursor: pointer; font-size: 13px; font-weight: 500">${l}</button>`).join("");
+  $("market").insertBefore(bar, $("market").firstChild);
+  bar.querySelectorAll("button").forEach(b => b.onclick = () => {
+    state.mode = b.getAttribute("data-mode"); state.limit = 100;
+    writeHash(); render();
+  });
+}
+function readMode(){
+  state.mode = /(?:^|[#&])view=return(?:&|$)/.test(location.hash || "") ? "ret" : "cat";
 }
 function bindLedger(){
   document.querySelectorAll("#callchips .chip").forEach(b => b.onclick = () => {
@@ -273,6 +492,11 @@ function bindLedger(){
     render();
   });
   document.querySelectorAll(".co").forEach(b => b.onclick = () => openPanel(b.getAttribute("data-t")));
+  document.querySelectorAll(".star").forEach(b => b.onclick = () => {
+    const t = b.getAttribute("data-star");
+    shortlist.has(t) ? shortlist.delete(t) : shortlist.add(t);
+    saveShortlist(); render();
+  });
 }
 function whoSaysWhat(c){
   const vs = viewsOf(c);
@@ -328,9 +552,9 @@ function openPanel(t){
   const whyNums = [c.ret != null ? "Expected return " + c.ret_s : "",
                    c.bb != null ? "Buy below " + c.bb_s : "",
                    c.metric_s !== "—" ? c.metric_s : ""].filter(Boolean).join(" · ");
-  const multiView = MULTI && state.agent === "all" && viewsOf(base).length;
-  const headLabel = multiView ? (viewsOf(base).length > 1 ? `Median of ${viewsOf(base).length} agents` : esc(viewsOf(base)[0].aname))
-                              : (c.name && viewsOf(base).length && state.agent !== "all" ? esc(AGENT_NAME[state.agent] || "") : "");
+  const multiView = MULTI && oneAgent() === null && viewsOf(c).length;
+  const headLabel = multiView ? (viewsOf(c).length > 1 ? `Median of ${viewsOf(c).length} agents` : esc(viewsOf(c)[0].aname))
+                              : (c.name && viewsOf(c).length && oneAgent() ? esc(AGENT_NAME[oneAgent()] || "") : "");
   $("panel").innerHTML = `
   <div style="display: flex; flex-direction: column; gap: 4px">
     <div style="display: flex; align-items: flex-start; gap: 10px">
@@ -346,8 +570,8 @@ function openPanel(t){
     <span class="mu" style="font-size: 13px">${esc(c.chg)}${c.conv ? " · " + esc(cap1(c.conv)) + " conviction" : ""}${headLabel ? " · " + headLabel : ""}</span>
   </div>
   ${LADDER ? `<p class="mu" style="margin: 0; font-size: 12px">Calls at the ${esc(state.hurdle)}% hurdle — the yearly return required over three years. Change it with the Hurdle filter.</p>` : ""}
-  ${multiView ? whoSaysWhat(base) : ""}
-  ${LADDER && !multiView ? ladderTable(state.agent !== "all" ? viewFor(base, state.agent) : viewsOf(base)[0]) : ""}
+  ${multiView ? whoSaysWhat(c) : ""}
+  ${LADDER && !multiView ? ladderTable(oneAgent() ? viewFor(base, oneAgent()) : viewsOf(base)[0]) : ""}
   ${memoList(base)}
   <div style="border: 1px solid #E3E6EC; border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 6px">
     <h3 style="font-size: 13px; font-weight: 600">Why this call</h3>
@@ -385,10 +609,10 @@ function closePanel(){
   render();
 }
 function readHash(){
-  const m = /(?:^|[#&])agent=([a-z0-9]+)/.exec(location.hash || "");
+  const m = /(?:^|[#&])agent=([a-z0-9,]+)/.exec(location.hash || "");
   const want = m ? m[1] : "all";
-  state.agent = (want === "all" || DATA.agents.some(a => a.id === want)) ? want : "all";
-  if ($("agentSel")) $("agentSel").value = state.agent;
+  state.agents = new Set(want === "all" ? [] : want.split(",").filter(id => DATA.agents.some(a => a.id === id)));
+  syncAgentPick();
   if (LADDER){
     const h = /(?:^|[#&])hurdle=(\d+)/.exec(location.hash || "");
     const hv = h ? parseInt(h[1], 10) : DATA.hurdle_default;
@@ -398,8 +622,9 @@ function readHash(){
 }
 function writeHash(){
   const parts = [];
-  if (state.agent !== "all") parts.push("agent=" + state.agent);
+  if (!allAgents()) parts.push("agent=" + Array.from(state.agents).sort().join(","));
   if (LADDER && state.hurdle !== DATA.hurdle_default) parts.push("hurdle=" + state.hurdle);
+  if (state.mode === "ret") parts.push("view=return");
   history.replaceState(null, "", parts.length ? "#" + parts.join("&") : location.pathname);
 }
 $("backdrop").onclick = closePanel;
@@ -421,16 +646,54 @@ if (DATA.families && DATA.families.length){
 $("sectorSel").addEventListener("change", e => { state.sector = e.target.value; render(); });
 $("convSel").addEventListener("change", e => { state.conv = e.target.value; render(); });
 $("sortSel").addEventListener("change", e => { state.sort = e.target.value; render(); });
-if ($("agentSel")){
-  $("agentSel").innerHTML = `<option value="all">All agents</option>` +
-    DATA.agents.map(a => `<option value="${esc(a.id)}">${esc(a.name)}</option>`).join("");
-  $("agentSel").addEventListener("change", e => {
-    state.agent = e.target.value;
-    writeHash();
-    state.open = {}; state.more = {};
-    render();
+// The template's one-agent <select> becomes a checklist: tick any agents.
+const HAS_AGENTS = !!$("agentSel");
+function agentLabel(){
+  if (allAgents()) return "All agents";
+  if (state.agents.size === 1) return AGENT_NAME[oneAgent()] || oneAgent();
+  return state.agents.size + " agents";
+}
+function syncAgentPick(){
+  if (!$("agentPick")) return;
+  $("agentPickLbl").textContent = agentLabel();
+  $("agentPick").querySelectorAll("input[data-agent]").forEach(i => {
+    const id = i.getAttribute("data-agent");
+    i.checked = id === "all" ? allAgents() : state.agents.has(id);
   });
 }
+if (HAS_AGENTS){
+  const pick = document.createElement("details");
+  pick.id = "agentPick";
+  pick.style.cssText = "position: relative";
+  pick.innerHTML = `<summary style="list-style: none; display: flex; align-items: center; gap: 8px; height: 44px; padding: 0 12px; border: 1px solid #D5DAE3; border-radius: 10px; background: #fff; cursor: pointer; box-sizing: border-box; min-width: 170px"><span id="agentPickLbl" style="flex: 1"></span><span aria-hidden="true" class="mu">▾</span></summary>
+    <div style="position: absolute; z-index: 30; top: 48px; left: 0; min-width: 220px; background: #fff; border: 1px solid #D5DAE3; border-radius: 10px; box-shadow: 0 8px 24px rgba(17,24,39,.12); padding: 6px">
+      <label style="display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 0 8px; cursor: pointer; border-bottom: 1px solid #E8EBF0"><input type="checkbox" data-agent="all"><span>All agents</span></label>
+      ${DATA.agents.map(a => `<label style="display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 0 8px; cursor: pointer"><input type="checkbox" data-agent="${esc(a.id)}"><span>${esc(a.name)}</span></label>`).join("")}
+    </div>`;
+  $("agentSel").replaceWith(pick);
+  pick.querySelectorAll("input[data-agent]").forEach(i => i.addEventListener("change", () => {
+    const id = i.getAttribute("data-agent");
+    if (id === "all") state.agents = new Set();
+    else {
+      i.checked ? state.agents.add(id) : state.agents.delete(id);
+      if (state.agents.size === DATA.agents.length) state.agents = new Set();
+    }
+    syncAgentPick(); writeHash();
+    state.open = {}; state.more = {}; state.limit = 100;
+    render();
+  }));
+  document.addEventListener("click", e => { if (!pick.contains(e.target)) pick.open = false; });
+  syncAgentPick();
+}
+// The expected-return band, beside Sort, for both views.
+(function(){
+  const lbl = document.createElement("label");
+  lbl.style.cssText = "display: flex; align-items: center; gap: 8px";
+  lbl.innerHTML = `<span class="mu" style="font-size: 13px">Expected return</span><select id="bandSel" style="height: 44px; padding: 0 10px; border: 1px solid #D5DAE3; border-radius: 10px; background: #fff">${BANDS.map(([v, l]) => `<option value="${v}">${l}</option>`).join("")}</select>`;
+  const sortLbl = $("sortSel").closest("label");
+  sortLbl.parentNode.insertBefore(lbl, sortLbl);
+  $("bandSel").addEventListener("change", e => { state.band = e.target.value; state.limit = 100; render(); });
+})();
 if ($("hurdleSel")){
   $("hurdleSel").addEventListener("change", e => {
     state.hurdle = parseInt(e.target.value, 10);
@@ -438,10 +701,13 @@ if ($("hurdleSel")){
     if (state.sel) openPanel(state.sel); else render();
   });
 }
-if ($("agentSel") || $("hurdleSel")){
-  window.addEventListener("hashchange", () => { readHash(); render(); });
-  readHash();
-}
+window.addEventListener("hashchange", () => {
+  if (HAS_AGENTS || $("hurdleSel")) readHash();
+  readMode(); render();
+});
+if (HAS_AGENTS || $("hurdleSel")) readHash();
+readMode();
+mountModeBar();
 $("hdrTotal").textContent = fmtN(DATA.total);
 $("ctMemo").textContent = DATA.n_memo;
 render();
