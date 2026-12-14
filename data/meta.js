@@ -129,6 +129,49 @@ window.DKSJ.meta = {
    "n_calls": 973,
    "n_memos": 4,
    "name": "Perplexity Computer"
+  },
+  {
+   "counts": {
+    "BUY": 1,
+    "SELL NOW": 1,
+    "UNSURE": 0,
+    "WATCH FOR BUY": 42,
+    "WATCH FOR SELL": 1
+   },
+   "counts_h": {
+    "10": {
+     "BUY": 1,
+     "SELL NOW": 1,
+     "UNSURE": 0,
+     "WATCH FOR BUY": 42,
+     "WATCH FOR SELL": 1
+    },
+    "15": {
+     "BUY": 1,
+     "SELL NOW": 1,
+     "UNSURE": 0,
+     "WATCH FOR BUY": 42,
+     "WATCH FOR SELL": 1
+    },
+    "20": {
+     "BUY": 1,
+     "SELL NOW": 1,
+     "UNSURE": 0,
+     "WATCH FOR BUY": 42,
+     "WATCH FOR SELL": 1
+    },
+    "25": {
+     "BUY": 1,
+     "SELL NOW": 1,
+     "UNSURE": 0,
+     "WATCH FOR BUY": 42,
+     "WATCH FOR SELL": 1
+    }
+   },
+   "id": "a9",
+   "n_calls": 45,
+   "n_memos": 45,
+   "name": "Grok"
   }
  ],
  "asOf": "Dec 13, 2026",
@@ -1668,8 +1711,8 @@ window.DKSJ.meta = {
  ],
  "n_categories": 279,
  "n_changed": 6,
- "n_memo": 28,
- "n_memo_pages": 44,
+ "n_memo": 66,
+ "n_memo_pages": 89,
  "net_down": 0,
  "net_up": 0,
  "sectors": [

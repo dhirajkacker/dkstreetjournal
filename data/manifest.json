@@ -2,44 +2,44 @@
  "asOf": "Dec 13, 2026",
  "files": {
   "data/meta.js": {
-   "bytes": 39906,
-   "sha256": "b3e031eaf470b41a90c4a58282379d95d5bde692926514266f22e33708239a29"
+   "bytes": 40618,
+   "sha256": "c5eb994585734d60fc0cb8c467a91b5331e671de68d7fa18b332fd8e19b3d5de"
   },
   "data/sectors/aerospace-defence-space.js": {
    "bytes": 562028,
    "sha256": "f4ac8e545e76fd461d842f24cce739becfdb200c1908666e68dbc0cba2782eb6"
   },
   "data/sectors/banks-lending-consumer-credit.js": {
-   "bytes": 2284553,
-   "sha256": "57ac6f666be069461b36a7c3f74f1093d743011de9e56a0907f026e58083b17c"
+   "bytes": 2287208,
+   "sha256": "b688547da146603cbd9dedcdd985364a3c1745665e763f894737e966cd345c7c"
   },
   "data/sectors/biotech-pharmaceuticals.js": {
    "bytes": 1350467,
    "sha256": "cd8102cea6f5bb2d33e14387a9822d928f265a83e81a2adfb23880907dadb537"
   },
   "data/sectors/capital-markets-asset-management-advisory.js": {
-   "bytes": 658081,
-   "sha256": "cfd1e7560ae05bb43f4718833387697628cbd3493088835f868240225ed38616"
+   "bytes": 660710,
+   "sha256": "0d7b0353c72f1a16d449ef73bb094ccea7808579ecae627e22817ea7e338857f"
   },
   "data/sectors/food-beverages-tobacco-cannabis.js": {
-   "bytes": 766544,
-   "sha256": "56a19ae062e9442f4f85f426cffb22b809fc2ab55da2dfa7a9657757df333afc"
+   "bytes": 769143,
+   "sha256": "a89b766a2a260fa082073da2cb1dc8aa09236e9faf8e9221ba9020632be9ce47"
   },
   "data/sectors/funds-etfs-preferreds-crypto.js": {
    "bytes": 980328,
    "sha256": "b711ed45df51ae2ad27e7b1134ab4d55e93a0df8cdc7d442b349cfc69c936d3c"
   },
   "data/sectors/healthcare-services-devices-tools.js": {
-   "bytes": 1261079,
-   "sha256": "6b696dac53a124ea57fb881dcf9849934c346bc90ce7c2d1603aed94b7ca47f2"
+   "bytes": 1263713,
+   "sha256": "b73d43d31c30690203adeb1684e30373b188b35b3610dd0fe349bb7123f03f21"
   },
   "data/sectors/industrials-machinery-construction.js": {
-   "bytes": 1789791,
-   "sha256": "ee2c62fbf3cd13801834b88478a1a604bd2aee8d42b34db79882efa26189e868"
+   "bytes": 1803125,
+   "sha256": "a53e8d40ddbead363812ba528f8ccade1694403131465b7a11f9c7d8380b6abf"
   },
   "data/sectors/insurance.js": {
-   "bytes": 707193,
-   "sha256": "d77ac0cc1c9a611eb0d5f79f203384e0404e64101e36b5390a12531ca00ed1bb"
+   "bytes": 709708,
+   "sha256": "c2ee871d84456e2531fa5b91fc444ca8ec6e4b004f3c048af5e3edcd088078c8"
   },
   "data/sectors/media-entertainment-consumer-services.js": {
    "bytes": 580511,
@@ -54,28 +54,28 @@
    "sha256": "894e005b6eae233227b8e96c04bac0799c5dfef00db143d80dddfef58fbf123f"
   },
   "data/sectors/power-utilities-nuclear-renewables.js": {
-   "bytes": 1235777,
-   "sha256": "c4e2c50b313025db9bea9ad4c84447c9e2d043dea3f115125f5f4a921fd5e065"
+   "bytes": 1240954,
+   "sha256": "0c8e526d2dfad7cd0a7e2caf724f0cc3ea4ab6bef768d0aa859bed98fa583a95"
   },
   "data/sectors/real-estate-telecom-infrastructure.js": {
-   "bytes": 1109147,
-   "sha256": "23ebf95154a42b67077a621aac48cc73bed70537374b5c635a6427fee291813d"
+   "bytes": 1111634,
+   "sha256": "188406e1f4d127b069fd932f9fb47aff4cdd9b9b0494c21c34802672650be052"
   },
   "data/sectors/retail-restaurants-travel-leisure.js": {
-   "bytes": 1176887,
-   "sha256": "7af19ab89f33427cb0613fa8d67a1179c832e2423c05e5fbacd2148a129f0329"
+   "bytes": 1179463,
+   "sha256": "99138c4bf96b69dd2e89076a810a4b8273f1def72d4d08fc32713069ca87fc9c"
   },
   "data/sectors/semiconductors-hardware-data-centres.js": {
-   "bytes": 1691066,
-   "sha256": "4876e26932a5172eb795b0eb269ea0e165541d38c08b3093883aa4dbb03bfe86"
+   "bytes": 1751237,
+   "sha256": "5b121496b91631ea71207f5410d8bdd826b742389862cabe37b76520cd59b062"
   },
   "data/sectors/software-internet-cybersecurity.js": {
-   "bytes": 1863549,
-   "sha256": "6b5c2504509a30bf38521cc136dff8122f2dd2c0dfabcd62c8ae1bbd911956da"
+   "bytes": 1888825,
+   "sha256": "4f4205d4e9d8bcf64a92983b8d62c15a88a246993da6e0481f3e3a52d26ca37d"
   },
   "data/sectors/transport-logistics-autos.js": {
    "bytes": 948823,
-   "sha256": "75727881acbbd74ed840e9bf77ace2c75fa13008753931ec6065340ba0038b5d"
+   "sha256": "eabc415b5ab7b9ed73b789c5c2444f9c1255fcf1d81bd3c97cc2b5c31b320742"
   }
  }
 }
