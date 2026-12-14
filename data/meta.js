@@ -3,210 +3,210 @@ window.DKSJ.meta = {
  "agents": [
   {
    "counts": {
-    "BUY": 32,
-    "SELL NOW": 243,
-    "UNSURE": 22,
-    "WATCH FOR BUY": 576,
-    "WATCH FOR SELL": 119
+    "BUY": 3,
+    "SELL NOW": 268,
+    "UNSURE": 30,
+    "WATCH FOR BUY": 521,
+    "WATCH FOR SELL": 152
    },
    "counts_h": {
     "10": {
-     "BUY": 158,
-     "SELL NOW": 243,
-     "UNSURE": 22,
-     "WATCH FOR BUY": 453,
-     "WATCH FOR SELL": 116
+     "BUY": 19,
+     "SELL NOW": 268,
+     "UNSURE": 30,
+     "WATCH FOR BUY": 505,
+     "WATCH FOR SELL": 152
     },
     "15": {
-     "BUY": 90,
-     "SELL NOW": 243,
-     "UNSURE": 22,
-     "WATCH FOR BUY": 521,
-     "WATCH FOR SELL": 116
+     "BUY": 11,
+     "SELL NOW": 268,
+     "UNSURE": 30,
+     "WATCH FOR BUY": 513,
+     "WATCH FOR SELL": 152
     },
     "20": {
-     "BUY": 51,
-     "SELL NOW": 243,
-     "UNSURE": 22,
-     "WATCH FOR BUY": 558,
-     "WATCH FOR SELL": 118
+     "BUY": 6,
+     "SELL NOW": 268,
+     "UNSURE": 30,
+     "WATCH FOR BUY": 518,
+     "WATCH FOR SELL": 152
     },
     "25": {
-     "BUY": 32,
-     "SELL NOW": 243,
-     "UNSURE": 22,
-     "WATCH FOR BUY": 576,
-     "WATCH FOR SELL": 119
+     "BUY": 3,
+     "SELL NOW": 268,
+     "UNSURE": 30,
+     "WATCH FOR BUY": 521,
+     "WATCH FOR SELL": 152
     }
    },
    "id": "a1",
-   "n_calls": 992,
-   "n_memos": 32,
+   "n_calls": 974,
+   "n_memos": 3,
    "name": "Muse"
   },
   {
    "counts": {
-    "BUY": 5,
+    "BUY": 2,
     "SELL NOW": 283,
-    "UNSURE": 77,
-    "WATCH FOR BUY": 500,
-    "WATCH FOR SELL": 113
+    "UNSURE": 36,
+    "WATCH FOR BUY": 508,
+    "WATCH FOR SELL": 146
    },
    "counts_h": {
     "10": {
-     "BUY": 48,
-     "SELL NOW": 283,
-     "UNSURE": 77,
-     "WATCH FOR BUY": 457,
-     "WATCH FOR SELL": 113
+     "BUY": 20,
+     "SELL NOW": 274,
+     "UNSURE": 32,
+     "WATCH FOR BUY": 501,
+     "WATCH FOR SELL": 148
     },
     "15": {
-     "BUY": 28,
-     "SELL NOW": 283,
-     "UNSURE": 77,
-     "WATCH FOR BUY": 477,
-     "WATCH FOR SELL": 113
+     "BUY": 11,
+     "SELL NOW": 274,
+     "UNSURE": 33,
+     "WATCH FOR BUY": 505,
+     "WATCH FOR SELL": 152
     },
     "20": {
-     "BUY": 13,
-     "SELL NOW": 283,
-     "UNSURE": 77,
-     "WATCH FOR BUY": 492,
-     "WATCH FOR SELL": 113
-    },
-    "25": {
      "BUY": 5,
      "SELL NOW": 283,
-     "UNSURE": 77,
-     "WATCH FOR BUY": 500,
-     "WATCH FOR SELL": 113
+     "UNSURE": 36,
+     "WATCH FOR BUY": 505,
+     "WATCH FOR SELL": 146
+    },
+    "25": {
+     "BUY": 2,
+     "SELL NOW": 283,
+     "UNSURE": 36,
+     "WATCH FOR BUY": 508,
+     "WATCH FOR SELL": 146
     }
    },
    "id": "a4",
-   "n_calls": 978,
-   "n_memos": 389,
+   "n_calls": 975,
+   "n_memos": 2,
    "name": "Claude Duet"
   },
   {
    "counts": {
-    "BUY": 14,
-    "SELL NOW": 277,
-    "UNSURE": 34,
-    "WATCH FOR BUY": 516,
-    "WATCH FOR SELL": 136
+    "BUY": 1,
+    "SELL NOW": 134,
+    "UNSURE": 13,
+    "WATCH FOR BUY": 213,
+    "WATCH FOR SELL": 82
    },
    "counts_h": {
     "10": {
-     "BUY": 58,
-     "SELL NOW": 277,
-     "UNSURE": 34,
-     "WATCH FOR BUY": 472,
-     "WATCH FOR SELL": 136
+     "BUY": 16,
+     "SELL NOW": 134,
+     "UNSURE": 13,
+     "WATCH FOR BUY": 198,
+     "WATCH FOR SELL": 82
     },
     "15": {
-     "BUY": 34,
-     "SELL NOW": 277,
-     "UNSURE": 34,
-     "WATCH FOR BUY": 496,
-     "WATCH FOR SELL": 136
+     "BUY": 8,
+     "SELL NOW": 134,
+     "UNSURE": 13,
+     "WATCH FOR BUY": 206,
+     "WATCH FOR SELL": 82
     },
     "20": {
-     "BUY": 21,
-     "SELL NOW": 277,
-     "UNSURE": 34,
-     "WATCH FOR BUY": 509,
-     "WATCH FOR SELL": 136
+     "BUY": 4,
+     "SELL NOW": 134,
+     "UNSURE": 13,
+     "WATCH FOR BUY": 210,
+     "WATCH FOR SELL": 82
     },
     "25": {
-     "BUY": 14,
-     "SELL NOW": 277,
-     "UNSURE": 34,
-     "WATCH FOR BUY": 516,
-     "WATCH FOR SELL": 136
+     "BUY": 1,
+     "SELL NOW": 134,
+     "UNSURE": 13,
+     "WATCH FOR BUY": 213,
+     "WATCH FOR SELL": 82
     }
    },
    "id": "a5",
-   "n_calls": 977,
-   "n_memos": 43,
+   "n_calls": 443,
+   "n_memos": 0,
    "name": "Perplexity Computer"
   }
  ],
  "asOf": "Dec 13, 2026",
  "counts": {
-  "BUY": 35,
-  "SELL NOW": 352,
-  "UNSURE": 86,
-  "WATCH FOR BUY": 662,
-  "WATCH FOR SELL": 197
+  "BUY": 3,
+  "SELL NOW": 303,
+  "UNSURE": 39,
+  "WATCH FOR BUY": 533,
+  "WATCH FOR SELL": 166
  },
  "counts_h": {
   "10": {
-   "BUY": 177,
-   "SELL NOW": 352,
-   "UNSURE": 86,
-   "WATCH FOR BUY": 625,
-   "WATCH FOR SELL": 194
+   "BUY": 29,
+   "SELL NOW": 294,
+   "UNSURE": 35,
+   "WATCH FOR BUY": 525,
+   "WATCH FOR SELL": 165
   },
   "15": {
-   "BUY": 108,
-   "SELL NOW": 352,
-   "UNSURE": 86,
-   "WATCH FOR BUY": 646,
-   "WATCH FOR SELL": 194
+   "BUY": 14,
+   "SELL NOW": 294,
+   "UNSURE": 36,
+   "WATCH FOR BUY": 527,
+   "WATCH FOR SELL": 166
   },
   "20": {
-   "BUY": 61,
-   "SELL NOW": 352,
-   "UNSURE": 86,
-   "WATCH FOR BUY": 653,
-   "WATCH FOR SELL": 196
+   "BUY": 7,
+   "SELL NOW": 303,
+   "UNSURE": 39,
+   "WATCH FOR BUY": 530,
+   "WATCH FOR SELL": 166
   },
   "25": {
-   "BUY": 35,
-   "SELL NOW": 352,
-   "UNSURE": 86,
-   "WATCH FOR BUY": 662,
-   "WATCH FOR SELL": 197
+   "BUY": 3,
+   "SELL NOW": 303,
+   "UNSURE": 39,
+   "WATCH FOR BUY": 533,
+   "WATCH FOR SELL": 166
   }
  },
  "families": [
   {
-   "count": 166,
+   "count": 165,
    "name": "Semiconductors, Hardware & Data Centres",
    "slug": "semiconductors-hardware-data-centres"
   },
   {
-   "count": 128,
+   "count": 126,
    "name": "Industrials, Machinery & Construction",
    "slug": "industrials-machinery-construction"
   },
   {
-   "count": 128,
+   "count": 126,
    "name": "Software, Internet & Cybersecurity",
    "slug": "software-internet-cybersecurity"
   },
   {
-   "count": 106,
+   "count": 102,
    "name": "Power, Utilities, Nuclear & Renewables",
    "slug": "power-utilities-nuclear-renewables"
   },
   {
-   "count": 90,
+   "count": 88,
    "name": "Oil, Gas & Energy Services",
    "slug": "oil-gas-energy-services"
   },
   {
-   "count": 60,
+   "count": 59,
    "name": "Banks, Lending & Consumer Credit",
    "slug": "banks-lending-consumer-credit"
   },
   {
-   "count": 55,
+   "count": 53,
    "name": "Mining, Metals, Chemicals & Agriculture",
    "slug": "mining-metals-chemicals-agriculture"
   },
   {
-   "count": 47,
+   "count": 44,
    "name": "Aerospace, Defence & Space",
    "slug": "aerospace-defence-space"
   },
@@ -221,7 +221,7 @@ window.DKSJ.meta = {
    "slug": "food-beverages-tobacco-cannabis"
   },
   {
-   "count": 28,
+   "count": 26,
    "name": "Real Estate & Telecom Infrastructure",
    "slug": "real-estate-telecom-infrastructure"
   },
@@ -242,13 +242,13 @@ window.DKSJ.meta = {
   },
   {
    "count": 19,
-   "name": "Media, Entertainment & Consumer Services",
-   "slug": "media-entertainment-consumer-services"
-  },
-  {
-   "count": 19,
    "name": "Retail, Restaurants, Travel & Leisure",
    "slug": "retail-restaurants-travel-leisure"
+  },
+  {
+   "count": 18,
+   "name": "Media, Entertainment & Consumer Services",
+   "slug": "media-entertainment-consumer-services"
   },
   {
    "count": 13,
@@ -279,7 +279,7 @@ window.DKSJ.meta = {
    "name": "Servers/Storage/ODM/EMS"
   },
   {
-   "count": 16,
+   "count": 15,
    "fam": "Semiconductors, Hardware & Data Centres",
    "name": "Processors & Accelerators"
   },
@@ -331,12 +331,12 @@ window.DKSJ.meta = {
   {
    "count": 11,
    "fam": "Industrials, Machinery & Construction",
-   "name": "Diversified Conglomerates & Holding Companies"
+   "name": "Engineering, Construction & Infrastructure Services"
   },
   {
-   "count": 11,
+   "count": 10,
    "fam": "Industrials, Machinery & Construction",
-   "name": "Engineering, Construction & Infrastructure Services"
+   "name": "Diversified Conglomerates & Holding Companies"
   },
   {
    "count": 10,
@@ -344,7 +344,7 @@ window.DKSJ.meta = {
    "name": "HVAC, Refrigeration & Building Systems"
   },
   {
-   "count": 10,
+   "count": 9,
    "fam": "Industrials, Machinery & Construction",
    "name": "Power Generation, Engines & Propulsion"
   },
@@ -486,12 +486,12 @@ window.DKSJ.meta = {
   {
    "count": 5,
    "fam": "Software, Internet & Cybersecurity",
-   "name": "Data Platforms"
+   "name": "Dev Platforms/APIs"
   },
   {
-   "count": 5,
+   "count": 4,
    "fam": "Software, Internet & Cybersecurity",
-   "name": "Dev Platforms/APIs"
+   "name": "Data Platforms"
   },
   {
    "count": 3,
@@ -502,11 +502,6 @@ window.DKSJ.meta = {
    "count": 3,
    "fam": "Software, Internet & Cybersecurity",
    "name": "Security/Compliance Apps"
-  },
-  {
-   "count": 2,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Search, Browsers & Consumer Internet"
   },
   {
    "count": 2,
@@ -522,6 +517,11 @@ window.DKSJ.meta = {
    "count": 1,
    "fam": "Software, Internet & Cybersecurity",
    "name": "Property & Vehicle Marketplaces"
+  },
+  {
+   "count": 1,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Search, Browsers & Consumer Internet"
   },
   {
    "count": 11,
@@ -551,27 +551,17 @@ window.DKSJ.meta = {
   {
    "count": 7,
    "fam": "Power, Utilities, Nuclear & Renewables",
-   "name": "Geothermal Power"
-  },
-  {
-   "count": 7,
-   "fam": "Power, Utilities, Nuclear & Renewables",
    "name": "Hydrogen, Biofuels, Fuel Cells & Distributed Power"
   },
   {
    "count": 6,
    "fam": "Power, Utilities, Nuclear & Renewables",
+   "name": "Geothermal Power"
+  },
+  {
+   "count": 6,
+   "fam": "Power, Utilities, Nuclear & Renewables",
    "name": "Grid Equipment, Software & Power Distribution"
-  },
-  {
-   "count": 5,
-   "fam": "Power, Utilities, Nuclear & Renewables",
-   "name": "Diversified Infrastructure, Generators & Yieldcos"
-  },
-  {
-   "count": 5,
-   "fam": "Power, Utilities, Nuclear & Renewables",
-   "name": "Merchant Power"
   },
   {
    "count": 5,
@@ -591,6 +581,16 @@ window.DKSJ.meta = {
   {
    "count": 4,
    "fam": "Power, Utilities, Nuclear & Renewables",
+   "name": "Diversified Infrastructure, Generators & Yieldcos"
+  },
+  {
+   "count": 4,
+   "fam": "Power, Utilities, Nuclear & Renewables",
+   "name": "Merchant Power"
+  },
+  {
+   "count": 4,
+   "fam": "Power, Utilities, Nuclear & Renewables",
    "name": "Solar \u2014 Modules, Inverters, Trackers & Residential"
   },
   {
@@ -601,12 +601,12 @@ window.DKSJ.meta = {
   {
    "count": 3,
    "fam": "Power, Utilities, Nuclear & Renewables",
-   "name": "Energy Storage & Batteries"
+   "name": "Power Distribution Systems"
   },
   {
-   "count": 3,
+   "count": 2,
    "fam": "Power, Utilities, Nuclear & Renewables",
-   "name": "Power Distribution Systems"
+   "name": "Energy Storage & Batteries"
   },
   {
    "count": 1,
@@ -634,7 +634,7 @@ window.DKSJ.meta = {
    "name": "Oilfield Services, Equipment & Logistics"
   },
   {
-   "count": 9,
+   "count": 8,
    "fam": "Oil, Gas & Energy Services",
    "name": "LNG & Gas Carriers"
   },
@@ -674,11 +674,6 @@ window.DKSJ.meta = {
    "name": "Integrated OFS"
   },
   {
-   "count": 3,
-   "fam": "Oil, Gas & Energy Services",
-   "name": "International, Offshore & Oil Sands E&P"
-  },
-  {
    "count": 2,
    "fam": "Oil, Gas & Energy Services",
    "name": "Drilling & completion equipment"
@@ -687,6 +682,11 @@ window.DKSJ.meta = {
    "count": 2,
    "fam": "Oil, Gas & Energy Services",
    "name": "International E&P"
+  },
+  {
+   "count": 2,
+   "fam": "Oil, Gas & Energy Services",
+   "name": "International, Offshore & Oil Sands E&P"
   },
   {
    "count": 2,
@@ -709,7 +709,7 @@ window.DKSJ.meta = {
    "name": "Crude & NGL Logistics"
   },
   {
-   "count": 25,
+   "count": 24,
    "fam": "Banks, Lending & Consumer Credit",
    "name": "International Banks"
   },
@@ -786,22 +786,17 @@ window.DKSJ.meta = {
   {
    "count": 6,
    "fam": "Mining, Metals, Chemicals & Agriculture",
-   "name": "Diversified & Polymetallic Miners"
+   "name": "Steel Producers"
   },
   {
-   "count": 6,
+   "count": 5,
    "fam": "Mining, Metals, Chemicals & Agriculture",
-   "name": "Steel Producers"
+   "name": "Diversified & Polymetallic Miners"
   },
   {
    "count": 4,
    "fam": "Mining, Metals, Chemicals & Agriculture",
    "name": "Advanced Polymers & Specialty Materials"
-  },
-  {
-   "count": 4,
-   "fam": "Mining, Metals, Chemicals & Agriculture",
-   "name": "Specialty Minerals, Catalysts & Battery Materials"
   },
   {
    "count": 4,
@@ -817,6 +812,11 @@ window.DKSJ.meta = {
    "count": 3,
    "fam": "Mining, Metals, Chemicals & Agriculture",
    "name": "Rare Earth & Battery Metals"
+  },
+  {
+   "count": 3,
+   "fam": "Mining, Metals, Chemicals & Agriculture",
+   "name": "Specialty Minerals, Catalysts & Battery Materials"
   },
   {
    "count": 2,
@@ -849,17 +849,17 @@ window.DKSJ.meta = {
    "name": "Space, Satellites & Launch"
   },
   {
-   "count": 7,
-   "fam": "Aerospace, Defence & Space",
-   "name": "Aerospace Components & Propulsion"
-  },
-  {
    "count": 5,
    "fam": "Aerospace, Defence & Space",
    "name": "Aerospace & Defence \u2014 Aircraft, Engines & Specialist"
   },
   {
    "count": 5,
+   "fam": "Aerospace, Defence & Space",
+   "name": "Aerospace Components & Propulsion"
+  },
+  {
+   "count": 4,
    "fam": "Aerospace, Defence & Space",
    "name": "Defence IT & Mission Services"
   },
@@ -879,7 +879,7 @@ window.DKSJ.meta = {
    "name": "ISR & Mission Systems"
   },
   {
-   "count": 15,
+   "count": 14,
    "fam": "Funds, ETFs, Preferreds & Crypto",
    "name": "Country & Regional ETFs"
   },
@@ -891,12 +891,12 @@ window.DKSJ.meta = {
   {
    "count": 5,
    "fam": "Funds, ETFs, Preferreds & Crypto",
-   "name": "Nuclear & Uranium ETFs"
+   "name": "Crypto & Digital Assets"
   },
   {
-   "count": 4,
+   "count": 5,
    "fam": "Funds, ETFs, Preferreds & Crypto",
-   "name": "Crypto & Digital Assets"
+   "name": "Nuclear & Uranium ETFs"
   },
   {
    "count": 1,
@@ -949,7 +949,7 @@ window.DKSJ.meta = {
    "name": "Packaged Foods \u2014 Meat & Poultry"
   },
   {
-   "count": 11,
+   "count": 9,
    "fam": "Real Estate & Telecom Infrastructure",
    "name": "Telecom, Broadband & Communications Infrastructure"
   },
@@ -1144,36 +1144,6 @@ window.DKSJ.meta = {
    "name": "Specialty Care Services"
   },
   {
-   "count": 4,
-   "fam": "Media, Entertainment & Consumer Services",
-   "name": "Broadcast & Cable Media"
-  },
-  {
-   "count": 4,
-   "fam": "Media, Entertainment & Consumer Services",
-   "name": "Marketing/Adtech"
-  },
-  {
-   "count": 4,
-   "fam": "Media, Entertainment & Consumer Services",
-   "name": "Music, Sports & Entertainment Properties"
-  },
-  {
-   "count": 3,
-   "fam": "Media, Entertainment & Consumer Services",
-   "name": "Education & Training Services"
-  },
-  {
-   "count": 3,
-   "fam": "Media, Entertainment & Consumer Services",
-   "name": "Streaming & Content"
-  },
-  {
-   "count": 1,
-   "fam": "Media, Entertainment & Consumer Services",
-   "name": "Personal & Household Services"
-  },
-  {
    "count": 5,
    "fam": "Retail, Restaurants, Travel & Leisure",
    "name": "Specialty Retail"
@@ -1217,6 +1187,36 @@ window.DKSJ.meta = {
    "count": 1,
    "fam": "Retail, Restaurants, Travel & Leisure",
    "name": "Leisure & Fitness"
+  },
+  {
+   "count": 4,
+   "fam": "Media, Entertainment & Consumer Services",
+   "name": "Broadcast & Cable Media"
+  },
+  {
+   "count": 4,
+   "fam": "Media, Entertainment & Consumer Services",
+   "name": "Marketing/Adtech"
+  },
+  {
+   "count": 3,
+   "fam": "Media, Entertainment & Consumer Services",
+   "name": "Education & Training Services"
+  },
+  {
+   "count": 3,
+   "fam": "Media, Entertainment & Consumer Services",
+   "name": "Music, Sports & Entertainment Properties"
+  },
+  {
+   "count": 3,
+   "fam": "Media, Entertainment & Consumer Services",
+   "name": "Streaming & Content"
+  },
+  {
+   "count": 1,
+   "fam": "Media, Entertainment & Consumer Services",
+   "name": "Personal & Household Services"
   },
   {
    "count": 7,
@@ -1277,49 +1277,49 @@ window.DKSJ.meta = {
   25
  ],
  "n_categories": 201,
- "n_changed": 1,
- "n_memo": 402,
- "n_memo_pages": 464,
+ "n_changed": 0,
+ "n_memo": 3,
+ "n_memo_pages": 5,
  "net_down": 0,
  "net_up": 0,
  "sectors": [
   {
-   "count": 166,
+   "count": 165,
    "name": "Semiconductors, Hardware & Data Centres",
    "slug": "semiconductors-hardware-data-centres"
   },
   {
-   "count": 128,
+   "count": 126,
    "name": "Industrials, Machinery & Construction",
    "slug": "industrials-machinery-construction"
   },
   {
-   "count": 128,
+   "count": 126,
    "name": "Software, Internet & Cybersecurity",
    "slug": "software-internet-cybersecurity"
   },
   {
-   "count": 106,
+   "count": 102,
    "name": "Power, Utilities, Nuclear & Renewables",
    "slug": "power-utilities-nuclear-renewables"
   },
   {
-   "count": 90,
+   "count": 88,
    "name": "Oil, Gas & Energy Services",
    "slug": "oil-gas-energy-services"
   },
   {
-   "count": 60,
+   "count": 59,
    "name": "Banks, Lending & Consumer Credit",
    "slug": "banks-lending-consumer-credit"
   },
   {
-   "count": 55,
+   "count": 53,
    "name": "Mining, Metals, Chemicals & Agriculture",
    "slug": "mining-metals-chemicals-agriculture"
   },
   {
-   "count": 47,
+   "count": 44,
    "name": "Aerospace, Defence & Space",
    "slug": "aerospace-defence-space"
   },
@@ -1334,7 +1334,7 @@ window.DKSJ.meta = {
    "slug": "food-beverages-tobacco-cannabis"
   },
   {
-   "count": 28,
+   "count": 26,
    "name": "Real Estate & Telecom Infrastructure",
    "slug": "real-estate-telecom-infrastructure"
   },
@@ -1355,13 +1355,13 @@ window.DKSJ.meta = {
   },
   {
    "count": 19,
-   "name": "Media, Entertainment & Consumer Services",
-   "slug": "media-entertainment-consumer-services"
-  },
-  {
-   "count": 19,
    "name": "Retail, Restaurants, Travel & Leisure",
    "slug": "retail-restaurants-travel-leisure"
+  },
+  {
+   "count": 18,
+   "name": "Media, Entertainment & Consumer Services",
+   "slug": "media-entertainment-consumer-services"
   },
   {
    "count": 13,
@@ -1374,5 +1374,5 @@ window.DKSJ.meta = {
    "slug": "insurance"
   }
  ],
- "total": 995
+ "total": 975
 };
