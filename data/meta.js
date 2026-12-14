@@ -47,43 +47,43 @@ window.DKSJ.meta = {
   {
    "counts": {
     "BUY": 5,
-    "SELL NOW": 131,
-    "UNSURE": 51,
-    "WATCH FOR BUY": 203,
-    "WATCH FOR SELL": 47
+    "SELL NOW": 256,
+    "UNSURE": 71,
+    "WATCH FOR BUY": 435,
+    "WATCH FOR SELL": 94
    },
    "counts_h": {
     "10": {
-     "BUY": 33,
-     "SELL NOW": 131,
-     "UNSURE": 51,
-     "WATCH FOR BUY": 175,
-     "WATCH FOR SELL": 47
+     "BUY": 46,
+     "SELL NOW": 256,
+     "UNSURE": 71,
+     "WATCH FOR BUY": 394,
+     "WATCH FOR SELL": 94
     },
     "15": {
-     "BUY": 18,
-     "SELL NOW": 131,
-     "UNSURE": 51,
-     "WATCH FOR BUY": 190,
-     "WATCH FOR SELL": 47
+     "BUY": 27,
+     "SELL NOW": 256,
+     "UNSURE": 71,
+     "WATCH FOR BUY": 413,
+     "WATCH FOR SELL": 94
     },
     "20": {
-     "BUY": 10,
-     "SELL NOW": 131,
-     "UNSURE": 51,
-     "WATCH FOR BUY": 198,
-     "WATCH FOR SELL": 47
+     "BUY": 13,
+     "SELL NOW": 256,
+     "UNSURE": 71,
+     "WATCH FOR BUY": 427,
+     "WATCH FOR SELL": 94
     },
     "25": {
      "BUY": 5,
-     "SELL NOW": 131,
-     "UNSURE": 51,
-     "WATCH FOR BUY": 203,
-     "WATCH FOR SELL": 47
+     "SELL NOW": 256,
+     "UNSURE": 71,
+     "WATCH FOR BUY": 435,
+     "WATCH FOR SELL": 94
     }
    },
    "id": "a4",
-   "n_calls": 437,
+   "n_calls": 861,
    "n_memos": 389,
    "name": "Claude Duet"
   },
@@ -134,39 +134,39 @@ window.DKSJ.meta = {
  "asOf": "Dec 11, 2026",
  "counts": {
   "BUY": 34,
-  "SELL NOW": 281,
-  "UNSURE": 62,
-  "WATCH FOR BUY": 609,
-  "WATCH FOR SELL": 135
+  "SELL NOW": 325,
+  "UNSURE": 78,
+  "WATCH FOR BUY": 646,
+  "WATCH FOR SELL": 156
  },
  "counts_h": {
   "10": {
-   "BUY": 170,
-   "SELL NOW": 281,
-   "UNSURE": 62,
-   "WATCH FOR BUY": 510,
-   "WATCH FOR SELL": 132
+   "BUY": 174,
+   "SELL NOW": 325,
+   "UNSURE": 78,
+   "WATCH FOR BUY": 586,
+   "WATCH FOR SELL": 153
   },
   "15": {
-   "BUY": 103,
-   "SELL NOW": 281,
-   "UNSURE": 62,
-   "WATCH FOR BUY": 560,
-   "WATCH FOR SELL": 132
+   "BUY": 107,
+   "SELL NOW": 325,
+   "UNSURE": 78,
+   "WATCH FOR BUY": 619,
+   "WATCH FOR SELL": 153
   },
   "20": {
-   "BUY": 59,
-   "SELL NOW": 281,
-   "UNSURE": 62,
-   "WATCH FOR BUY": 592,
-   "WATCH FOR SELL": 134
+   "BUY": 60,
+   "SELL NOW": 325,
+   "UNSURE": 78,
+   "WATCH FOR BUY": 635,
+   "WATCH FOR SELL": 155
   },
   "25": {
    "BUY": 34,
-   "SELL NOW": 281,
-   "UNSURE": 62,
-   "WATCH FOR BUY": 609,
-   "WATCH FOR SELL": 135
+   "SELL NOW": 325,
+   "UNSURE": 78,
+   "WATCH FOR BUY": 646,
+   "WATCH FOR SELL": 156
   }
  },
  "families": [
@@ -177,13 +177,13 @@ window.DKSJ.meta = {
   },
   {
    "count": 128,
-   "name": "Software, Internet & Cybersecurity",
-   "slug": "software-internet-cybersecurity"
-  },
-  {
-   "count": 127,
    "name": "Industrials, Machinery & Construction",
    "slug": "industrials-machinery-construction"
+  },
+  {
+   "count": 128,
+   "name": "Software, Internet & Cybersecurity",
+   "slug": "software-internet-cybersecurity"
   },
   {
    "count": 106,
@@ -191,7 +191,7 @@ window.DKSJ.meta = {
    "slug": "power-utilities-nuclear-renewables"
   },
   {
-   "count": 89,
+   "count": 90,
    "name": "Oil, Gas & Energy Services",
    "slug": "oil-gas-energy-services"
   },
@@ -319,96 +319,6 @@ window.DKSJ.meta = {
    "name": "Data Centre Operators & REITs"
   },
   {
-   "count": 18,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "DevTools/Design"
-  },
-  {
-   "count": 12,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Consumer Internet/Media"
-  },
-  {
-   "count": 12,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "IT Services & Consulting"
-  },
-  {
-   "count": 12,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Vertical SaaS"
-  },
-  {
-   "count": 11,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Cybersecurity"
-  },
-  {
-   "count": 10,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Front-Office SaaS"
-  },
-  {
-   "count": 8,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Data/Analytics Apps"
-  },
-  {
-   "count": 8,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Global E-commerce & Specialised Marketplaces"
-  },
-  {
-   "count": 7,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Commerce/Payments SW"
-  },
-  {
-   "count": 7,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "ERP/Back-Office"
-  },
-  {
-   "count": 5,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Data Platforms"
-  },
-  {
-   "count": 5,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Dev Platforms/APIs"
-  },
-  {
-   "count": 3,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Cloud Infrastructure & Application Software"
-  },
-  {
-   "count": 3,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Security/Compliance Apps"
-  },
-  {
-   "count": 2,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Search, Browsers & Consumer Internet"
-  },
-  {
-   "count": 2,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Social & Community Platforms"
-  },
-  {
-   "count": 2,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Storage/Data Mgmt"
-  },
-  {
-   "count": 1,
-   "fam": "Software, Internet & Cybersecurity",
-   "name": "Property & Vehicle Marketplaces"
-  },
-  {
    "count": 24,
    "fam": "Industrials, Machinery & Construction",
    "name": "Electrical Equipment, Cables & Grid Components"
@@ -421,12 +331,12 @@ window.DKSJ.meta = {
   {
    "count": 11,
    "fam": "Industrials, Machinery & Construction",
-   "name": "Engineering, Construction & Infrastructure Services"
+   "name": "Diversified Conglomerates & Holding Companies"
   },
   {
-   "count": 10,
+   "count": 11,
    "fam": "Industrials, Machinery & Construction",
-   "name": "Diversified Conglomerates & Holding Companies"
+   "name": "Engineering, Construction & Infrastructure Services"
   },
   {
    "count": 10,
@@ -522,6 +432,96 @@ window.DKSJ.meta = {
    "count": 1,
    "fam": "Industrials, Machinery & Construction",
    "name": "Protective Equipment & Ordnance"
+  },
+  {
+   "count": 18,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "DevTools/Design"
+  },
+  {
+   "count": 12,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Consumer Internet/Media"
+  },
+  {
+   "count": 12,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "IT Services & Consulting"
+  },
+  {
+   "count": 12,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Vertical SaaS"
+  },
+  {
+   "count": 11,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Cybersecurity"
+  },
+  {
+   "count": 10,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Front-Office SaaS"
+  },
+  {
+   "count": 8,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Data/Analytics Apps"
+  },
+  {
+   "count": 8,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Global E-commerce & Specialised Marketplaces"
+  },
+  {
+   "count": 7,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Commerce/Payments SW"
+  },
+  {
+   "count": 7,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "ERP/Back-Office"
+  },
+  {
+   "count": 5,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Data Platforms"
+  },
+  {
+   "count": 5,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Dev Platforms/APIs"
+  },
+  {
+   "count": 3,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Cloud Infrastructure & Application Software"
+  },
+  {
+   "count": 3,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Security/Compliance Apps"
+  },
+  {
+   "count": 2,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Search, Browsers & Consumer Internet"
+  },
+  {
+   "count": 2,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Social & Community Platforms"
+  },
+  {
+   "count": 2,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Storage/Data Mgmt"
+  },
+  {
+   "count": 1,
+   "fam": "Software, Internet & Cybersecurity",
+   "name": "Property & Vehicle Marketplaces"
   },
   {
    "count": 11,
@@ -644,7 +644,7 @@ window.DKSJ.meta = {
    "name": "Appalachian gas E&P"
   },
   {
-   "count": 6,
+   "count": 7,
    "fam": "Oil, Gas & Energy Services",
    "name": "Integrated Oil Majors"
   },
@@ -1277,7 +1277,7 @@ window.DKSJ.meta = {
   25
  ],
  "n_categories": 201,
- "n_changed": 0,
+ "n_changed": 1,
  "n_memo": 402,
  "n_memo_pages": 464,
  "net_down": 0,
@@ -1290,13 +1290,13 @@ window.DKSJ.meta = {
   },
   {
    "count": 128,
-   "name": "Software, Internet & Cybersecurity",
-   "slug": "software-internet-cybersecurity"
-  },
-  {
-   "count": 127,
    "name": "Industrials, Machinery & Construction",
    "slug": "industrials-machinery-construction"
+  },
+  {
+   "count": 128,
+   "name": "Software, Internet & Cybersecurity",
+   "slug": "software-internet-cybersecurity"
   },
   {
    "count": 106,
@@ -1304,7 +1304,7 @@ window.DKSJ.meta = {
    "slug": "power-utilities-nuclear-renewables"
   },
   {
-   "count": 89,
+   "count": 90,
    "name": "Oil, Gas & Energy Services",
    "slug": "oil-gas-energy-services"
   },
@@ -1374,5 +1374,5 @@ window.DKSJ.meta = {
    "slug": "insurance"
   }
  ],
- "total": 993
+ "total": 995
 };
