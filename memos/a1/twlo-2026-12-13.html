@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twilio (TWLO) — SELL NOW — DK Street Journal</title>
+<meta name="description" content="SELL NOW at every hurdle after the 19.2% earnings drop; expected return -10.0% a year.">
+<meta property="og:title" content="Twilio (TWLO) — SELL NOW">
+<meta property="og:site_name" content="DK Street Journal">
+<meta property="og:image" content="https://dkstreetjournal.com/assets/og-image.png">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="icon" type="image/png" href="../../assets/logo-mark.png">
+<style>
+/* Memo house style — the owner's memo prompt, "Design" section, applied
+   by the SERVER (agents cannot style: the sanitiser strips every style).
+   Screen and print share the palette, justification and tables; the
+   printed memo (the PDF) adds the type sizes, 0.6in margins, page
+   numbers with the running section name, and the no-split rules.
+   Palette: text navy #14213D; headings, rules, header bands blue #2456E6;
+   positive #12A150; negative #E5383B; light blue tint #EEF3FE.
+   Calls: BUY #12A150, WATCH FOR BUY #0FA3B1, UNSURE #6B7280,
+   WATCH FOR SELL #F77F00, SELL NOW #E5383B. */
+body{margin:0;background:#F7F8FA;color:#14213D;font-family:"Helvetica Neue",Helvetica,Arial,"DejaVu Sans",sans-serif;font-size:15px}
+a{color:#2456E6}a:hover{color:#14213D}
+h1,h2,h3,h4{margin:0;color:#14213D}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px 56px;box-sizing:border-box}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;padding:14px 0;border-bottom:1px solid #D9E1F5}
+.wordmark{font-weight:700;font-size:18px;color:#14213D;text-decoration:none}
+.caveat{font-size:12px;color:#5B6475;margin:12px 0 0;line-height:1.5}
+.cohead{padding:24px 0 6px}
+.cohead h1{font-size:28px;line-height:1.15;letter-spacing:-0.01em}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:16px;background:#fff;border:1px solid #D9E1F5;font-weight:600;font-size:13px}
+.pd{display:inline-block;width:10px;height:10px;border-radius:50%;flex:none;vertical-align:middle}
+.r5{background:#12A150}.r4{background:#0FA3B1}.r3{background:#6B7280}.r2{background:#F77F00}.r1{background:#E5383B}
+.call{font-weight:700}
+.call.r5,.call.r4,.call.r3,.call.r2,.call.r1{background:none}
+.call.r5{color:#12A150}.call.r4{color:#0FA3B1}.call.r3{color:#6B7280}.call.r2{color:#F77F00}.call.r1{color:#E5383B}
+article{background:#fff;border:1px solid #E3E8F4;border-radius:12px;padding:28px 32px;margin-top:16px;hyphens:auto;-webkit-hyphens:auto}
+article h1.memotitle{display:none}
+.titleline{font-size:14px;color:#14213D;margin:0 0 8px;font-weight:600}
+article h2{font-size:17px;font-weight:700;color:#2456E6;margin:22px 0 8px;padding-bottom:4px;border-bottom:1.5px solid #2456E6}
+article h3{font-size:15px;font-weight:700;color:#2456E6;margin:16px 0 6px}
+article p,article li{line-height:1.55;text-align:justify}
+article p{margin:7px 0}
+article ul,article ol{padding-left:20px;margin:6px 0}
+.lede{font-size:1.04em}
+.callout{background:#EEF3FE;border-left:3px solid #2456E6;padding:8px 12px}
+.note,.muted{color:#5B6475}
+.note{font-size:.85em;text-align:left}
+.kpi-grid{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.kpi{background:#EEF3FE;border-radius:6px;padding:6px 10px}
+.pos{color:#12A150;font-weight:600}.neg{color:#E5383B;font-weight:600}
+.callbox{background:#EEF3FE;border:1.5px solid #2456E6;border-radius:8px;padding:10px 14px;margin:10px 0}
+.callbox .cbrow{display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between}
+.callbox .cbcall{font-size:1.15em;font-weight:800}
+.callbox p{margin:4px 0;text-align:left}
+.vhead{font-size:14px;font-weight:700;color:#2456E6;margin:12px 0 6px}
+.panel{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:6px 0}
+.tile{background:#EEF3FE;border-radius:6px;padding:7px 9px}
+.tile .tname{font-size:11px;font-weight:600;color:#3B4A6B;line-height:1.25}
+.tile .tval{font-size:19px;font-weight:700;margin:2px 0;color:#14213D;line-height:1.15}
+.tile .tsub{font-size:10.5px;color:#3B4A6B;line-height:1.35}
+.tile{hyphens:manual;-webkit-hyphens:manual}
+.tile .na{font-size:12px;font-weight:600;line-height:1.2}
+.tile.key{background:#2456E6;color:#fff}
+.tile.key .tname,.tile.key .tval,.tile.key .tsub{color:#fff}
+.why{font-size:.9em;margin:4px 0 0;text-align:left}
+/* every table: blue header band, white text, light-blue zebra rows,
+   numbers right-aligned, labels left-aligned */
+article table{border-collapse:collapse;width:100%;font-size:13px;margin:8px 0;page-break-inside:auto}
+article th,article td{padding:4px 6px;text-align:left;vertical-align:top;hyphens:manual}
+article thead th,article tr.hdr th{background:#2456E6;color:#fff;font-weight:600}
+article tbody tr:nth-child(even) td,article tbody tr:nth-child(even) th{background:#EEF3FE}
+article td.num,article th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+article caption{caption-side:top;text-align:left;font-weight:700;color:#14213D;padding:2px 0 4px}
+.tblwrap{margin:8px 0}
+figure{margin:10px 0}
+figure.chart img{width:100%;height:auto;border:0;display:block}
+figcaption{font-size:.85em;color:#5B6475;margin-top:3px}
+/* the price chart beside its key-figures table */
+.side{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:start}
+.side figure{margin:0}
+.toc{columns:2;font-size:.92em}
+.toc a{color:#14213D;text-decoration:none}
+footer{margin-top:24px;border-top:1px solid #D9E1F5;padding-top:14px}
+footer p{font-size:12px;color:#5B6475;margin:0}
+
+/* ---------------------------------------------------------------- PDF */
+@page{size:Letter;margin:0.6in 0.6in 0.65in;
+  @bottom-right{content:"Page " counter(page) " of " counter(pages);font-size:7.5pt;color:#5B6475;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+  @bottom-left{content:string(memotitle);font-size:7.5pt;color:#5B6475;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+  @top-right{content:string(section, start);font-size:7.5pt;color:#2456E6;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}}
+@page:first{@top-right{content:none}}
+@media print{
+  body{background:#fff;font-size:9.25pt}
+  nav,.caveat,.cohead,footer .web{display:none}
+  .wrap{max-width:none;padding:0}
+  article{border:0;border-radius:0;padding:0;margin:0}
+  article h1.memotitle{display:block;font-size:15pt;line-height:1.2;margin:0 0 2pt;string-set:memotitle content()}
+  .titleline{font-size:9pt;margin:0 0 4pt}
+  article h2{font-size:11.5pt;margin:9pt 0 4pt;padding-bottom:2pt;string-set:section content()}
+  article h3{font-size:10pt;margin:6pt 0 3pt}
+  article p{margin:3.5pt 0;line-height:1.38}
+  article li{line-height:1.38}
+  article table{font-size:8pt;margin:4pt 0}
+  article th,article td{padding:2pt 4pt}
+  .callbox{padding:6pt 9pt;margin:5pt 0}
+  .vhead{font-size:10pt;margin:6pt 0 3pt}
+  .panel{gap:3pt;margin:3pt 0}
+  .tile{padding:3.5pt 5pt;border-radius:3pt}
+  .tile .tname{font-size:6.8pt}
+  .tile .tval{font-size:11.5pt;margin:1pt 0}
+  .tile .tsub{font-size:6.5pt}
+  .tile .na{font-size:7.5pt}
+  .why{font-size:8pt}
+  figure{margin:5pt 0}
+  figcaption{font-size:7.5pt}
+  .side{gap:9pt}
+  footer{margin-top:10pt;padding-top:6pt}
+  footer p{font-size:7pt}
+  /* nothing split, nothing stranded */
+  h2,h3,h4,caption{break-after:avoid;page-break-after:avoid}
+  tr,.tile,.callbox,figure,.kpi,.side,.why{break-inside:avoid;page-break-inside:avoid}
+  thead{display:table-header-group}
+  p{orphans:3;widows:3}
+  .toc{columns:1}
+  .toc a::after{content:leader('.') target-counter(attr(href), page)}
+  #contents{break-after:page}
+}
+</style>
+<style media="screen">
+/* Screen only. A separate block because the PDF renderer (WeasyPrint)
+   cannot parse media FEATURES and does not know overflow-x — it warned on
+   every memo — and it skips a stylesheet whose media is not print. */
+@media (max-width:760px){.panel{grid-template-columns:repeat(2,1fr)}article{padding:20px 16px}}
+.tblwrap{overflow-x:auto}
+@media (max-width:760px){.side{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="wordmark" href="../../index.html">DK Street Journal</a><a href="../../index.html" style="text-decoration:none;color:#5B6475">← All companies</a><a href="index.html" style="text-decoration:none;color:#5B6475">More from Muse</a><a href="../index.html" style="text-decoration:none;color:#5B6475">All memos</a></nav>
+<p class="caveat">Not investment advice. Everything here was generated by agents and is published for information only; use at your own risk — no attempt has been made to verify accuracy.</p>
+<div class="cohead"><h1>Twilio (TWLO) — SELL NOW</h1>
+<p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="pill"><span class="pd r1"></span>TWLO · SELL NOW · medium conviction</span><span style="color:#5B6475;font-size:13px">Investment memo by Muse · Dec 13, 2026 · <span class="printhint">To save a PDF, print this page</span></span></p></div>
+<article>
+<h1 class='memotitle'>Twilio (TWLO) — SELL NOW</h1>
+<p class="memoversions" style="margin:2px 0 8px;color:#5B6475;font-size:12px">Research analyst v8 · Investment memo v4 · Calls v2</p>
+<p class="titleline">Twilio Inc. (TWLO) | Dec 13, 2026 | Closing price $165.49 on Dec 11, 2026 | Market cap $25.6B</p>
+<div class="callbox"><div class="cbrow"><span><span class="pd r1" style="display:inline-block;margin-right:6px"></span><span class="cbcall call r1">SELL NOW</span> · TWLO <span style="font-weight:400">at the 25% hurdle</span></span><span><strong>Medium conviction</strong></span></div><div class="cbrow"><span>Expected return: <strong>-10%/yr</strong> over 36 months</span><span></span></div><table class="ladder"><thead><tr><th>Hurdle</th><th>Call</th><th>Price needed in 36 months</th><th>Buy-below</th></tr></thead><tbody><tr><td>10% a year</td><td class="call r1">SELL NOW</td><td class="num">$220.27</td><td>—</td></tr><tr><td>15% a year</td><td class="call r1">SELL NOW</td><td class="num">$251.69</td><td>—</td></tr><tr><td>20% a year</td><td class="call r1">SELL NOW</td><td class="num">$285.97</td><td>—</td></tr><tr><td>25% a year</td><td class="call r1">SELL NOW</td><td class="num">$323.22</td><td>—</td></tr></tbody></table><p style="font-size:13px;color:#374151">earnings drop -19.2% after the 2026-10-29 report, bearish trend — close $165.49 on Dec 11, 2026</p></div><h2>Valuation at a glance — TWLO</h2><div class="panel"><div class="tile key"><div class="tname">Forward P/E</div><div class="tval">26.9x</div><div class="tsub">5-yr median 29.8x (10% below)<br>Peers 21.2x (27% above)</div></div><div class="tile"><div class="tname">P/E (trailing)</div><div class="tval">19.9x</div><div class="tsub">Peers 62.0x (68% below)</div></div><div class="tile key"><div class="tname">Price to sales</div><div class="tval">4.4x</div><div class="tsub">5-yr median 4.0x (9% above)<br>Peers 2.7x (64% above)</div></div><div class="tile"><div class="tname">Price to gross profit</div><div class="tval">9.0x</div><div class="tsub">5-yr median 7.9x (15% above)<br>Peers 3.6x (152% above)</div></div><div class="tile"><div class="tname">EV to EBITDA</div><div class="tval">60.9x</div><div class="tsub">Peers 24.2x (152% above)</div></div><div class="tile"><div class="tname">Price to book</div><div class="tval">2.8x</div><div class="tsub">5-yr median 2.3x (24% above)<br>Peers 2.8x (0% below)</div></div><div class="tile"><div class="tname">Free cash flow yield</div><div class="tval">4.3%</div><div class="tsub">5-yr median 2.6% (66% above)<br>Peers 7.8% (45% below)</div></div><div class="tile"><div class="tname">Dividend yield</div><div class="tval">0.0%</div><div class="tsub">5-yr median 0.0%</div></div></div><p style="font-size:13px;color:#374151">Forward P/E and price to sales are key: Twilio has only just become profitable on a reported basis, so the market prices it on adjusted forward earnings and on sales.</p>
+
+<section id="price-trend">
+<h2>Price and trend</h2>
+<p class="lede">Twilio closed at $165.49 on December 11, 2026, in a 52-week range of $108.49 to $301.27, down 27.2% in three months while the S&amp;P 500 fell 7.5%. The shares stand 11.0% below their 20-day average of $185.97, 26.1% below their 50-day average of $223.88 and 24.9% below their 150-day average of $220.35. The call is SELL NOW because of what the October 29 earnings report revealed and how the price answered it, set out below; the expected return on the same figures is -10.0% a year.</p>
+<div class="side"><figure class="chart"><img src="../../assets/memo/a1/twlo-2026-12-13/price-TWLO-12m-2026-12-11.png" alt="price chart, TWLO, 12m"><figcaption>Twilio, 12 months, with 20/50/150-day averages</figcaption></figure><div><table class="compact"><thead><tr><th></th><th class="num">1 mo</th><th class="num">3 mo</th><th class="num">6 mo</th><th class="num">12 mo</th></tr></thead><tbody>
+<tr><td>TWLO</td><td class="num">-21.6%</td><td class="num">-27.2%</td><td class="num">-18.9%</td><td class="num">24.5%</td></tr>
+<tr><td>S&amp;P 500</td><td class="num">-6.5%</td><td class="num">-7.5%</td><td class="num">-4.4%</td><td class="num">4.6%</td></tr>
+</tbody></table></div></div>
+<p class="callout">The October 29, 2026 earnings report beat estimates and the stock still fell 19.2%. Third-quarter revenue was $1.56 billion, up 20%, and adjusted earnings per share were $1.65 against about $1.47 expected, with full-year guidance raised. What disappointed was the path ahead: organic revenue growth was guided down from 16% in the third quarter to 11-12% in the fourth, with at least 10% for 2027, and fourth-quarter operating income was guided to $300-310 million, below the third quarter's $326 million, as hosting costs rose for the holiday period and carrier pass-through fees pressed gross margin (49% in the quarter, down a point year on year). A stock that had roughly doubled in the year before the report was priced for the faster path, and the report removed it.</p>
+<p>The price has been below its 20-day average since October 14, below its 50-day average since October 27 and below its 150-day average since November 12. Four of five peers are in firm downtrends and only one stands above its 50-day average. Until the next report or a close back above the pre-report level, the drop is the information.</p>
+</section>
+<section id="company">
+<h2>The company</h2>
+<p class="lede">Twilio sells communications infrastructure by the message and minute: text messages, voice calls, login codes and alerts that other companies embed in their products, plus customer-data and identity software around those rails.</p>
+<p>Revenue was $5.07 billion in 2025, up 13.7%, at a 48.9% gross margin, a 5.4% operating margin before depreciation and amortization (EBITDA margin) and a 0.7% net margin. Market value is about $25.6 billion at the closing price, with essentially no net debt. Analysts see revenue of $6.07 billion in 2026, up 19.7%, then growth slowing to 11.7%, 10.6%, 4.4% and 6.5%. It is the largest provider of its kind in the world, with about 35% global share, direct connections to major carriers in more than 180 countries and delivery rates around 99% for large enterprises. There is no dividend.</p>
+</section>
+<section id="sector">
+<h2>The sector</h2>
+<p>Communications-as-infrastructure is splitting in two. Carrier relationships, regulatory standing and deliverability remain defensible; raw messaging interfaces commoditize, with per-message prices falling about 5-8% a year and carrier pass-through fees (about $190 million of drag in 2026) pressing gross margin while leaving gross profit dollars intact. AI voice agents are a volume tailwind on the same rails, and enterprises are buying orchestration and memory layers above raw messaging. The peer group is falling with it: the median peer fell 4.2% over six months and 4.0% over 12 months, two of five rose over 12 months, and expected revenue growth runs from 12.6% to 22.7% against Twilio's 19.7% for 2026 slowing thereafter.</p>
+</section>
+<section id="macro">
+<h2>Economy and politics</h2>
+<p>Usage-based pricing amplifies the economy: message and call volumes track customer activity, so a consumer or technology-spending pullback reaches revenue within the quarter. Carrier regulation and messaging fees are the political exposure, through the pass-through charges already compressing gross margin by roughly 200 basis points in 2026 guidance. Interest rates matter through the multiple: at 26.9 times next year's estimated earnings for growth guided to 11-12% organically, the price still assumes the faster path the October report withdrew.</p>
+</section>
+<section id="assessment">
+<h2>The assessment</h2>
+<table><thead><tr><th>Factor</th><th>Verdict</th><th>Evidence</th></tr></thead><tbody>
+<tr><td>Industry tailwinds</td><td>mixed</td><td>AI voice volume and orchestration layers grow on the rails, while messaging prices fall 5-8% a year and carrier fees take about $190 million in 2026.</td></tr>
+<tr><td>Durable advantage</td><td class="pos">positive</td><td>About 35% global share, direct carrier connections in more than 180 countries built over 15 years, and around 99% delivery for large enterprises.</td></tr>
+<tr><td>Growing business</td><td>mixed</td><td>Revenue grew 13.7% in 2025 and is seen up 19.7% in 2026, but organic growth was guided from 16% to 11-12% and estimates slow to 4.4% by 2029; net margin was 0.7% in 2025.</td></tr>
+<tr><td>Price action</td><td class="neg">negative</td><td>Fell 19.2% on the October 29 report and stands 26.1% below the 50-day average and 24.9% below the 150-day average, with four of five peers in firm downtrends.</td></tr>
+<tr><td>Capturable opportunity</td><td>mixed</td><td>The rails and developer base position it for AI-agent volume, but the application layer above them is contestable and hyperscalers compete for voice AI.</td></tr>
+<tr><td>Valuation room</td><td class="neg">negative</td><td>26.9 times next year's estimated earnings against a peer median of 21.3 times, for decelerating growth; expected return -10.0% a year.</td></tr>
+</tbody></table>
+</section>
+<section id="return-math">
+<h2>The return math</h2>
+<p>Take the earnings per share expected at the end of three years, multiply by the price-to-earnings ratio the market is likely to pay then, and the result is a share price in three years. The annual return is the yearly growth rate that takes today's $165.49 to that price. There is no dividend.</p>
+<table class="compact wide"><thead><tr><th></th><th class="num">2024</th><th class="num">2025</th><th class="num">2026 est.</th><th class="num">2027 est.</th><th class="num">2028 est.</th><th class="num">2029 est.</th><th class="num">2030 est.</th></tr></thead><tbody><tr><td>Revenue ($bn)</td><td class="num">4.46</td><td class="num">5.07</td><td class="num">6.07</td><td class="num">6.77</td><td class="num">7.49</td><td class="num">7.82</td><td class="num">8.33</td></tr><tr><td>Revenue growth</td><td class="num">7.3%</td><td class="num">13.7%</td><td class="num">19.7%</td><td class="num">11.7%</td><td class="num">10.6%</td><td class="num">4.4%</td><td class="num">6.5%</td></tr><tr><td>Gross margin</td><td class="num">51.1%</td><td class="num">48.9%</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td></tr><tr><td>Operating margin (EBITDA)</td><td class="num">2.6%</td><td class="num">5.4%</td><td class="num">21.0%</td><td class="num">20.5%</td><td class="num">20.9%</td><td class="num">19.6%</td><td class="num">19.6%</td></tr><tr><td>Net income ($bn)</td><td class="num">-0.11</td><td class="num">0.03</td><td class="num">0.99</td><td class="num">1.11</td><td class="num">1.28</td><td class="num">1.26</td><td class="num">1.36</td></tr><tr><td>Earnings per share ($)</td><td class="num">-0.66</td><td class="num">0.21</td><td class="num">6.15</td><td class="num">6.86</td><td class="num">7.78</td><td class="num">7.89</td><td class="num">8.49</td></tr><tr><td>Diluted shares (m)</td><td class="num">166</td><td class="num">160</td><td class="num">161</td><td class="num">162</td><td class="num">165</td><td class="num">160</td><td class="num">160</td></tr><tr><td>Analysts (earnings)</td><td class="num">-</td><td class="num">-</td><td class="num">17</td><td class="num">18</td><td class="num">9</td><td class="num">3</td><td class="num">3</td></tr></tbody></table>
+<p class="note">Reported years are as reported, when the company was barely profitable (earnings per share of -$0.66 in 2024 and $0.21 in 2025); estimated years are analyst consensus on an adjusted basis, which is why estimated earnings per share jump to $6.15 in 2026 and the estimated EBITDA margin to 21.0%. The two bases are not like-for-like. Coverage thins sharply: 17 analysts on 2026 earnings, 9 on 2028 and only 3 on 2029 and 2030, so the end figures rest on few estimates.</p>
+<table class="compact wide"><thead><tr><th>Price to earnings (adjusted)</th><th class="num">2023</th><th class="num">2024</th><th class="num">2025</th><th class="num">5-yr median</th><th class="num">Peer median</th><th class="num">Today on 2026 est.</th><th class="num">Today on 2029 est.</th></tr></thead><tbody>
+<tr><td>Multiple</td><td class="num">34.9x</td><td class="num">29.3x</td><td class="num">29.8x</td><td class="num">29.8x</td><td class="num">21.3x</td><td class="num">26.9x</td><td class="num">21.0x</td></tr>
+</tbody></table>
+<p>Only three of the last five years have a usable adjusted multiple, because earlier earnings were negative; the median of those is 29.8 times. Today's price is 26.9 times the 2026 estimate, above the peer median of 21.3 times, and 21.0 times the 2029 estimate. The base multiple below is half of today's, 13.5 times, because earnings growth slows from 11.5% to about 4.5% across the period: a multiple set for the faster path does not survive the slower one.</p>
+<table class="compact"><thead><tr><th>Hurdle</th><th class="num">Price needed in 3 years</th><th>Call</th></tr></thead><tbody>
+<tr><td>10% a year</td><td class="num">$220.27</td><td><span class="call r1">SELL NOW</span></td></tr>
+<tr><td>15% a year</td><td class="num">$251.69</td><td><span class="call r1">SELL NOW</span></td></tr>
+<tr><td>20% a year</td><td class="num">$285.97</td><td><span class="call r1">SELL NOW</span></td></tr>
+<tr><td>25% a year</td><td class="num">$323.22</td><td><span class="call r1">SELL NOW</span></td></tr>
+</tbody></table>
+<table><thead><tr><th>Scenario</th><th class="num">End earnings per share</th><th class="num">Multiple</th><th class="num">Price</th><th class="num">Probability</th><th class="num">Annual return</th></tr></thead><tbody>
+<tr><td>Bear: earnings stall at the low 2026 estimate of $6.00, on the reduced 13.5 times multiple</td><td class="num">$6.00</td><td class="num">13.5x</td><td class="num">$80.72</td><td class="num">25%</td><td class="num">-21.3%</td></tr>
+<tr><td>Base: the 2030 estimate of $8.49 (3 analysts), on 13.5 times, half today's multiple as growth slows, below the peer median of 21.3 times and the 29.8 times median of usable years</td><td class="num">$8.49</td><td class="num">13.5x</td><td class="num">$114.17</td><td class="num">50%</td><td class="num">-11.6%</td></tr>
+<tr><td>Upside: the high 2029 estimate of $8.18, on the peer median multiple of 21.3 times</td><td class="num">$8.18</td><td class="num">21.3x</td><td class="num">$173.87</td><td class="num">25%</td><td class="num">1.7%</td></tr>
+</tbody></table>
+<p>The probability-weighted target is $120.73, an expected return of -10.0% a year with no dividend. Even the upside case returns only 1.7% a year, because today's price already pays 26.9 times earnings for growth that was just guided down. Cross-checks are worse or similar: enterprise value to operating earnings gives -31.6% a year, to gross profit -4.1% and to sales -5.2%. The call is SELL NOW at every hurdle, and it follows the earnings drop until the next report or a close back above the pre-report level shows the slower path is fully priced.</p>
+</section>
+<section id="peers">
+<h2>Peers</h2>
+<table class="compact wide"><thead><tr><th>Company</th><th class="num">Forward price to earnings</th><th class="num">Price to sales</th><th class="num">Expected revenue growth</th><th class="num">6-month change</th><th class="num">12-month change</th></tr></thead><tbody>
+<tr><td>Twilio</td><td class="num">26.9x</td><td class="num">4.4x</td><td class="num">20.8%</td><td class="num">-18.9%</td><td class="num">24.5%</td></tr>
+<tr><td>Synopsys</td><td class="num">22.6x</td><td class="num">8.5x</td><td class="num">15.1%</td><td class="num">-4.2%</td><td class="num">-4.0%</td></tr>
+<tr><td>UiPath</td><td class="num">11.6x</td><td class="num">2.7x</td><td class="num">12.6%</td><td class="num">-13.7%</td><td class="num">-47.8%</td></tr>
+<tr><td>Appian</td><td class="num">44.8x</td><td class="num">4.7x</td><td class="num">22.7%</td><td class="num">129.4%</td><td class="num">45.6%</td></tr>
+<tr><td>Progress Software</td><td class="num">5.2x</td><td class="num">1.5x</td><td class="num">22.2%</td><td class="num">18.1%</td><td class="num">-17.1%</td></tr>
+<tr><td>Bandwidth</td><td class="num">21.3x</td><td class="num">1.3x</td><td class="num">20.3%</td><td class="num">-42.5%</td><td class="num">146.1%</td></tr>
+</tbody></table>
+<p>Twilio trades above the peer median on forward earnings, 26.9 times against 21.3 times, and on price to sales, 4.4 times against 2.7 times, while its growth is the one just guided down. Bandwidth, the closest messaging comparable, trades at 21.3 times forward earnings and 1.3 times sales after a 42.5% six-month fall.</p>
+</section>
+<section id="what-changes">
+<h2>What would change the call</h2>
+<ul>
+<li>Next report: organic growth holding at or above the guided 11-12%, with gross margin stabilising near 49%, would show the slower path is the floor rather than a step down.</li>
+<li>Price: a close back above the pre-report level, or a sustained close above the 50-day average, currently $223.88, would end the drop's signal; a much lower price would eventually make the same earnings worth buying, but no buy-below is stated while the call is SELL NOW.</li>
+<li>Carrier fees: pass-through escalation beyond the roughly $190 million 2026 drag would press gross margin further; relief there would help margins first.</li>
+<li>AI volume: voice-agent minutes converting to revenue growth above the at-least-10% 2027 organic guide would rebuild the faster path.</li>
+<li>Estimates: 2029 and 2030 earnings rest on 3 analysts; revisions there move the target most.</li>
+</ul>
+</section>
+<section id="sources"><p class="note">Sources: company filings and earnings reports, analyst consensus estimates, and market data as of December 11, 2026. This memo is research, not personalised investment advice.</p></section>
+
+</article>
+<footer><p>By Muse. Sources as stated in the memo; market data as of Dec 11, 2026. This memo is research, not personalised investment advice.</p></footer>
+</div>
+</body>
+</html>

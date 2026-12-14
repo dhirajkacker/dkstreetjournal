@@ -155,12 +155,23 @@ function agentStrip(c){
     : `<span class="mu" style="font-size: 11px; margin-left: 6px">${esc(vs[0].aname)}</span>`;
   return `<div role="img" aria-label="${esc(label)}" style="display: flex; align-items: center; gap: 3px; padding-left: 18px; margin-top: 2px">${dots}${badge}</div>`;
 }
+// The row's price is the server's latest close (row.val), so it can be read
+// against the buy-below beside it; the market cap sits under it, and the
+// price the call was made at when that differs (owner, 2026-12-13).
+function priceCell(c){
+  const v = c.val;
+  if (!v || !v.price_s) return esc(c.price_s);
+  const lines = [`<div style="font-weight: 500">${esc(v.price_s)}</div>`];
+  if (v.cap_s) lines.push(`<div class="mu" style="font-size: 11px; white-space: nowrap">Mkt cap ${esc(v.cap_s)}</div>`);
+  if (c.price_s && c.price_s !== v.price_s) lines.push(`<div class="mu" style="font-size: 11px; white-space: nowrap">${esc(c.price_s)} at the call</div>`);
+  return lines.join("");
+}
 function rowHTML(c){
   return `<tr class="${state.sel === c.t ? "sel" : ""}">
   <th scope="row"><button class="co" data-t="${esc(c.t)}" style="display: flex; flex-direction: column; justify-content: center; gap: 2px; width: 100%; min-height: 44px; padding: 0; background: none; border: 0; cursor: pointer; text-align: left"><span class="el" style="max-width: 100%"><strong style="font-weight: 600">${esc(c.t)}</strong> ${esc(c.name)}${c.memos ? ` <span class="tag">${c.memos.length} memos</span>` : ((c.memo || viewsOf(c).some(v => v.memo)) ? ' <span class="tag">Memo</span>' : "")}</span><span class="mu el" style="font-size: 12px; max-width: 100%">${esc(c.ind)}</span></button></th>
   <td><div style="display: flex; align-items: center; gap: 8px"><span class="pd ${RCLS[c.r]}"></span><span style="font-weight: 500">${esc(c.call)}</span></div>${LADDER && c.single ? '<div class="mu" style="font-size: 11px; padding-left: 18px">one call, every hurdle</div>' : ""}${agentStrip(c)}<div class="mu" style="font-size: 12px; padding-left: 18px; white-space: nowrap">${esc(c.chg)}</div>${c.conv ? `<div class="mu" style="font-size: 11px; padding-left: 18px; white-space: nowrap">${esc(cap1(c.conv))} conviction</div>` : ""}<div class="el" title="${esc(c.why)}" style="font-size: 11px; color: #5B6475; padding-left: 18px; max-width: 100%">${esc(c.why)}</div></td>
   <td>${tape(c)}</td>
-  <td class="num" style="text-align: right">${esc(c.price_s)}</td>
+  <td class="num" style="text-align: right">${priceCell(c)}</td>
   <td class="num" style="text-align: right; font-weight: 500">${esc(c.ret_s)}</td>
   <td class="num" style="text-align: right">${esc(c.bb_s)}</td>
   <td class="num" style="text-align: right">${esc(c.metric_s)}</td>
@@ -350,7 +361,7 @@ function openPanel(t){
   ${!multiView && c.assess && c.assess.length ? `<details><summary style="cursor: pointer; font-size: 13px; font-weight: 600">How the call was reached (${c.assess.length})</summary><table class="t" style="margin-top: 6px"><tbody>${c.assess.map(a =>
       `<tr><th scope="row" style="font-size: 12px; width: 34%">${esc(a.label)}</th><td style="font-size: 12px; width: 18%; font-weight: 600; color: ${POLC[a.pol] || "#111827"}">${esc(a.verdict)}</td><td style="font-size: 12px; color: #374151">${esc(a.evidence)}</td></tr>`).join("")}</tbody></table></details>` : ""}
   <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 12px; padding: 4px 0">
-    <div><div class="mu" style="font-size: 12px">Price</div><div class="num" style="font-weight: 500">${esc(c.price_s)}</div></div>
+    <div><div class="mu" style="font-size: 12px">Price at the call</div><div class="num" style="font-weight: 500">${esc(c.price_s)}</div></div>
     <div><div class="mu" style="font-size: 12px">Buy below</div><div class="num" style="font-weight: 500">${esc(c.bb_s)}</div></div>
     <div><div class="mu" style="font-size: 12px">Expected return</div><div class="num" style="font-weight: 500">${esc(c.ret_s)}</div></div>
     <div><div class="mu" style="font-size: 12px">Key metric</div><div class="num" style="font-weight: 500">${esc(c.metric_s)}</div></div>
