@@ -2,12 +2,12 @@
  "asOf": "Dec 13, 2026",
  "files": {
   "data/meta.js": {
-   "bytes": 30693,
-   "sha256": "ec9ee8eed06bb73b2f03a30baf2c4ff1ff5d041a9329cab556c2d705e50c3bc1"
+   "bytes": 30698,
+   "sha256": "b16657b83d97f25f83917ecb5e3cb23e074dbd9c1dce8f489a06a17cd0d39bf0"
   },
   "data/sectors/aerospace-defence-space.js": {
-   "bytes": 495910,
-   "sha256": "36b888d38be9366ce8070f85b2a654abf4c27ee55a8ef422b60c0a6b16e8fff7"
+   "bytes": 516954,
+   "sha256": "c25892f18249de6d94045ceda575892951862091596c7f609fafb39c36858794"
   },
   "data/sectors/banks-lending-consumer-credit.js": {
    "bytes": 524480,
@@ -18,52 +18,52 @@
    "sha256": "6362642a7b9080001d91b0f848fbd1a4bcea7c73bb4e7eaaf4e3e0c280e70d71"
   },
   "data/sectors/capital-markets-asset-management-advisory.js": {
-   "bytes": 181890,
-   "sha256": "46e63bf1041b81df903c98a480cbec88bb031799eb18c9ec0a65cc9e76a2beb7"
+   "bytes": 213880,
+   "sha256": "a565bf91e18d0bb5432a2d33779a87d304b44a5d101e23e726e7c7e70d08a89c"
   },
   "data/sectors/food-beverages-tobacco-cannabis.js": {
-   "bytes": 193414,
-   "sha256": "735847a801dc648f5cf62c9a8cc4c492d1b8ec3a64fc159c31bccf6d96ffe4f8"
+   "bytes": 244430,
+   "sha256": "065c8bec8379b0c6e6adb695ec6d435cc999289ecd1e2e08285b55be17f8e9c4"
   },
   "data/sectors/funds-etfs-preferreds-crypto.js": {
    "bytes": 292938,
    "sha256": "cdb07dd92cb4892667b6500710fbbeb0c9479cb7467ae93d91ac5416132de3cc"
   },
   "data/sectors/healthcare-services-devices-tools.js": {
-   "bytes": 170176,
-   "sha256": "5fc362fb76fdfc784de6ff7ee7f8be85c716d3181d52c2fe58c4905ef53bb0c9"
+   "bytes": 181707,
+   "sha256": "f5784a875a734c34387a06249bb9454d2bae4691f30c15d1272efa3cf3e881e7"
   },
   "data/sectors/industrials-machinery-construction.js": {
    "bytes": 1225270,
    "sha256": "665b38ecc60d5c70cc55156bc454f94b4272ff388a9e65c1796659e020150d8a"
   },
   "data/sectors/insurance.js": {
-   "bytes": 45628,
-   "sha256": "4f3f58bc397be0ae9afea1ad65cf0bf0ca3d1a25ab1bd6a5fbd12ea39c974be6"
+   "bytes": 58246,
+   "sha256": "a50860a16a9e5f9f351a93ba478a624252d577da9ef3ff110581bbf7c4743eae"
   },
   "data/sectors/media-entertainment-consumer-services.js": {
-   "bytes": 148688,
-   "sha256": "fd82bc4d0de139cccaa75bce946ccb78b291f4b2bbda5b360200b5e2e92a6dd9"
+   "bytes": 171060,
+   "sha256": "f126e7a74094eecec0f0a10a4527cb16d76c15b54e8130a695f252fd88b558b9"
   },
   "data/sectors/mining-metals-chemicals-agriculture.js": {
-   "bytes": 481237,
-   "sha256": "5feffe47bdeb3cd3d00f2dd65ca2103f898be8fbe38ca6eb5fc1ac12ac6654c4"
+   "bytes": 543620,
+   "sha256": "88efe0b91b4ea20836bc7b522a70dcf4f45e1caff495bb0038b910a3c7d16474"
   },
   "data/sectors/oil-gas-energy-services.js": {
-   "bytes": 962506,
-   "sha256": "307a95614db3ab6f1359fd972d562e4fe2083ed54159253e34a0187b05e4979d"
+   "bytes": 1008206,
+   "sha256": "bd64d99abf8909e16511ccf886315c9d9170965ae6706081c108c3eb75725a52"
   },
   "data/sectors/power-utilities-nuclear-renewables.js": {
-   "bytes": 1002859,
-   "sha256": "a9195c27d93132abb34d1450c17534d8037a4b91cff3ddd9931541e3e5d26ad3"
+   "bytes": 1097270,
+   "sha256": "8df99da415e9c48bb9bb49e9a455dea851f450e5b85b782927e099f685d517c9"
   },
   "data/sectors/real-estate-telecom-infrastructure.js": {
-   "bytes": 219958,
-   "sha256": "b978dc0981339810a81eefe027cfd80cdabecdb3c69aa517fb9469dfaf83447c"
+   "bytes": 255457,
+   "sha256": "6f18ddc7cd08fad45decf231fc78975590c923dfc642f6934d337d5b90c4ec27"
   },
   "data/sectors/retail-restaurants-travel-leisure.js": {
-   "bytes": 123696,
-   "sha256": "68dc9871178f29067c1c0eb2ddb22a1352f245d27a4c7faf889a133cf3b314ce"
+   "bytes": 157186,
+   "sha256": "eb520224c0d115ab1cb127c75ffd1324f016a52ebf02b7e70213d7c49e399ee6"
   },
   "data/sectors/semiconductors-hardware-data-centres.js": {
    "bytes": 1616991,
@@ -74,8 +74,8 @@
    "sha256": "21efe6de2a439869b8f50f3b5f6c71a528bdc02ead7100ee410bb3bec87df9fb"
   },
   "data/sectors/transport-logistics-autos.js": {
-   "bytes": 170673,
-   "sha256": "9319d70cb93368e3fa1df274d005fb48e499f9720c61800581063999a4676649"
+   "bytes": 209653,
+   "sha256": "39f62fb3e6b4f81d0007232a411a8d5772a2f2e5e29e62ff1ae10e9c35e55e60"
   }
  }
 }

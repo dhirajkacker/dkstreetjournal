@@ -89,84 +89,84 @@ window.DKSJ.meta = {
   },
   {
    "counts": {
-    "BUY": 11,
-    "SELL NOW": 210,
-    "UNSURE": 25,
-    "WATCH FOR BUY": 353,
-    "WATCH FOR SELL": 93
+    "BUY": 14,
+    "SELL NOW": 277,
+    "UNSURE": 34,
+    "WATCH FOR BUY": 516,
+    "WATCH FOR SELL": 136
    },
    "counts_h": {
     "10": {
-     "BUY": 47,
-     "SELL NOW": 210,
-     "UNSURE": 25,
-     "WATCH FOR BUY": 317,
-     "WATCH FOR SELL": 93
+     "BUY": 58,
+     "SELL NOW": 277,
+     "UNSURE": 34,
+     "WATCH FOR BUY": 472,
+     "WATCH FOR SELL": 136
     },
     "15": {
-     "BUY": 27,
-     "SELL NOW": 210,
-     "UNSURE": 25,
-     "WATCH FOR BUY": 337,
-     "WATCH FOR SELL": 93
+     "BUY": 34,
+     "SELL NOW": 277,
+     "UNSURE": 34,
+     "WATCH FOR BUY": 496,
+     "WATCH FOR SELL": 136
     },
     "20": {
-     "BUY": 17,
-     "SELL NOW": 210,
-     "UNSURE": 25,
-     "WATCH FOR BUY": 347,
-     "WATCH FOR SELL": 93
+     "BUY": 21,
+     "SELL NOW": 277,
+     "UNSURE": 34,
+     "WATCH FOR BUY": 509,
+     "WATCH FOR SELL": 136
     },
     "25": {
-     "BUY": 11,
-     "SELL NOW": 210,
-     "UNSURE": 25,
-     "WATCH FOR BUY": 353,
-     "WATCH FOR SELL": 93
+     "BUY": 14,
+     "SELL NOW": 277,
+     "UNSURE": 34,
+     "WATCH FOR BUY": 516,
+     "WATCH FOR SELL": 136
     }
    },
    "id": "a5",
-   "n_calls": 692,
+   "n_calls": 977,
    "n_memos": 43,
    "name": "Perplexity Computer"
   }
  ],
  "asOf": "Dec 13, 2026",
  "counts": {
-  "BUY": 34,
-  "SELL NOW": 351,
-  "UNSURE": 84,
-  "WATCH FOR BUY": 660,
-  "WATCH FOR SELL": 186
+  "BUY": 35,
+  "SELL NOW": 352,
+  "UNSURE": 86,
+  "WATCH FOR BUY": 662,
+  "WATCH FOR SELL": 197
  },
  "counts_h": {
   "10": {
-   "BUY": 176,
-   "SELL NOW": 351,
-   "UNSURE": 84,
-   "WATCH FOR BUY": 618,
-   "WATCH FOR SELL": 183
+   "BUY": 177,
+   "SELL NOW": 352,
+   "UNSURE": 86,
+   "WATCH FOR BUY": 625,
+   "WATCH FOR SELL": 194
   },
   "15": {
    "BUY": 108,
-   "SELL NOW": 351,
-   "UNSURE": 84,
-   "WATCH FOR BUY": 642,
-   "WATCH FOR SELL": 183
+   "SELL NOW": 352,
+   "UNSURE": 86,
+   "WATCH FOR BUY": 646,
+   "WATCH FOR SELL": 194
   },
   "20": {
-   "BUY": 60,
-   "SELL NOW": 351,
-   "UNSURE": 84,
-   "WATCH FOR BUY": 651,
-   "WATCH FOR SELL": 185
+   "BUY": 61,
+   "SELL NOW": 352,
+   "UNSURE": 86,
+   "WATCH FOR BUY": 653,
+   "WATCH FOR SELL": 196
   },
   "25": {
-   "BUY": 34,
-   "SELL NOW": 351,
-   "UNSURE": 84,
-   "WATCH FOR BUY": 660,
-   "WATCH FOR SELL": 186
+   "BUY": 35,
+   "SELL NOW": 352,
+   "UNSURE": 86,
+   "WATCH FOR BUY": 662,
+   "WATCH FOR SELL": 197
   }
  },
  "families": [
