@@ -3,45 +3,45 @@ window.DKSJ.meta = {
  "agents": [
   {
    "counts": {
-    "BUY": 19,
-    "SELL NOW": 792,
-    "UNSURE": 247,
-    "WATCH FOR BUY": 1161,
-    "WATCH FOR SELL": 999
+    "BUY": 17,
+    "SELL NOW": 787,
+    "UNSURE": 246,
+    "WATCH FOR BUY": 1164,
+    "WATCH FOR SELL": 1005
    },
    "counts_h": {
     "10": {
-     "BUY": 62,
-     "SELL NOW": 792,
-     "UNSURE": 247,
-     "WATCH FOR BUY": 1118,
-     "WATCH FOR SELL": 999
+     "BUY": 64,
+     "SELL NOW": 787,
+     "UNSURE": 246,
+     "WATCH FOR BUY": 1117,
+     "WATCH FOR SELL": 1005
     },
     "15": {
      "BUY": 43,
-     "SELL NOW": 792,
-     "UNSURE": 247,
-     "WATCH FOR BUY": 1137,
-     "WATCH FOR SELL": 999
+     "SELL NOW": 787,
+     "UNSURE": 246,
+     "WATCH FOR BUY": 1138,
+     "WATCH FOR SELL": 1005
     },
     "20": {
-     "BUY": 26,
-     "SELL NOW": 792,
-     "UNSURE": 247,
-     "WATCH FOR BUY": 1154,
-     "WATCH FOR SELL": 999
+     "BUY": 25,
+     "SELL NOW": 787,
+     "UNSURE": 246,
+     "WATCH FOR BUY": 1156,
+     "WATCH FOR SELL": 1005
     },
     "25": {
-     "BUY": 19,
-     "SELL NOW": 792,
-     "UNSURE": 247,
-     "WATCH FOR BUY": 1161,
-     "WATCH FOR SELL": 999
+     "BUY": 17,
+     "SELL NOW": 787,
+     "UNSURE": 246,
+     "WATCH FOR BUY": 1164,
+     "WATCH FOR SELL": 1005
     }
    },
    "id": "a1",
-   "n_calls": 3218,
-   "n_memos": 35,
+   "n_calls": 3219,
+   "n_memos": 52,
    "name": "Muse"
   },
   {
@@ -132,84 +132,84 @@ window.DKSJ.meta = {
   },
   {
    "counts": {
-    "BUY": 14,
-    "SELL NOW": 623,
-    "UNSURE": 158,
-    "WATCH FOR BUY": 921,
-    "WATCH FOR SELL": 676
+    "BUY": 16,
+    "SELL NOW": 766,
+    "UNSURE": 197,
+    "WATCH FOR BUY": 1187,
+    "WATCH FOR SELL": 863
    },
    "counts_h": {
     "10": {
-     "BUY": 61,
-     "SELL NOW": 623,
-     "UNSURE": 158,
-     "WATCH FOR BUY": 874,
-     "WATCH FOR SELL": 676
+     "BUY": 73,
+     "SELL NOW": 766,
+     "UNSURE": 197,
+     "WATCH FOR BUY": 1130,
+     "WATCH FOR SELL": 863
     },
     "15": {
-     "BUY": 35,
-     "SELL NOW": 623,
-     "UNSURE": 158,
-     "WATCH FOR BUY": 900,
-     "WATCH FOR SELL": 676
+     "BUY": 41,
+     "SELL NOW": 766,
+     "UNSURE": 197,
+     "WATCH FOR BUY": 1162,
+     "WATCH FOR SELL": 863
     },
     "20": {
-     "BUY": 22,
-     "SELL NOW": 623,
-     "UNSURE": 158,
-     "WATCH FOR BUY": 913,
-     "WATCH FOR SELL": 676
+     "BUY": 25,
+     "SELL NOW": 766,
+     "UNSURE": 197,
+     "WATCH FOR BUY": 1178,
+     "WATCH FOR SELL": 863
     },
     "25": {
-     "BUY": 14,
-     "SELL NOW": 623,
-     "UNSURE": 158,
-     "WATCH FOR BUY": 921,
-     "WATCH FOR SELL": 676
+     "BUY": 16,
+     "SELL NOW": 766,
+     "UNSURE": 197,
+     "WATCH FOR BUY": 1187,
+     "WATCH FOR SELL": 863
     }
    },
    "id": "a9",
-   "n_calls": 2392,
-   "n_memos": 68,
+   "n_calls": 3029,
+   "n_memos": 70,
    "name": "Grok"
   }
  ],
  "asOf": "Dec 18, 2026",
  "counts": {
   "BUY": 31,
-  "SELL NOW": 1019,
-  "UNSURE": 279,
-  "WATCH FOR BUY": 1437,
-  "WATCH FOR SELL": 1196
+  "SELL NOW": 1015,
+  "UNSURE": 276,
+  "WATCH FOR BUY": 1436,
+  "WATCH FOR SELL": 1187
  },
  "counts_h": {
   "10": {
-   "BUY": 121,
-   "SELL NOW": 972,
-   "UNSURE": 276,
-   "WATCH FOR BUY": 1445,
-   "WATCH FOR SELL": 1192
+   "BUY": 126,
+   "SELL NOW": 965,
+   "UNSURE": 273,
+   "WATCH FOR BUY": 1443,
+   "WATCH FOR SELL": 1181
   },
   "15": {
-   "BUY": 71,
-   "SELL NOW": 975,
-   "UNSURE": 276,
-   "WATCH FOR BUY": 1425,
-   "WATCH FOR SELL": 1202
+   "BUY": 73,
+   "SELL NOW": 968,
+   "UNSURE": 273,
+   "WATCH FOR BUY": 1426,
+   "WATCH FOR SELL": 1191
   },
   "20": {
    "BUY": 44,
-   "SELL NOW": 1017,
-   "UNSURE": 279,
-   "WATCH FOR BUY": 1433,
-   "WATCH FOR SELL": 1196
+   "SELL NOW": 1013,
+   "UNSURE": 276,
+   "WATCH FOR BUY": 1431,
+   "WATCH FOR SELL": 1187
   },
   "25": {
    "BUY": 31,
-   "SELL NOW": 1019,
-   "UNSURE": 279,
-   "WATCH FOR BUY": 1437,
-   "WATCH FOR SELL": 1196
+   "SELL NOW": 1015,
+   "UNSURE": 276,
+   "WATCH FOR BUY": 1436,
+   "WATCH FOR SELL": 1187
   }
  },
  "families": [
@@ -1710,9 +1710,9 @@ window.DKSJ.meta = {
   25
  ],
  "n_categories": 279,
- "n_changed": 915,
- "n_memo": 80,
- "n_memo_pages": 141,
+ "n_changed": 943,
+ "n_memo": 84,
+ "n_memo_pages": 160,
  "net_down": 0,
  "net_up": 0,
  "sectors": [
