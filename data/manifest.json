@@ -1,81 +1,81 @@
 {
- "asOf": "Dec 13, 2026",
+ "asOf": "Dec 18, 2026",
  "files": {
   "data/meta.js": {
-   "bytes": 40619,
-   "sha256": "83441e354cb392bf32fc3da19cecd0fbfa7b86a40f2a1cf4e5f6707aa0810b32"
+   "bytes": 40662,
+   "sha256": "c9ed0c16c8b7a17c929856302779c594dccaf7c8583ac7758f55d6a5859049f1"
   },
   "data/sectors/aerospace-defence-space.js": {
-   "bytes": 561927,
-   "sha256": "f8b704a28193f740b81a458c2bd9625a72c2ae0a79f54f2e4eaaffb24936d58f"
+   "bytes": 592450,
+   "sha256": "7a89ca4d9868d9474cde21594871df899d04bb688f48c8f5b46dd3e3c71ef749"
   },
   "data/sectors/banks-lending-consumer-credit.js": {
-   "bytes": 2287250,
-   "sha256": "ec5a3b51d5941a2835b04f88bdbaf828d34b4386959f3f1ea60a3d42dd9bac8c"
+   "bytes": 2357894,
+   "sha256": "bcc4ee29a7b6af08584ed560a2d863447da0e6a88baa8782ae37834cda11f5bc"
   },
   "data/sectors/biotech-pharmaceuticals.js": {
-   "bytes": 1349953,
-   "sha256": "0c73b0bd0081f40d3c8e0d0098c9948d94bfafce205a6c3014bbe341047a3ef7"
+   "bytes": 1388440,
+   "sha256": "9542642a308fae07196f8ad0f6eb9cc7edf1cc81807e60daf37434224684a3d2"
   },
   "data/sectors/capital-markets-asset-management-advisory.js": {
-   "bytes": 660656,
-   "sha256": "5ee4482c795e08e7e034f1668ab89dd1ca25c18b04458b0858811feb09a8861f"
+   "bytes": 681899,
+   "sha256": "03576abdd9f4f565d1a03635ebed6a2a0b62863876f7c7dab20455c3ce17a2e0"
   },
   "data/sectors/food-beverages-tobacco-cannabis.js": {
-   "bytes": 768916,
-   "sha256": "9b72deac9836ba174aa198eee58e5d7fa5bfb4730ae56b01883cc5002fa4bb0b"
+   "bytes": 798087,
+   "sha256": "fad6a83dad1b016276917974534d051a707dc9f099e711841682a19d23f712db"
   },
   "data/sectors/funds-etfs-preferreds-crypto.js": {
-   "bytes": 989079,
-   "sha256": "35b64fa93b5bf61f94e23420bba7c796419d1c7bd1567166d0ec674d36622b9e"
+   "bytes": 1059002,
+   "sha256": "21ec664ea77de1e652e162a6f438c6e9eb428e7b3f40d75a54add9aeaf20a807"
   },
   "data/sectors/healthcare-services-devices-tools.js": {
-   "bytes": 1263115,
-   "sha256": "dca88d1555617c32ee0acefe8e8e33cb519108455cb1ef1adf54e4329191c5ce"
+   "bytes": 1290750,
+   "sha256": "98d0faf3e8a10c5c5ac0d44f9efe569f153c2d0cf9b39dc8db098a431990a530"
   },
   "data/sectors/industrials-machinery-construction.js": {
-   "bytes": 1802456,
-   "sha256": "e18f23cc6e895a1160c429b5428ccbc18e916860b55aee85e9c54c6ee04333be"
+   "bytes": 1876927,
+   "sha256": "99427f53492815865d724c89631edc2995136e9d3559167dc84f73df912647bc"
   },
   "data/sectors/insurance.js": {
-   "bytes": 709715,
-   "sha256": "df198f464ed9fe183c5d60edc54684dcdcf3a18f28ca17ef7e76b33d0866bcaa"
+   "bytes": 729870,
+   "sha256": "966a0b4b96c1c642d77083e9367df3c40829a1b44cec7db1c0e083be411f2078"
   },
   "data/sectors/media-entertainment-consumer-services.js": {
-   "bytes": 580305,
-   "sha256": "579cbd71ae143c3b63beba67dd9fb56c8a672a3230b78986f2a75107ab450a05"
+   "bytes": 597778,
+   "sha256": "389b4d670adb1500d1328fb2fb73afac1769147391eaf2911c0bd8fb14c9df5f"
   },
   "data/sectors/mining-metals-chemicals-agriculture.js": {
-   "bytes": 1120655,
-   "sha256": "1b25442c82a9f18dffcdf9b7459abbbad1fcbd6579a23036f7fa96387218c003"
+   "bytes": 1166683,
+   "sha256": "9310a8069ddc39a117e149a5880b2c3f5407573a650334c1c9de4294e4ef0f8d"
   },
   "data/sectors/oil-gas-energy-services.js": {
-   "bytes": 1209229,
-   "sha256": "c3c699bf3db63ca3a06131eb48a02a3f73599183d84ac89eace07d13fe89e388"
+   "bytes": 1268251,
+   "sha256": "4ba45340897fcfcddecc6c174a8d767e73a98c398ac878627c5e1590f41035d6"
   },
   "data/sectors/power-utilities-nuclear-renewables.js": {
-   "bytes": 1245231,
-   "sha256": "320de6ba2eb2159389fe16e921a2329d55febbe1c92ff2bcc38159c004e71bf3"
+   "bytes": 1284029,
+   "sha256": "b9af6921c05fb2eeb787a4f04ac8f06217e717f2fd513ae19279e1cb39702147"
   },
   "data/sectors/real-estate-telecom-infrastructure.js": {
-   "bytes": 1110765,
-   "sha256": "f60e6b01189c197836d6865aa9ee3b96d597fece1b38b10f2aef235ef99d197b"
+   "bytes": 1155512,
+   "sha256": "2a69c13a2e6f43306dfe72a981c01f9570115a44ccebc1066d4e0cd21e3d8ace"
   },
   "data/sectors/retail-restaurants-travel-leisure.js": {
-   "bytes": 1178170,
-   "sha256": "1089594771b9aa1237afe4af8e9da8c724ef074c2c035b1aac91549ff9356160"
+   "bytes": 1216585,
+   "sha256": "18a6f54ef918169d93ce01f83a90b83486d7b07ac7e4328fda76cfd170fa7ec3"
   },
   "data/sectors/semiconductors-hardware-data-centres.js": {
-   "bytes": 1749358,
-   "sha256": "a4ef8736a70836c66ab96c058b92520d18af0ef09171faa008cbea866265e49a"
+   "bytes": 2258362,
+   "sha256": "3447bcac853b4909d04dc64eca929196e42ce332c4659b3b57d995206401eb5e"
   },
   "data/sectors/software-internet-cybersecurity.js": {
-   "bytes": 1914874,
-   "sha256": "2fe4600309190b5255a5b9f1dc5dd55bad1b037c7c75bd78e647ce55fbf95d4e"
+   "bytes": 2539144,
+   "sha256": "3aebe6c80339f0af663a6a519c56cf265fa38cd6d2456f5381026c1c1a868c80"
   },
   "data/sectors/transport-logistics-autos.js": {
-   "bytes": 948010,
-   "sha256": "5174265093a7e966a4f27be795b1e8e5be59a09fd97405517ee4d93553f531ee"
+   "bytes": 974497,
+   "sha256": "61524f6ea678360148c5f31a0d4fabae81f5d15eae780ced4c9e11bc80346b45"
   }
  }
 }
