@@ -3,88 +3,88 @@ window.DKSJ.meta = {
  "agents": [
   {
    "counts": {
-    "BUY": 17,
-    "SELL NOW": 808,
-    "UNSURE": 231,
-    "WATCH FOR BUY": 1163,
-    "WATCH FOR SELL": 991
+    "BUY": 19,
+    "SELL NOW": 792,
+    "UNSURE": 247,
+    "WATCH FOR BUY": 1161,
+    "WATCH FOR SELL": 999
    },
    "counts_h": {
     "10": {
-     "BUY": 66,
-     "SELL NOW": 808,
-     "UNSURE": 231,
-     "WATCH FOR BUY": 1114,
-     "WATCH FOR SELL": 991
+     "BUY": 62,
+     "SELL NOW": 792,
+     "UNSURE": 247,
+     "WATCH FOR BUY": 1118,
+     "WATCH FOR SELL": 999
     },
     "15": {
      "BUY": 43,
-     "SELL NOW": 808,
-     "UNSURE": 231,
+     "SELL NOW": 792,
+     "UNSURE": 247,
      "WATCH FOR BUY": 1137,
-     "WATCH FOR SELL": 991
+     "WATCH FOR SELL": 999
     },
     "20": {
-     "BUY": 25,
-     "SELL NOW": 808,
-     "UNSURE": 231,
-     "WATCH FOR BUY": 1155,
-     "WATCH FOR SELL": 991
+     "BUY": 26,
+     "SELL NOW": 792,
+     "UNSURE": 247,
+     "WATCH FOR BUY": 1154,
+     "WATCH FOR SELL": 999
     },
     "25": {
-     "BUY": 17,
-     "SELL NOW": 808,
-     "UNSURE": 231,
-     "WATCH FOR BUY": 1163,
-     "WATCH FOR SELL": 991
+     "BUY": 19,
+     "SELL NOW": 792,
+     "UNSURE": 247,
+     "WATCH FOR BUY": 1161,
+     "WATCH FOR SELL": 999
     }
    },
    "id": "a1",
-   "n_calls": 3210,
+   "n_calls": 3218,
    "n_memos": 35,
    "name": "Muse"
   },
   {
    "counts": {
-    "BUY": 15,
-    "SELL NOW": 756,
-    "UNSURE": 216,
-    "WATCH FOR BUY": 1259,
-    "WATCH FOR SELL": 948
+    "BUY": 14,
+    "SELL NOW": 724,
+    "UNSURE": 219,
+    "WATCH FOR BUY": 1257,
+    "WATCH FOR SELL": 981
    },
    "counts_h": {
     "10": {
-     "BUY": 83,
-     "SELL NOW": 687,
-     "UNSURE": 213,
-     "WATCH FOR BUY": 1234,
-     "WATCH FOR SELL": 977
+     "BUY": 88,
+     "SELL NOW": 672,
+     "UNSURE": 216,
+     "WATCH FOR BUY": 1223,
+     "WATCH FOR SELL": 996
     },
     "15": {
      "BUY": 46,
-     "SELL NOW": 690,
-     "UNSURE": 213,
-     "WATCH FOR BUY": 1236,
-     "WATCH FOR SELL": 1009
+     "SELL NOW": 675,
+     "UNSURE": 216,
+     "WATCH FOR BUY": 1233,
+     "WATCH FOR SELL": 1025
     },
     "20": {
-     "BUY": 22,
-     "SELL NOW": 754,
-     "UNSURE": 216,
-     "WATCH FOR BUY": 1252,
-     "WATCH FOR SELL": 950
+     "BUY": 21,
+     "SELL NOW": 722,
+     "UNSURE": 219,
+     "WATCH FOR BUY": 1250,
+     "WATCH FOR SELL": 983
     },
     "25": {
-     "BUY": 15,
-     "SELL NOW": 756,
-     "UNSURE": 216,
-     "WATCH FOR BUY": 1259,
-     "WATCH FOR SELL": 948
+     "BUY": 14,
+     "SELL NOW": 724,
+     "UNSURE": 219,
+     "WATCH FOR BUY": 1257,
+     "WATCH FOR SELL": 981
     }
    },
    "id": "a4",
-   "n_calls": 3194,
-   "n_memos": 29,
+   "n_calls": 3195,
+   "n_memos": 34,
    "name": "Claude Duet"
   },
   {
@@ -176,40 +176,40 @@ window.DKSJ.meta = {
  ],
  "asOf": "Dec 18, 2026",
  "counts": {
-  "BUY": 30,
-  "SELL NOW": 1065,
-  "UNSURE": 268,
-  "WATCH FOR BUY": 1450,
-  "WATCH FOR SELL": 1220
+  "BUY": 31,
+  "SELL NOW": 1019,
+  "UNSURE": 279,
+  "WATCH FOR BUY": 1437,
+  "WATCH FOR SELL": 1196
  },
  "counts_h": {
   "10": {
-   "BUY": 126,
-   "SELL NOW": 1005,
-   "UNSURE": 265,
-   "WATCH FOR BUY": 1458,
-   "WATCH FOR SELL": 1218
+   "BUY": 121,
+   "SELL NOW": 972,
+   "UNSURE": 276,
+   "WATCH FOR BUY": 1445,
+   "WATCH FOR SELL": 1192
   },
   "15": {
-   "BUY": 72,
-   "SELL NOW": 1008,
-   "UNSURE": 265,
-   "WATCH FOR BUY": 1436,
-   "WATCH FOR SELL": 1230
+   "BUY": 71,
+   "SELL NOW": 975,
+   "UNSURE": 276,
+   "WATCH FOR BUY": 1425,
+   "WATCH FOR SELL": 1202
   },
   "20": {
    "BUY": 44,
-   "SELL NOW": 1063,
-   "UNSURE": 268,
-   "WATCH FOR BUY": 1447,
-   "WATCH FOR SELL": 1220
+   "SELL NOW": 1017,
+   "UNSURE": 279,
+   "WATCH FOR BUY": 1433,
+   "WATCH FOR SELL": 1196
   },
   "25": {
-   "BUY": 30,
-   "SELL NOW": 1065,
-   "UNSURE": 268,
-   "WATCH FOR BUY": 1450,
-   "WATCH FOR SELL": 1220
+   "BUY": 31,
+   "SELL NOW": 1019,
+   "UNSURE": 279,
+   "WATCH FOR BUY": 1437,
+   "WATCH FOR SELL": 1196
   }
  },
  "families": [
@@ -224,7 +224,7 @@ window.DKSJ.meta = {
    "slug": "software-internet-cybersecurity"
   },
   {
-   "count": 253,
+   "count": 254,
    "name": "Industrials, Machinery & Construction",
    "slug": "industrials-machinery-construction"
   },
@@ -244,7 +244,7 @@ window.DKSJ.meta = {
    "slug": "healthcare-services-devices-tools"
   },
   {
-   "count": 189,
+   "count": 195,
    "name": "Funds, ETFs, Preferreds & Crypto",
    "slug": "funds-etfs-preferreds-crypto"
   },
@@ -564,6 +564,11 @@ window.DKSJ.meta = {
   {
    "count": 7,
    "fam": "Industrials, Machinery & Construction",
+   "name": "Equipment Auctions, Rental Assets & Services"
+  },
+  {
+   "count": 7,
+   "fam": "Industrials, Machinery & Construction",
    "name": "Industrial Automation & Motion Control"
   },
   {
@@ -575,11 +580,6 @@ window.DKSJ.meta = {
    "count": 6,
    "fam": "Industrials, Machinery & Construction",
    "name": "Diversified & Specialty Industrial Manufacturing"
-  },
-  {
-   "count": 6,
-   "fam": "Industrials, Machinery & Construction",
-   "name": "Equipment Auctions, Rental Assets & Services"
   },
   {
    "count": 6,
@@ -857,14 +857,14 @@ window.DKSJ.meta = {
    "name": "Closed-End Funds"
   },
   {
-   "count": 14,
+   "count": 20,
    "fam": "Funds, ETFs, Preferreds & Crypto",
-   "name": "Country & Regional ETFs"
+   "name": "Preferred Shares & Subordinated Notes"
   },
   {
    "count": 14,
    "fam": "Funds, ETFs, Preferreds & Crypto",
-   "name": "Preferred Shares & Subordinated Notes"
+   "name": "Country & Regional ETFs"
   },
   {
    "count": 12,
@@ -1710,9 +1710,9 @@ window.DKSJ.meta = {
   25
  ],
  "n_categories": 279,
- "n_changed": 808,
+ "n_changed": 915,
  "n_memo": 80,
- "n_memo_pages": 136,
+ "n_memo_pages": 141,
  "net_down": 0,
  "net_up": 0,
  "sectors": [
@@ -1727,7 +1727,7 @@ window.DKSJ.meta = {
    "slug": "software-internet-cybersecurity"
   },
   {
-   "count": 253,
+   "count": 254,
    "name": "Industrials, Machinery & Construction",
    "slug": "industrials-machinery-construction"
   },
@@ -1747,7 +1747,7 @@ window.DKSJ.meta = {
    "slug": "healthcare-services-devices-tools"
   },
   {
-   "count": 189,
+   "count": 195,
    "name": "Funds, ETFs, Preferreds & Crypto",
    "slug": "funds-etfs-preferreds-crypto"
   },
@@ -1807,5 +1807,5 @@ window.DKSJ.meta = {
    "slug": "aerospace-defence-space"
   }
  ],
- "total": 3213
+ "total": 3220
 };
