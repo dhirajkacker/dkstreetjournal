@@ -46,87 +46,87 @@ window.DKSJ.meta = {
   },
   {
    "counts": {
-    "BUY": 14,
+    "BUY": 5,
     "SELL NOW": 724,
     "UNSURE": 219,
-    "WATCH FOR BUY": 1257,
-    "WATCH FOR SELL": 981
+    "WATCH FOR BUY": 1262,
+    "WATCH FOR SELL": 982
    },
    "counts_h": {
     "10": {
-     "BUY": 88,
+     "BUY": 82,
      "SELL NOW": 672,
      "UNSURE": 216,
-     "WATCH FOR BUY": 1223,
-     "WATCH FOR SELL": 996
+     "WATCH FOR BUY": 1225,
+     "WATCH FOR SELL": 997
     },
     "15": {
-     "BUY": 46,
+     "BUY": 39,
      "SELL NOW": 675,
      "UNSURE": 216,
-     "WATCH FOR BUY": 1233,
-     "WATCH FOR SELL": 1025
+     "WATCH FOR BUY": 1236,
+     "WATCH FOR SELL": 1026
     },
     "20": {
-     "BUY": 21,
+     "BUY": 14,
      "SELL NOW": 722,
      "UNSURE": 219,
-     "WATCH FOR BUY": 1250,
-     "WATCH FOR SELL": 983
+     "WATCH FOR BUY": 1253,
+     "WATCH FOR SELL": 984
     },
     "25": {
-     "BUY": 14,
+     "BUY": 5,
      "SELL NOW": 724,
      "UNSURE": 219,
-     "WATCH FOR BUY": 1257,
-     "WATCH FOR SELL": 981
+     "WATCH FOR BUY": 1262,
+     "WATCH FOR SELL": 982
     }
    },
    "id": "a4",
-   "n_calls": 3195,
+   "n_calls": 3192,
    "n_memos": 34,
    "name": "Claude Duet"
   },
   {
    "counts": {
-    "BUY": 4,
-    "SELL NOW": 274,
-    "UNSURE": 32,
-    "WATCH FOR BUY": 512,
-    "WATCH FOR SELL": 151
+    "BUY": 5,
+    "SELL NOW": 412,
+    "UNSURE": 85,
+    "WATCH FOR BUY": 710,
+    "WATCH FOR SELL": 472
    },
    "counts_h": {
     "10": {
-     "BUY": 30,
-     "SELL NOW": 274,
-     "UNSURE": 32,
-     "WATCH FOR BUY": 486,
-     "WATCH FOR SELL": 151
+     "BUY": 44,
+     "SELL NOW": 412,
+     "UNSURE": 85,
+     "WATCH FOR BUY": 671,
+     "WATCH FOR SELL": 472
     },
     "15": {
-     "BUY": 16,
-     "SELL NOW": 274,
-     "UNSURE": 32,
-     "WATCH FOR BUY": 500,
-     "WATCH FOR SELL": 151
+     "BUY": 19,
+     "SELL NOW": 412,
+     "UNSURE": 85,
+     "WATCH FOR BUY": 696,
+     "WATCH FOR SELL": 472
     },
     "20": {
      "BUY": 8,
-     "SELL NOW": 274,
-     "UNSURE": 32,
-     "WATCH FOR BUY": 508,
-     "WATCH FOR SELL": 151
+     "SELL NOW": 412,
+     "UNSURE": 85,
+     "WATCH FOR BUY": 707,
+     "WATCH FOR SELL": 472
     },
     "25": {
-     "BUY": 4,
-     "SELL NOW": 274,
-     "UNSURE": 32,
-     "WATCH FOR BUY": 512,
-     "WATCH FOR SELL": 151
+     "BUY": 5,
+     "SELL NOW": 412,
+     "UNSURE": 85,
+     "WATCH FOR BUY": 710,
+     "WATCH FOR SELL": 472
     }
    },
    "id": "a5",
-   "n_calls": 973,
+   "n_calls": 1684,
    "n_memos": 4,
    "name": "Perplexity Computer"
   },
@@ -176,40 +176,40 @@ window.DKSJ.meta = {
  ],
  "asOf": "Dec 18, 2026",
  "counts": {
-  "BUY": 31,
-  "SELL NOW": 1015,
-  "UNSURE": 276,
-  "WATCH FOR BUY": 1436,
-  "WATCH FOR SELL": 1187
+  "BUY": 26,
+  "SELL NOW": 972,
+  "UNSURE": 282,
+  "WATCH FOR BUY": 1376,
+  "WATCH FOR SELL": 1167
  },
  "counts_h": {
   "10": {
-   "BUY": 126,
-   "SELL NOW": 965,
-   "UNSURE": 273,
-   "WATCH FOR BUY": 1443,
-   "WATCH FOR SELL": 1181
+   "BUY": 116,
+   "SELL NOW": 922,
+   "UNSURE": 279,
+   "WATCH FOR BUY": 1378,
+   "WATCH FOR SELL": 1160
   },
   "15": {
-   "BUY": 73,
-   "SELL NOW": 968,
-   "UNSURE": 273,
-   "WATCH FOR BUY": 1426,
-   "WATCH FOR SELL": 1191
+   "BUY": 64,
+   "SELL NOW": 925,
+   "UNSURE": 279,
+   "WATCH FOR BUY": 1364,
+   "WATCH FOR SELL": 1171
   },
   "20": {
-   "BUY": 44,
-   "SELL NOW": 1013,
-   "UNSURE": 276,
-   "WATCH FOR BUY": 1431,
-   "WATCH FOR SELL": 1187
+   "BUY": 36,
+   "SELL NOW": 970,
+   "UNSURE": 282,
+   "WATCH FOR BUY": 1368,
+   "WATCH FOR SELL": 1167
   },
   "25": {
-   "BUY": 31,
-   "SELL NOW": 1015,
-   "UNSURE": 276,
-   "WATCH FOR BUY": 1436,
-   "WATCH FOR SELL": 1187
+   "BUY": 26,
+   "SELL NOW": 972,
+   "UNSURE": 282,
+   "WATCH FOR BUY": 1376,
+   "WATCH FOR SELL": 1167
   }
  },
  "families": [
@@ -1710,7 +1710,7 @@ window.DKSJ.meta = {
   25
  ],
  "n_categories": 279,
- "n_changed": 943,
+ "n_changed": 950,
  "n_memo": 84,
  "n_memo_pages": 160,
  "net_down": 0,
