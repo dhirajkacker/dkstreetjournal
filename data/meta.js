@@ -47,38 +47,38 @@ window.DKSJ.meta = {
   {
    "counts": {
     "BUY": 15,
-    "SELL NOW": 755,
+    "SELL NOW": 756,
     "UNSURE": 216,
-    "WATCH FOR BUY": 1260,
+    "WATCH FOR BUY": 1259,
     "WATCH FOR SELL": 948
    },
    "counts_h": {
     "10": {
-     "BUY": 84,
-     "SELL NOW": 686,
+     "BUY": 83,
+     "SELL NOW": 687,
      "UNSURE": 213,
      "WATCH FOR BUY": 1234,
      "WATCH FOR SELL": 977
     },
     "15": {
      "BUY": 46,
-     "SELL NOW": 689,
+     "SELL NOW": 690,
      "UNSURE": 213,
-     "WATCH FOR BUY": 1237,
+     "WATCH FOR BUY": 1236,
      "WATCH FOR SELL": 1009
     },
     "20": {
      "BUY": 22,
-     "SELL NOW": 753,
+     "SELL NOW": 754,
      "UNSURE": 216,
-     "WATCH FOR BUY": 1253,
+     "WATCH FOR BUY": 1252,
      "WATCH FOR SELL": 950
     },
     "25": {
      "BUY": 15,
-     "SELL NOW": 755,
+     "SELL NOW": 756,
      "UNSURE": 216,
-     "WATCH FOR BUY": 1260,
+     "WATCH FOR BUY": 1259,
      "WATCH FOR SELL": 948
     }
    },
@@ -132,84 +132,84 @@ window.DKSJ.meta = {
   },
   {
    "counts": {
-    "BUY": 3,
-    "SELL NOW": 112,
-    "UNSURE": 17,
-    "WATCH FOR BUY": 241,
-    "WATCH FOR SELL": 125
+    "BUY": 14,
+    "SELL NOW": 623,
+    "UNSURE": 158,
+    "WATCH FOR BUY": 921,
+    "WATCH FOR SELL": 676
    },
    "counts_h": {
     "10": {
-     "BUY": 20,
-     "SELL NOW": 112,
-     "UNSURE": 17,
-     "WATCH FOR BUY": 224,
-     "WATCH FOR SELL": 125
+     "BUY": 61,
+     "SELL NOW": 623,
+     "UNSURE": 158,
+     "WATCH FOR BUY": 874,
+     "WATCH FOR SELL": 676
     },
     "15": {
-     "BUY": 11,
-     "SELL NOW": 112,
-     "UNSURE": 17,
-     "WATCH FOR BUY": 233,
-     "WATCH FOR SELL": 125
+     "BUY": 35,
+     "SELL NOW": 623,
+     "UNSURE": 158,
+     "WATCH FOR BUY": 900,
+     "WATCH FOR SELL": 676
     },
     "20": {
-     "BUY": 6,
-     "SELL NOW": 112,
-     "UNSURE": 17,
-     "WATCH FOR BUY": 238,
-     "WATCH FOR SELL": 125
+     "BUY": 22,
+     "SELL NOW": 623,
+     "UNSURE": 158,
+     "WATCH FOR BUY": 913,
+     "WATCH FOR SELL": 676
     },
     "25": {
-     "BUY": 3,
-     "SELL NOW": 112,
-     "UNSURE": 17,
-     "WATCH FOR BUY": 241,
-     "WATCH FOR SELL": 125
+     "BUY": 14,
+     "SELL NOW": 623,
+     "UNSURE": 158,
+     "WATCH FOR BUY": 921,
+     "WATCH FOR SELL": 676
     }
    },
    "id": "a9",
-   "n_calls": 498,
-   "n_memos": 56,
+   "n_calls": 2392,
+   "n_memos": 68,
    "name": "Grok"
   }
  ],
  "asOf": "Dec 18, 2026",
  "counts": {
-  "BUY": 25,
-  "SELL NOW": 1013,
-  "UNSURE": 260,
-  "WATCH FOR BUY": 1435,
-  "WATCH FOR SELL": 1199
+  "BUY": 30,
+  "SELL NOW": 1065,
+  "UNSURE": 268,
+  "WATCH FOR BUY": 1450,
+  "WATCH FOR SELL": 1220
  },
  "counts_h": {
   "10": {
-   "BUY": 120,
-   "SELL NOW": 953,
-   "UNSURE": 257,
-   "WATCH FOR BUY": 1441,
-   "WATCH FOR SELL": 1197
+   "BUY": 126,
+   "SELL NOW": 1005,
+   "UNSURE": 265,
+   "WATCH FOR BUY": 1458,
+   "WATCH FOR SELL": 1218
   },
   "15": {
-   "BUY": 65,
-   "SELL NOW": 956,
-   "UNSURE": 257,
-   "WATCH FOR BUY": 1421,
-   "WATCH FOR SELL": 1209
+   "BUY": 72,
+   "SELL NOW": 1008,
+   "UNSURE": 265,
+   "WATCH FOR BUY": 1436,
+   "WATCH FOR SELL": 1230
   },
   "20": {
-   "BUY": 38,
-   "SELL NOW": 1011,
-   "UNSURE": 260,
-   "WATCH FOR BUY": 1432,
-   "WATCH FOR SELL": 1199
+   "BUY": 44,
+   "SELL NOW": 1063,
+   "UNSURE": 268,
+   "WATCH FOR BUY": 1447,
+   "WATCH FOR SELL": 1220
   },
   "25": {
-   "BUY": 25,
-   "SELL NOW": 1013,
-   "UNSURE": 260,
-   "WATCH FOR BUY": 1435,
-   "WATCH FOR SELL": 1199
+   "BUY": 30,
+   "SELL NOW": 1065,
+   "UNSURE": 268,
+   "WATCH FOR BUY": 1450,
+   "WATCH FOR SELL": 1220
   }
  },
  "families": [
@@ -229,7 +229,7 @@ window.DKSJ.meta = {
    "slug": "industrials-machinery-construction"
   },
   {
-   "count": 221,
+   "count": 222,
    "name": "Biotech & Pharmaceuticals",
    "slug": "biotech-pharmaceuticals"
   },
@@ -607,7 +607,7 @@ window.DKSJ.meta = {
    "name": "Specialty Building & Industrial Products"
   },
   {
-   "count": 71,
+   "count": 72,
    "fam": "Biotech & Pharmaceuticals",
    "name": "Biotech \u2014 Platform, Clinical-Stage & Other Therapeutics"
   },
@@ -1710,9 +1710,9 @@ window.DKSJ.meta = {
   25
  ],
  "n_categories": 279,
- "n_changed": 806,
- "n_memo": 73,
- "n_memo_pages": 124,
+ "n_changed": 808,
+ "n_memo": 80,
+ "n_memo_pages": 136,
  "net_down": 0,
  "net_up": 0,
  "sectors": [
@@ -1732,7 +1732,7 @@ window.DKSJ.meta = {
    "slug": "industrials-machinery-construction"
   },
   {
-   "count": 221,
+   "count": 222,
    "name": "Biotech & Pharmaceuticals",
    "slug": "biotech-pharmaceuticals"
   },
@@ -1807,5 +1807,5 @@ window.DKSJ.meta = {
    "slug": "aerospace-defence-space"
   }
  ],
- "total": 3212
+ "total": 3213
 };
