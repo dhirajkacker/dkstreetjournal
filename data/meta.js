@@ -3,38 +3,38 @@ window.DKSJ.meta = {
  "agents": [
   {
    "counts": {
-    "BUY": 17,
+    "BUY": 14,
     "SELL NOW": 787,
-    "UNSURE": 246,
+    "UNSURE": 249,
     "WATCH FOR BUY": 1164,
     "WATCH FOR SELL": 1005
    },
    "counts_h": {
     "10": {
-     "BUY": 64,
+     "BUY": 61,
      "SELL NOW": 787,
-     "UNSURE": 246,
+     "UNSURE": 249,
      "WATCH FOR BUY": 1117,
      "WATCH FOR SELL": 1005
     },
     "15": {
-     "BUY": 43,
+     "BUY": 40,
      "SELL NOW": 787,
-     "UNSURE": 246,
+     "UNSURE": 249,
      "WATCH FOR BUY": 1138,
      "WATCH FOR SELL": 1005
     },
     "20": {
-     "BUY": 25,
+     "BUY": 22,
      "SELL NOW": 787,
-     "UNSURE": 246,
+     "UNSURE": 249,
      "WATCH FOR BUY": 1156,
      "WATCH FOR SELL": 1005
     },
     "25": {
-     "BUY": 17,
+     "BUY": 14,
      "SELL NOW": 787,
-     "UNSURE": 246,
+     "UNSURE": 249,
      "WATCH FOR BUY": 1164,
      "WATCH FOR SELL": 1005
     }
@@ -174,9 +174,9 @@ window.DKSJ.meta = {
    "name": "Grok"
   }
  ],
- "asOf": "Dec 18, 2026",
+ "asOf": "Dec 21, 2026",
  "counts": {
-  "BUY": 28,
+  "BUY": 27,
   "SELL NOW": 946,
   "UNSURE": 281,
   "WATCH FOR BUY": 1349,
@@ -184,28 +184,28 @@ window.DKSJ.meta = {
  },
  "counts_h": {
   "10": {
-   "BUY": 115,
+   "BUY": 114,
    "SELL NOW": 896,
    "UNSURE": 279,
    "WATCH FOR BUY": 1345,
    "WATCH FOR SELL": 1146
   },
   "15": {
-   "BUY": 65,
+   "BUY": 64,
    "SELL NOW": 899,
    "UNSURE": 279,
    "WATCH FOR BUY": 1335,
    "WATCH FOR SELL": 1157
   },
   "20": {
-   "BUY": 38,
+   "BUY": 37,
    "SELL NOW": 944,
    "UNSURE": 281,
    "WATCH FOR BUY": 1341,
    "WATCH FOR SELL": 1153
   },
   "25": {
-   "BUY": 28,
+   "BUY": 27,
    "SELL NOW": 946,
    "UNSURE": 281,
    "WATCH FOR BUY": 1349,
@@ -1710,7 +1710,7 @@ window.DKSJ.meta = {
   25
  ],
  "n_categories": 279,
- "n_changed": 957,
+ "n_changed": 958,
  "n_memo": 88,
  "n_memo_pages": 182,
  "net_down": 0,
