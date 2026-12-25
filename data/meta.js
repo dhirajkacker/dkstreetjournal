@@ -3,40 +3,40 @@ window.DKSJ.meta = {
  "agents": [
   {
    "counts": {
-    "BUY": 14,
-    "SELL NOW": 787,
-    "UNSURE": 249,
-    "WATCH FOR BUY": 1164,
-    "WATCH FOR SELL": 1005
+    "BUY": 12,
+    "SELL NOW": 657,
+    "UNSURE": 379,
+    "WATCH FOR BUY": 1183,
+    "WATCH FOR SELL": 988
    },
    "counts_h": {
     "10": {
-     "BUY": 61,
-     "SELL NOW": 787,
-     "UNSURE": 249,
-     "WATCH FOR BUY": 1117,
-     "WATCH FOR SELL": 1005
+     "BUY": 76,
+     "SELL NOW": 657,
+     "UNSURE": 379,
+     "WATCH FOR BUY": 1119,
+     "WATCH FOR SELL": 988
     },
     "15": {
-     "BUY": 40,
-     "SELL NOW": 787,
-     "UNSURE": 249,
-     "WATCH FOR BUY": 1138,
-     "WATCH FOR SELL": 1005
+     "BUY": 41,
+     "SELL NOW": 657,
+     "UNSURE": 379,
+     "WATCH FOR BUY": 1154,
+     "WATCH FOR SELL": 988
     },
     "20": {
      "BUY": 22,
-     "SELL NOW": 787,
-     "UNSURE": 249,
-     "WATCH FOR BUY": 1156,
-     "WATCH FOR SELL": 1005
+     "SELL NOW": 657,
+     "UNSURE": 379,
+     "WATCH FOR BUY": 1173,
+     "WATCH FOR SELL": 988
     },
     "25": {
-     "BUY": 14,
-     "SELL NOW": 787,
-     "UNSURE": 249,
-     "WATCH FOR BUY": 1164,
-     "WATCH FOR SELL": 1005
+     "BUY": 12,
+     "SELL NOW": 657,
+     "UNSURE": 379,
+     "WATCH FOR BUY": 1183,
+     "WATCH FOR SELL": 988
     }
    },
    "id": "a1",
@@ -46,83 +46,83 @@ window.DKSJ.meta = {
   },
   {
    "counts": {
-    "BUY": 5,
-    "SELL NOW": 724,
-    "UNSURE": 219,
-    "WATCH FOR BUY": 1262,
-    "WATCH FOR SELL": 982
+    "BUY": 4,
+    "SELL NOW": 610,
+    "UNSURE": 400,
+    "WATCH FOR BUY": 1210,
+    "WATCH FOR SELL": 972
    },
    "counts_h": {
     "10": {
-     "BUY": 82,
-     "SELL NOW": 672,
-     "UNSURE": 216,
-     "WATCH FOR BUY": 1225,
-     "WATCH FOR SELL": 997
+     "BUY": 75,
+     "SELL NOW": 558,
+     "UNSURE": 397,
+     "WATCH FOR BUY": 1179,
+     "WATCH FOR SELL": 987
     },
     "15": {
-     "BUY": 39,
-     "SELL NOW": 675,
-     "UNSURE": 216,
-     "WATCH FOR BUY": 1236,
-     "WATCH FOR SELL": 1026
+     "BUY": 32,
+     "SELL NOW": 561,
+     "UNSURE": 397,
+     "WATCH FOR BUY": 1190,
+     "WATCH FOR SELL": 1016
     },
     "20": {
-     "BUY": 14,
-     "SELL NOW": 722,
-     "UNSURE": 219,
-     "WATCH FOR BUY": 1253,
-     "WATCH FOR SELL": 984
+     "BUY": 10,
+     "SELL NOW": 608,
+     "UNSURE": 400,
+     "WATCH FOR BUY": 1204,
+     "WATCH FOR SELL": 974
     },
     "25": {
-     "BUY": 5,
-     "SELL NOW": 724,
-     "UNSURE": 219,
-     "WATCH FOR BUY": 1262,
-     "WATCH FOR SELL": 982
+     "BUY": 4,
+     "SELL NOW": 610,
+     "UNSURE": 400,
+     "WATCH FOR BUY": 1210,
+     "WATCH FOR SELL": 972
     }
    },
    "id": "a4",
-   "n_calls": 3192,
-   "n_memos": 36,
+   "n_calls": 3196,
+   "n_memos": 114,
    "name": "Claude Duet"
   },
   {
    "counts": {
     "BUY": 23,
-    "SELL NOW": 674,
-    "UNSURE": 231,
-    "WATCH FOR BUY": 1253,
-    "WATCH FOR SELL": 990
+    "SELL NOW": 695,
+    "UNSURE": 233,
+    "WATCH FOR BUY": 1249,
+    "WATCH FOR SELL": 971
    },
    "counts_h": {
     "10": {
-     "BUY": 92,
-     "SELL NOW": 674,
-     "UNSURE": 231,
-     "WATCH FOR BUY": 1184,
-     "WATCH FOR SELL": 990
+     "BUY": 95,
+     "SELL NOW": 695,
+     "UNSURE": 233,
+     "WATCH FOR BUY": 1177,
+     "WATCH FOR SELL": 971
     },
     "15": {
      "BUY": 53,
-     "SELL NOW": 674,
-     "UNSURE": 231,
-     "WATCH FOR BUY": 1223,
-     "WATCH FOR SELL": 990
+     "SELL NOW": 695,
+     "UNSURE": 233,
+     "WATCH FOR BUY": 1219,
+     "WATCH FOR SELL": 971
     },
     "20": {
      "BUY": 31,
-     "SELL NOW": 674,
-     "UNSURE": 231,
-     "WATCH FOR BUY": 1245,
-     "WATCH FOR SELL": 990
+     "SELL NOW": 695,
+     "UNSURE": 233,
+     "WATCH FOR BUY": 1241,
+     "WATCH FOR SELL": 971
     },
     "25": {
      "BUY": 23,
-     "SELL NOW": 674,
-     "UNSURE": 231,
-     "WATCH FOR BUY": 1253,
-     "WATCH FOR SELL": 990
+     "SELL NOW": 695,
+     "UNSURE": 233,
+     "WATCH FOR BUY": 1249,
+     "WATCH FOR SELL": 971
     }
    },
    "id": "a5",
@@ -132,84 +132,84 @@ window.DKSJ.meta = {
   },
   {
    "counts": {
-    "BUY": 16,
-    "SELL NOW": 766,
-    "UNSURE": 197,
-    "WATCH FOR BUY": 1187,
-    "WATCH FOR SELL": 863
+    "BUY": 21,
+    "SELL NOW": 490,
+    "UNSURE": 544,
+    "WATCH FOR BUY": 1182,
+    "WATCH FOR SELL": 796
    },
    "counts_h": {
     "10": {
-     "BUY": 73,
-     "SELL NOW": 766,
-     "UNSURE": 197,
-     "WATCH FOR BUY": 1130,
-     "WATCH FOR SELL": 863
+     "BUY": 114,
+     "SELL NOW": 490,
+     "UNSURE": 544,
+     "WATCH FOR BUY": 1089,
+     "WATCH FOR SELL": 796
     },
     "15": {
-     "BUY": 41,
-     "SELL NOW": 766,
-     "UNSURE": 197,
-     "WATCH FOR BUY": 1162,
-     "WATCH FOR SELL": 863
+     "BUY": 57,
+     "SELL NOW": 490,
+     "UNSURE": 544,
+     "WATCH FOR BUY": 1146,
+     "WATCH FOR SELL": 796
     },
     "20": {
-     "BUY": 25,
-     "SELL NOW": 766,
-     "UNSURE": 197,
-     "WATCH FOR BUY": 1178,
-     "WATCH FOR SELL": 863
+     "BUY": 30,
+     "SELL NOW": 490,
+     "UNSURE": 544,
+     "WATCH FOR BUY": 1173,
+     "WATCH FOR SELL": 796
     },
     "25": {
-     "BUY": 16,
-     "SELL NOW": 766,
-     "UNSURE": 197,
-     "WATCH FOR BUY": 1187,
-     "WATCH FOR SELL": 863
+     "BUY": 21,
+     "SELL NOW": 490,
+     "UNSURE": 544,
+     "WATCH FOR BUY": 1182,
+     "WATCH FOR SELL": 796
     }
    },
    "id": "a9",
-   "n_calls": 3029,
+   "n_calls": 3033,
    "n_memos": 70,
    "name": "Grok"
   }
  ],
- "asOf": "Dec 21, 2026",
+ "asOf": "Dec 25, 2026",
  "counts": {
-  "BUY": 27,
-  "SELL NOW": 946,
-  "UNSURE": 281,
-  "WATCH FOR BUY": 1349,
-  "WATCH FOR SELL": 1153
+  "BUY": 38,
+  "SELL NOW": 922,
+  "UNSURE": 676,
+  "WATCH FOR BUY": 1588,
+  "WATCH FOR SELL": 1320
  },
  "counts_h": {
   "10": {
-   "BUY": 114,
-   "SELL NOW": 896,
-   "UNSURE": 279,
-   "WATCH FOR BUY": 1345,
-   "WATCH FOR SELL": 1146
+   "BUY": 182,
+   "SELL NOW": 873,
+   "UNSURE": 674,
+   "WATCH FOR BUY": 1570,
+   "WATCH FOR SELL": 1314
   },
   "15": {
-   "BUY": 64,
-   "SELL NOW": 899,
-   "UNSURE": 279,
-   "WATCH FOR BUY": 1335,
-   "WATCH FOR SELL": 1157
+   "BUY": 96,
+   "SELL NOW": 876,
+   "UNSURE": 674,
+   "WATCH FOR BUY": 1578,
+   "WATCH FOR SELL": 1325
   },
   "20": {
-   "BUY": 37,
-   "SELL NOW": 944,
-   "UNSURE": 281,
-   "WATCH FOR BUY": 1341,
-   "WATCH FOR SELL": 1153
+   "BUY": 50,
+   "SELL NOW": 920,
+   "UNSURE": 676,
+   "WATCH FOR BUY": 1582,
+   "WATCH FOR SELL": 1320
   },
   "25": {
-   "BUY": 27,
-   "SELL NOW": 946,
-   "UNSURE": 281,
-   "WATCH FOR BUY": 1349,
-   "WATCH FOR SELL": 1153
+   "BUY": 38,
+   "SELL NOW": 922,
+   "UNSURE": 676,
+   "WATCH FOR BUY": 1588,
+   "WATCH FOR SELL": 1320
   }
  },
  "families": [
@@ -229,7 +229,7 @@ window.DKSJ.meta = {
    "slug": "industrials-machinery-construction"
   },
   {
-   "count": 222,
+   "count": 223,
    "name": "Biotech & Pharmaceuticals",
    "slug": "biotech-pharmaceuticals"
   },
@@ -244,7 +244,7 @@ window.DKSJ.meta = {
    "slug": "healthcare-services-devices-tools"
   },
   {
-   "count": 195,
+   "count": 196,
    "name": "Funds, ETFs, Preferreds & Crypto",
    "slug": "funds-etfs-preferreds-crypto"
   },
@@ -264,7 +264,7 @@ window.DKSJ.meta = {
    "slug": "real-estate-telecom-infrastructure"
   },
   {
-   "count": 168,
+   "count": 169,
    "name": "Power, Utilities, Nuclear & Renewables",
    "slug": "power-utilities-nuclear-renewables"
   },
@@ -299,7 +299,7 @@ window.DKSJ.meta = {
    "slug": "media-entertainment-consumer-services"
   },
   {
-   "count": 78,
+   "count": 79,
    "name": "Aerospace, Defence & Space",
    "slug": "aerospace-defence-space"
   }
@@ -627,7 +627,7 @@ window.DKSJ.meta = {
    "name": "Rare Genetic & Metabolic Disorders"
   },
   {
-   "count": 17,
+   "count": 18,
    "fam": "Biotech & Pharmaceuticals",
    "name": "Autoimmune & Inflammatory Diseases"
   },
@@ -867,7 +867,7 @@ window.DKSJ.meta = {
    "name": "Country & Regional ETFs"
   },
   {
-   "count": 12,
+   "count": 13,
    "fam": "Funds, ETFs, Preferreds & Crypto",
    "name": "Crypto & Digital Assets"
   },
@@ -1214,12 +1214,12 @@ window.DKSJ.meta = {
   {
    "count": 9,
    "fam": "Power, Utilities, Nuclear & Renewables",
-   "name": "Gas Distribution, LDCs & Propane"
+   "name": "Diversified Infrastructure, Generators & Yieldcos"
   },
   {
-   "count": 8,
+   "count": 9,
    "fam": "Power, Utilities, Nuclear & Renewables",
-   "name": "Diversified Infrastructure, Generators & Yieldcos"
+   "name": "Gas Distribution, LDCs & Propane"
   },
   {
    "count": 8,
@@ -1697,7 +1697,7 @@ window.DKSJ.meta = {
    "name": "Defence IT & Mission Services"
   },
   {
-   "count": 3,
+   "count": 4,
    "fam": "Aerospace, Defence & Space",
    "name": "ISR & Mission Systems"
   }
@@ -1710,9 +1710,9 @@ window.DKSJ.meta = {
   25
  ],
  "n_categories": 279,
- "n_changed": 958,
- "n_memo": 88,
- "n_memo_pages": 182,
+ "n_changed": 1621,
+ "n_memo": 92,
+ "n_memo_pages": 260,
  "net_down": 0,
  "net_up": 0,
  "sectors": [
@@ -1732,7 +1732,7 @@ window.DKSJ.meta = {
    "slug": "industrials-machinery-construction"
   },
   {
-   "count": 222,
+   "count": 223,
    "name": "Biotech & Pharmaceuticals",
    "slug": "biotech-pharmaceuticals"
   },
@@ -1747,7 +1747,7 @@ window.DKSJ.meta = {
    "slug": "healthcare-services-devices-tools"
   },
   {
-   "count": 195,
+   "count": 196,
    "name": "Funds, ETFs, Preferreds & Crypto",
    "slug": "funds-etfs-preferreds-crypto"
   },
@@ -1767,7 +1767,7 @@ window.DKSJ.meta = {
    "slug": "real-estate-telecom-infrastructure"
   },
   {
-   "count": 168,
+   "count": 169,
    "name": "Power, Utilities, Nuclear & Renewables",
    "slug": "power-utilities-nuclear-renewables"
   },
@@ -1802,10 +1802,10 @@ window.DKSJ.meta = {
    "slug": "media-entertainment-consumer-services"
   },
   {
-   "count": 78,
+   "count": 79,
    "name": "Aerospace, Defence & Space",
    "slug": "aerospace-defence-space"
   }
  ],
- "total": 3220
+ "total": 3224
 };
