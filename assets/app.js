@@ -498,6 +498,22 @@ function bindLedger(){
     saveShortlist(); render();
   });
 }
+function multipleBox(v){
+  const m = v.mult; if (!m) return "";
+  const row = (k, a, b) => `<tr><th scope="row" style="font-size: 12px">${esc(k)}</th><td class="num" style="font-size: 12px; text-align: right; font-weight: 600">${esc(a)}</td><td class="num" style="font-size: 12px; text-align: right; color: #5B6475">${esc(b)}</td></tr>`;
+  return `<div style="margin-top: 8px; border-left: 3px solid #3340B8; padding: 2px 0 2px 10px">
+    <p style="margin: 0; font-size: 12px; font-weight: 600">Its own multiple: ${esc(m.m)} ${esc(m.of)} in three years, ${esc(m.chg)} against the standard ${esc(m.house)}</p>
+    <table class="t" style="margin-top: 4px"><thead><tr><th></th><th style="font-size: 11px; text-align: right">This call</th><th style="font-size: 11px; text-align: right">At the standard multiple</th></tr></thead><tbody>
+      ${row("Multiple in three years", m.m, m.house)}${row("Multiple today", m.today, m.today)}${row("Expected return a year", m.ret, m.house_ret)}
+    </tbody></table>
+    <p class="mu" style="margin: 4px 0 0; font-size: 12px">At the standard multiple: ${esc(m.house_calls)}.</p>
+    ${m.only ? `<p style="margin: 4px 0 0; font-size: 12px; font-weight: 600">${esc(m.only)}</p>` : ""}
+    <p style="margin: 6px 0 0; font-size: 12px; line-height: 1.5"><b>Why</b> (${esc(m.by.join(", "))}): ${esc(m.why)}</p>
+    <p style="margin: 4px 0 0; font-size: 12px; line-height: 1.5"><b>Wrong if:</b> ${esc(m.wrong)}</p>
+    ${m.grades.length ? `<p class="mu" style="margin: 4px 0 0; font-size: 12px">Grades (-3 to +3): ${m.grades.map(g => esc(g[0]) + " " + esc(g[1])).join(" · ")}</p>` : ""}
+    ${m.flags.length ? `<p class="mu" style="margin: 4px 0 0; font-size: 12px">Flags: ${m.flags.map(esc).join("; ")}</p>` : ""}
+  </div>`;
+}
 function whoSaysWhat(c){
   const vs = viewsOf(c);
   if (!vs.length) return "";
@@ -517,7 +533,7 @@ function whoSaysWhat(c){
       ${nums ? `<p class="mu" style="margin: 4px 0 0; font-size: 12px">${esc(nums)}</p>` : ""}
       ${v.hist && v.hist.length > 1 ? `<div style="margin-top: 6px">${tape(v)}</div>` : ""}
       ${LADDER ? `<div style="margin-top: 6px">${ladderTable(v)}</div>` : ""}
-      ${assess}${memo}</div>`;
+      ${multipleBox(v)}${assess}${memo}</div>`;
   }).join("");
   return `<div style="display: flex; flex-direction: column; gap: 8px"><h3 style="font-size: 13px; font-weight: 600">Who says what</h3>${lines}</div>`;
 }
@@ -572,6 +588,7 @@ function openPanel(t){
   ${LADDER ? `<p class="mu" style="margin: 0; font-size: 12px">Calls at the ${esc(state.hurdle)}% hurdle — the yearly return required over three years. Change it with the Hurdle filter.</p>` : ""}
   ${multiView ? whoSaysWhat(c) : ""}
   ${LADDER && !multiView ? ladderTable(oneAgent() ? viewFor(base, oneAgent()) : viewsOf(base)[0]) : ""}
+  ${!multiView ? multipleBox((oneAgent() ? viewFor(base, oneAgent()) : viewsOf(base)[0]) || {}) : ""}
   ${memoList(base)}
   <div style="border: 1px solid #E3E6EC; border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 6px">
     <h3 style="font-size: 13px; font-weight: 600">Why this call</h3>
