@@ -66,12 +66,12 @@
    "sha256": "74e0b5e5a4f4a5779687606d81efd9c6aa6a002a166262cd7ea003b096ed60a1"
   },
   "data/sectors/semiconductors-hardware-data-centres.js": {
-   "bytes": 2741322,
-   "sha256": "de170ae5d75c81afc94a09c66b4cb1313117e82394ba0d8211ffbff44acc91e5"
+   "bytes": 2753990,
+   "sha256": "06454fda29c79ac87bd99e26f90b3e7cd8cb8b95d31864d45c12fb39a114fdff"
   },
   "data/sectors/software-internet-cybersecurity.js": {
-   "bytes": 3155353,
-   "sha256": "483c038c81ff4d8961858f7b59ddaccee28ef7624fcf192684b841a74b210770"
+   "bytes": 3157678,
+   "sha256": "00fe5c0bcb75194470fe730fd463a34f7472666bef6d2323ab883a8192ff70f7"
   },
   "data/sectors/transport-logistics-autos.js": {
    "bytes": 1735986,
