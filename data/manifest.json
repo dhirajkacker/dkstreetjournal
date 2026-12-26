@@ -3,15 +3,15 @@
  "files": {
   "data/meta.js": {
    "bytes": 40685,
-   "sha256": "bd5bb95dd427f497205147fa22bdedfe58e43ddbbd6237f1b401ac7381c3d577"
+   "sha256": "094776e8fc054a0a9533c6f46cfd2ceb794e0f742379a6dae35c6d0d08ac3b84"
   },
   "data/sectors/aerospace-defence-space.js": {
    "bytes": 950029,
    "sha256": "1e02098f3655aca6bdfb67e592081998d30b13b84bb68fc9d5cae8ba26dbb90c"
   },
   "data/sectors/banks-lending-consumer-credit.js": {
-   "bytes": 4108868,
-   "sha256": "9ae45a5c32c8d59f81c2f291123da473948b498c34ec997cbce4bc345b6ebe73"
+   "bytes": 4112057,
+   "sha256": "82102cad23504ca2e40ea99b1dcc27fb74a2ed1f37a9b623da4f574b6b53f3e4"
   },
   "data/sectors/biotech-pharmaceuticals.js": {
    "bytes": 2500968,
@@ -58,8 +58,8 @@
    "sha256": "61084e1ad3c4d3d90c6802a505c6463a35917eb3375cd5f56de33af85f6851fe"
   },
   "data/sectors/real-estate-telecom-infrastructure.js": {
-   "bytes": 1986214,
-   "sha256": "345346f0757efa2fe4ffc8246802e39146456a0bf475b3ed6ed50d77865ddcb0"
+   "bytes": 1988300,
+   "sha256": "3fe2cff00246ef8a290ffdca70b48f36f838a7e8f0a4a8fe9120e420fcbf5c1f"
   },
   "data/sectors/retail-restaurants-travel-leisure.js": {
    "bytes": 2112910,
