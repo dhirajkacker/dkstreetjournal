@@ -97,24 +97,24 @@ window.DKSJ.meta = {
    },
    "counts_h": {
     "10": {
-     "BUY": 84,
+     "BUY": 85,
      "SELL NOW": 363,
      "UNSURE": 795,
-     "WATCH FOR BUY": 1121,
+     "WATCH FOR BUY": 1120,
      "WATCH FOR SELL": 825
     },
     "15": {
-     "BUY": 32,
+     "BUY": 33,
      "SELL NOW": 363,
      "UNSURE": 795,
-     "WATCH FOR BUY": 1173,
+     "WATCH FOR BUY": 1172,
      "WATCH FOR SELL": 825
     },
     "20": {
-     "BUY": 12,
+     "BUY": 13,
      "SELL NOW": 363,
      "UNSURE": 795,
-     "WATCH FOR BUY": 1193,
+     "WATCH FOR BUY": 1192,
      "WATCH FOR SELL": 825
     },
     "25": {
@@ -127,7 +127,7 @@ window.DKSJ.meta = {
    },
    "id": "a5",
    "n_calls": 3188,
-   "n_memos": 232,
+   "n_memos": 233,
    "name": "Perplexity Computer"
   },
   {
@@ -1712,7 +1712,7 @@ window.DKSJ.meta = {
  "n_categories": 279,
  "n_changed": 1864,
  "n_memo": 213,
- "n_memo_pages": 663,
+ "n_memo_pages": 664,
  "net_down": 0,
  "net_up": 0,
  "sectors": [
