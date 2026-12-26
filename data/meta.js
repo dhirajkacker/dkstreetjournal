@@ -127,7 +127,7 @@ window.DKSJ.meta = {
    },
    "id": "a5",
    "n_calls": 3188,
-   "n_memos": 222,
+   "n_memos": 223,
    "name": "Perplexity Computer"
   },
   {
@@ -1712,7 +1712,7 @@ window.DKSJ.meta = {
  "n_categories": 279,
  "n_changed": 1864,
  "n_memo": 213,
- "n_memo_pages": 653,
+ "n_memo_pages": 654,
  "net_down": 0,
  "net_up": 0,
  "sectors": [
