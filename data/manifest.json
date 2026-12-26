@@ -3,23 +3,23 @@
  "files": {
   "data/meta.js": {
    "bytes": 40685,
-   "sha256": "094776e8fc054a0a9533c6f46cfd2ceb794e0f742379a6dae35c6d0d08ac3b84"
+   "sha256": "c1cbacb248926964e9a5624859e257765e963554597ed9ae4eb2ca835e279fd3"
   },
   "data/sectors/aerospace-defence-space.js": {
    "bytes": 950029,
    "sha256": "1e02098f3655aca6bdfb67e592081998d30b13b84bb68fc9d5cae8ba26dbb90c"
   },
   "data/sectors/banks-lending-consumer-credit.js": {
-   "bytes": 4112057,
-   "sha256": "82102cad23504ca2e40ea99b1dcc27fb74a2ed1f37a9b623da4f574b6b53f3e4"
+   "bytes": 4113611,
+   "sha256": "2b251e9dad753011b3ead0dec9e66c2f5dbe7e453750c9b2dc4c27c6112a9986"
   },
   "data/sectors/biotech-pharmaceuticals.js": {
    "bytes": 2500968,
    "sha256": "71b1b39bede918b7081629d2ef8c796dbf93b47cd82d07ceff251550d20bb324"
   },
   "data/sectors/capital-markets-asset-management-advisory.js": {
-   "bytes": 1131249,
-   "sha256": "bc1e4703574e8fb387278a4e49eedbb642f0e518137181b0bebcf3f17df14620"
+   "bytes": 1133450,
+   "sha256": "141b8f9bcb40a91cdf9cb90807013abc4bec4036259d4eb9d5bdfa3a8ca6da60"
   },
   "data/sectors/food-beverages-tobacco-cannabis.js": {
    "bytes": 1342295,
