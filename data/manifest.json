@@ -3,7 +3,7 @@
  "files": {
   "data/meta.js": {
    "bytes": 40685,
-   "sha256": "ccf4d13d2d7fd4579a4aa4d74b4ef2cc9f6d37d7a625db24db5c71f2b2eb2392"
+   "sha256": "7d0697cab3e6d3308ab09becfab78525b374f55b9ffb6a62d0176b69856e06f1"
   },
   "data/sectors/aerospace-defence-space.js": {
    "bytes": 950029,
@@ -14,8 +14,8 @@
    "sha256": "2b251e9dad753011b3ead0dec9e66c2f5dbe7e453750c9b2dc4c27c6112a9986"
   },
   "data/sectors/biotech-pharmaceuticals.js": {
-   "bytes": 2500968,
-   "sha256": "71b1b39bede918b7081629d2ef8c796dbf93b47cd82d07ceff251550d20bb324"
+   "bytes": 2508700,
+   "sha256": "906f5f3e88043947605380be9dd3aaa572b1ff1efc64ea179d520d517d4d2bc9"
   },
   "data/sectors/capital-markets-asset-management-advisory.js": {
    "bytes": 1133450,
